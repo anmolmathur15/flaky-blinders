@@ -38,7 +38,7 @@ export interface ShiftState extends ReportSummary {
 
 export function startState(runId: string, config: ShiftConfig, target: Workspace): ShiftState {
   const started = Date.now();
-  const app = spawnSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' });
+  const app = spawnSync('/usr/bin/git', ['rev-parse', 'HEAD'], { encoding: 'utf8', stdio: ['ignore','pipe','ignore'] });
   return {
     schema: 1, runId, config, target, startedAt: new Date(started).toISOString(),
     deadline: new Date(started + config.durationMs).toISOString(), status: 'running',
@@ -91,6 +91,7 @@ export async function executeShift(store: RunStore<ShiftState>, state: ShiftStat
     const began = state.modelRequests;
     try {
       const result = await speak(role, { ...context, evidence }, evidence, Math.min(timeLeft(), 35_000));
+      if (!result || typeof result !== 'object' || !('assessment' in result)) throw new Error('Invalid model result');
       const { usage } = result;
       if (typeof usage?.inputTokens === 'number' && typeof usage.outputTokens === 'number') {
         state.usage ??= { inputTokens: 0, outputTokens: 0 };
@@ -284,7 +285,7 @@ export async function executeShift(store: RunStore<ShiftState>, state: ShiftStat
           record.status = 'rejected';
           record.reason = 'Patch differs from the admitted Tirion result or failed the integrity check';
         } else {
-          const diff = spawnSync('diff', ['-u', '-L', 'a/' + finding.suite, '-L', 'b/' + finding.suite, baseFile, patchedFile], { encoding: 'utf8' });
+          const diff = spawnSync('/usr/bin/diff', ['-u', '-L', 'a/' + finding.suite, '-L', 'b/' + finding.suite, baseFile, patchedFile], { encoding: 'utf8' });
           if (diff.status !== 1) throw new Error('Could not export the admitted patch');
           record.diff = 'evidence/' + tag + '.diff';
           atomicText(join(store.dir, record.diff), diff.stdout);
@@ -366,7 +367,7 @@ export async function executeShift(store: RunStore<ShiftState>, state: ShiftStat
     for (const test of baseline.tests) if (test.status === 'passed' || test.status === 'failed') {
       counts.set(test.suite, (counts.get(test.suite) ?? 0) + 1);
     }
-    const suites = [...counts].filter(([, count]) => count > 1).map(([suite]) => suite).sort();
+    const suites = [...counts].filter(([, count]) => count > 1).map(([suite]) => suite).sort((a, b) => a.localeCompare(b));
     const sortedCases = () => [...state.cases].sort((a, b) => {
       const length = (item: Finding) => prefixThrough(get(item.passId), item.testId).length + prefixThrough(get(item.failId), item.testId).length;
       return length(a) - length(b) || a.testId.localeCompare(b.testId);

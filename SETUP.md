@@ -48,7 +48,8 @@ This configures Omega's standalone CLI. The TypeScript application configures it
 Chat Completions provider from the same gateway and reads `UPB_API_KEY` at runtime.
 Use `npm run build && npm run shift -- probe` to exercise a harmless live Omega tool
 call and check the outgoing request for reasoning fields. The application creates an
-isolated Tirion settings directory per run if `TIRION_HOME` is unset.
+isolated Tirion settings directory per run if `TIRION_HOME` is unset. A loopback-only capture with a dummy credential confirmed that Tirion sent
+`/v1/chat/completions` with neither `reasoning_effort` nor `reasoning`.
 
 The public [SonarQube Cloud project](https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders)
 is linked to the Flaky Blinders submission repository. The public Jest pilot is a

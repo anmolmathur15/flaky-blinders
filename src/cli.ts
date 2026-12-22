@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, realpath, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { argumentsFor } from './config.js';
 import { makeCrew } from './agents/crew.js';
 import { readEvents, replay } from './report/replay.js';
@@ -53,10 +53,11 @@ async function main() {
       const args = [join(target.path, 'node_modules/jest/bin/jest.js'), '--listTests', '--runInBand', '--json'];
       const { execFileSync } = await import('node:child_process');
       const env = { PATH: process.env.PATH, LANG: process.env.LANG };
+      const rootPath = await realpath(target.path);
       const list = JSON.parse(execFileSync(process.execPath, args, { cwd: target.path, env, encoding: 'utf8', timeout: options.config.timeoutMs })) as string[];
       console.log(JSON.stringify({
         revision: target.revision, jestVersion: target.jestVersion, lockfileHash: target.lockfileHash,
-        suites: list.map(path => path.replace(target.path + '/', '')), orders: ['original', 'reverse', 'seeded'],
+        suites: list.map(path => relative(rootPath, path)), orders: ['original', 'reverse', 'seeded'],
         budget: { durationMs: options.config.durationMs, maxAttempts: options.config.maxAttempts, maxCases: options.config.maxCases },
         output: 'runs/<run-id>', allowedEdits: 'One relevant test file per attempt',
       }, null, 2));

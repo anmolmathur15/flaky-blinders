@@ -33,12 +33,9 @@ export function atomicText(path: string, text: string): void {
     } finally {
       closeSync(directory);
     }
-  } finally {
-    try {
-      unlinkSync(temporary);
-    } catch (error) {
-      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
-    }
+  } catch (error) {
+    try { unlinkSync(temporary); } catch { /* Preserve the original I/O error. */ }
+    throw error;
   }
 }
 
