@@ -1,0 +1,14 @@
+[provider_profiles.upb]
+service = "openai_compatible"
+base_url = "https://ai-gateway.uni-paderborn.de/v1"
+wire_api = "chat"
+authentication.primary = { source = "environment", name = "UPB_API_KEY" }
+default_build_base_model = "kiconnect.mistralai-mistral-small-4-119b-2603"
+
+[roles]
+build = "profile:upb/kiconnect.mistralai-mistral-small-4-119b-2603"
+plan = "profile:upb/kiconnect.mistralai-mistral-small-4-119b-2603"
+ask = "profile:upb/kiconnect.mistralai-mistral-small-4-119b-2603"
+orchestrate = "profile:upb/kiconnect.mistralai-mistral-small-4-119b-2603"
+freehand = "profile:upb/kiconnect.mistralai-mistral-small-4-119b-2603"
+utility = "profile:upb/kiconnect.mistralai-mistral-small-4-119b-2603"
