@@ -13,7 +13,7 @@ These instructions apply throughout the repository. Codex and ChatGPT users shou
 
 - Use strict TypeScript with NodeNext modules, Node.js 22.18+ and npm. Respect the lockfile. Use `npm ci` for a clean install when needed. The machine-local `.tools/` directory is optional.
 - Use the installed `@future-agi/omega-core`, `@future-agi/omega-sdk` and `@future-agi/omega-memory` packages. Check their installed types before relying on an API. Avoid the unrelated `@omega` npm scope.
-- Inspect `package.json` before claiming a command works. The planned CLI in PLAN.md is provisional. No app scripts exist at the initial setup stage.
+- Inspect `package.json` before claiming a command works. Build with `npm run build`, check with `npm run check`, and run tests with `npm test`. The current CLI syntax is in README.md.
 - Read `UPB_API_KEY` from the runtime environment only. Do not print it, include it in prompts or pass it to target tests. Keep reasoning effort unset for the configured gateway. Verify actual tool calls independently of CLI chat.
 - Never commit `.omega/`, `.tools/`, credentials, private transcripts or raw provider requests. Use sanitized evidence and placeholder-only examples. Changes to trusted Tirion settings may require local trust review.
 

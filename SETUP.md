@@ -3,8 +3,7 @@
 Flaky Blinders is our flaky test hunter for the Night Shift hackathon.
 Omega agents will rerun a repository's tests overnight, investigate
 inconsistent results and ask Tirion to propose fixes.
-The project has a TypeScript and Node.js setup. The agent workflow is still
-to be built.
+See the [README](README.md) for the implemented command-line workflow. This file records the local tools, provider setup, and initial pilot measurements.
 
 ## Use the local tools
 
@@ -45,38 +44,22 @@ export OMEGA_PROVIDERS_FILE="$PWD/omega-providers.json"
 omega chat --backend upb --no-onboarding
 ```
 
-This configures Omega's CLI provider; the future TypeScript agent application
-must also wire its own provider to the gateway and read `UPB_API_KEY` at runtime.
-The gateway model list and an Omega chat request have been checked, but the
-future agent workflow and its tool calls have not yet been implemented or tested.
+This configures Omega's standalone CLI. The TypeScript application configures its own
+Chat Completions provider from the same gateway and reads `UPB_API_KEY` at runtime.
+Use `npm run build && npm run shift -- probe` to exercise a harmless live Omega tool
+call and check the outgoing request for reasoning fields. The application creates an
+isolated Tirion settings directory per run if `TIRION_HOME` is unset.
 
-## Next steps
-
-1. Select an authorized target repository and record its test command. Start
-   by reproducing a test that both passes and fails on the same commit.
-2. Use Tirion to build the Omega workflow. Save each run's inputs and outcomes
-   so the agents can replay failures against a proposed fix and resume after
-   a restart without repeating completed work. Timestamp each log entry.
-3. Create a public GitHub repository with an open-source license and connect it
-   to SonarQube Cloud. The event's quality gate must pass on the main branch.
-4. Run the agents unattended for at least six consecutive hours during the event
-   and retain the real log. Demonstrate stopping and restarting a job separately.
-5. Submit the repo, passing SonarQube project, run log, demo video of at most
-   three minutes, and feedback form before the event deadline.
-
-Do not commit credentials or secrets. Check logs and reports before committing
-them. `.env.example`, if added, should contain placeholders only.
-
-Official resources: https://www.wemakedevs.org/hackathons/nightshift and
-https://www.wemakedevs.org/hackathons/nightshift/rules
+The public [SonarQube Cloud project](https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders)
+is linked to the Flaky Blinders submission repository. The public Jest pilot is a
+separate test target.
 
 ## Candidate test suite
 
 A [study of test order in Jest](https://arxiv.org/abs/2501.12680) reported
 shared mocks in [jest-webextension-mock](https://github.com/clarkbw/jest-webextension-mock/tree/cdf594aae40d1cb7b26638ec5a2608ebf65e27db).
 The table shows short exploratory runs at commit `cdf594a` with Node 22.24.0
-and the project's locked Jest 26.6.3. The team's six-hour Omega run is still
-to come.
+and the project's locked Jest 26.6.3. These exploratory measurements predate the integrated application.
 
 | Test order | Passed | Failed |
 | --- | ---: | ---: |

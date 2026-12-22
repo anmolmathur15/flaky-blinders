@@ -12,6 +12,14 @@ The first release focuses on order-dependent Jest tests. The team chose Flaky Bl
 - [ ] Verify TypeScript model calls, tool calls and Tirion's unattended execution.
 - [ ] Build and test the crew. Publish the project, verify the quality gate, complete the real run and submit.
 
+## Implementation status
+
+The core CLI, Jest adapter, Omega tool workflows, Paderborn provider, Tirion repair worker, checkpoint store, Markdown handover, and offline replay are implemented. The linked SonarQube Cloud project analyzes the submission repository. Its gate on the application revision remains a delivery check.
+
+A real pilot rehearsal pinned the public target at `cdf594a`. The app retained its completed baseline after a forced stop during the reverse-order run and resumed in a fresh process. The rehearsal reproduced the commands mock-count dependency and the omnibox listener mismatch. Tirion produced candidates that passed both reduced orders, isolation, the original full suite, and an additional seeded order. This rehearsal is separate from the unattended qualification run.
+
+Open work includes verifying the event gate on the published implementation, checking final unattended evidence, verifying wire-level parameter omission for Tirion independently, filming the demo, collecting feedback, and submitting. The optional dashboard and automated PRs are deferred.
+
 ## First milestone
 
 One command should start Omega on an authorized checkout. On the candidate repository, discover that `onInputChanged` passes after `onInputStarted` but fails alone and in reverse order. Save the two orders, the assertion error and the revision. Ask Tirion for a patch. Verify the isolated test, both orders and the original full suite. Produce one report entry that links to all four results and the diff.
