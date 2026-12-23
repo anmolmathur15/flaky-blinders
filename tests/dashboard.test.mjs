@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { listRuns, loadRun } from '../dist/dashboard/model.js';
-import { dashboardServer, exportDashboard } from '../dist/dashboard/server.js';
+import { dashboardServer, exportDashboard, renderHome } from '../dist/dashboard/server.js';
 
 const suite = '__tests__/a.test.js';
 const [first, target] = [`${suite}::first`, `${suite}::target </script>`];
@@ -135,4 +135,17 @@ test('exported dashboard is self-contained and escapes run text', () => withRuns
   const page = readFileSync(output, 'utf8');
   assert.equal(page.includes('target </script>'), false);
   assert.doesNotMatch(page, /^import |src="\/|href="\/|url\(fonts/m);
+}));
+
+test('homepage embeds the shared film and links to both static dashboards', () => withRuns(runs => {
+  const run = loadRun(runs, 'shift-1', { evidenceOnly: true });
+  const page = renderHome(run);
+  const data = page.match(/<script type="application\/json" id="run-data">([^<]+)<\/script>/)?.[1];
+  assert.deepEqual(JSON.parse(data), JSON.parse(JSON.stringify(run)));
+  assert.match(page, /<h1 id="film-title">The night in 30 seconds<\/h1>/);
+  assert.match(page, /id="film-story"/);
+  assert.match(page, /rel="icon" type="image\/svg\+xml" href="data:image\/svg\+xml;base64,/);
+  assert.match(page, /href="overnight.html">Open full dashboard/);
+  assert.match(page, /href="recovery.html">Crash-recovery rehearsal/);
+  assert.doesNotMatch(page, /^import |src="\/|href="\/|url\(fonts|\/api\/runs/m);
 }));
