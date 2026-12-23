@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Observed records for the Flaky Blinders live SonarQube target-fork rehearsal.">
+<title>Flaky Blinders — Live rehearsal evidence</title>
+<style>
+  :root{color-scheme:light;--ink:#172321;--muted:#52635e;--paper:#f5f2e9;--line:#c8cec5;--accent:#176353}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+  main{max-width:760px;margin:8vh auto;padding:32px}h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:0 0 16px}
+  h2{margin-top:2rem;font-size:1.25rem}p,li{max-width:68ch}a{color:var(--accent)}code{overflow-wrap:anywhere}
+  .status{border-left:4px solid #a47722;padding:12px 16px;background:#fff9e9}.record{border-top:1px solid var(--line);padding:12px 0}
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">Flaky Blinders demo</a></p>
+  <h1>Live SonarQube rehearsal</h1>
+  <p class="status"><strong>Passed later.</strong> SonarQube automatic PR analysis returned <code>0 unresolved PR issues</code> for commit <code>8cb58b5551f2e40028f265494ff1a9830b4fafde</code> at 2026-12-23T16:18:38Z; the earlier Judge check timed out at 2026-12-23T16:00:49Z.</p>
+  <h2>Observed records</h2>
+  <dl>
+    <div class="record"><dt>Run</dt><dd><code>sonar-gate-live-2026-12-23</code>, started 2026-12-23 15:55 UTC.</dd></div>
+    <div class="record"><dt>Target revision</dt><dd><code>cdf594aae40d1cb7b26638ec5a2608ebf65e27db</code>.</dd></div>
+    <div class="record"><dt>Draft pull request</dt><dd><a href="https://github.com/anmolmathur15/jest-webextension-mock/pull/1">#1 on the target fork</a>, head <code>8cb58b5551f2e40028f265494ff1a9830b4fafde</code>.</dd></div>
+    <div class="record"><dt>Jest verification</dt><dd>The Judge's original full-suite check passed 173 tests with 0 failures (173/173).</dd></div>
+    <div class="record"><dt>SonarQube</dt><dd>At 2026-12-23 16:00:49 UTC, the Judge recorded <code>needs review</code>: timed out waiting for the exact commit analysis. No verdict was observed during that run.</dd></div>
+    <div class="record"><dt>Pull request</dt><dd><a href="https://github.com/anmolmathur15/jest-webextension-mock/pull/1">Draft PR #1</a> remains at the recorded head SHA above.</dd></div>
+  </dl>
+  <h2>Gate enforcement</h2>
+  <p>GitHub now requires a PR, an up-to-date branch, one human approval and the SonarCloud Code Analysis check from SonarQubeCloud, enforced for administrators. A GitHub page showed <a href="https://github.com/anmolmathur15/jest-webextension-mock/pull/3">PR #3</a> blocked with the check marked required and expected, but the check had already completed by the time the observation was saved, and approval was also missing. This observation does not prove enforcement of a pending or failing check.</p>
+  <p>The separate 10-minute run <code>best-live-20261223-162100</code> completed with 53 experiments, 58 inconsistent tests, one confirmed dependency, one Tirion attempt and one repair ready for human review. At 16:22:16 UTC, its Judge recorded five passing Jest checks and a passing SonarQube gate for <a href="https://github.com/anmolmathur15/jest-webextension-mock/pull/2">draft PR #2</a>, head <code>d578875f17a8fe5a9772d3fdfb484d4eea226455</code>. One Omega model step was deferred after an invalid evidence receipt; independent experiments continued. Read the <a href="https://github.com/anmolmathur15/flaky-blinders/blob/main/runs/best-live-20261223-162100/report.md">report</a> and <a href="https://github.com/anmolmathur15/flaky-blinders/blob/main/runs/best-live-20261223-162100/events.jsonl">event log</a>.</p>
+</main>
+</body>
+</html>

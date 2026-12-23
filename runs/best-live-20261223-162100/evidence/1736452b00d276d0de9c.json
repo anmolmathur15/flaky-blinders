@@ -1,0 +1,132 @@
+{
+  "exitReason": "completed",
+  "durationMs": 2064,
+  "tests": [
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfile",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler start promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler start promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler start",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler start",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/geckoProfiler.test.js:13:41)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfile promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler stop promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getSymbols",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfileAsArrayBuffer",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler onRunning.addListener",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler onRunning.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler pause promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler resume promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler pause",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/geckoProfiler.test.js:21:41)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getSymbols promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler resume",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/geckoProfiler.test.js:29:42)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfileAsArrayBuffer promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler stop",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/geckoProfiler.test.js:5:40)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    }
+  ],
+  "actualOrder": [
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler start promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler start",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler onRunning.addListener",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop"
+  ],
+  "artifactPath": "1736452b00d276d0de9c.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/geckoProfiler.test.js\n  browser.geckoProfiler\n    ✓ getProfile (1 ms)\n    ✓ start promise\n    ✕ start (1 ms)\n    ✓ getProfile promise\n    ✓ stop promise\n    ✓ getSymbols (1 ms)\n    ✓ getProfileAsArrayBuffer\n    ✓ onRunning.addListener\n    ✓ pause promise\n    ✓ resume promise\n    ✕ pause\n    ✓ getSymbols promise (1 ms)\n    ✕ resume\n    ✓ getProfileAsArrayBuffer promise\n    ✕ stop\n\n  ● browser.geckoProfiler › start\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      11 |     expect(jest.isMockFunction(browser.geckoProfiler.start)).toBe(true);\n      12 |     browser.geckoProfiler.start();\n    > 13 |     expect(browser.geckoProfiler.start).toHaveBeenCalledTimes(1);\n         |                                         ^\n      14 |   });\n      15 |   test('start promise', () => {\n      16 |     return expect(browser.geckoProfiler.start()).resolves.toBeUndefined();\n\n      at Object.<anonymous> (__tests__/geckoProfiler.test.js:13:41)\n\n  ● browser.geckoProfiler › pause\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      19 |     expect(jest.isMockFunction(browser.geckoProfiler.pause)).toBe(true);\n      20 |     browser.geckoProfiler.pause();\n    > 21 |     expect(browser.geckoProfiler.pause).toHaveBeenCalledTimes(1);\n         |                                         ^\n      22 |   });\n      23 |   test('pause promise', () => {\n      24 |     return expect(browser.geckoProfiler.pause()).resolves.toBeUndefined();\n\n      at Object.<anonymous> (__tests__/geckoProfiler.test.js:21:41)\n\n  ● browser.geckoProfiler › resume\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      27 |     expect(jest.isMockFunction(browser.geckoProfiler.resume)).toBe(true);\n      28 |     browser.geckoProfiler.resume();\n    > 29 |     expect(browser.geckoProfiler.resume).toHaveBeenCalledTimes(1);\n         |                                          ^\n      30 |   });\n      31 |   test('resume promise', () => {\n      32 |     return expect(browser.geckoProfiler.resume()).resolves.toBeUndefined();\n\n      at Object.<anonymous> (__tests__/geckoProfiler.test.js:29:42)\n\n  ● browser.geckoProfiler › stop\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      3 |     expect(jest.isMockFunction(browser.geckoProfiler.stop)).toBe(true);\n      4 |     browser.geckoProfiler.stop();\n    > 5 |     expect(browser.geckoProfiler.stop).toHaveBeenCalledTimes(1);\n        |                                        ^\n      6 |   });\n      7 |   test('stop promise', () => {\n      8 |     return expect(browser.geckoProfiler.stop()).resolves.toBeUndefined();\n\n      at Object.<anonymous> (__tests__/geckoProfiler.test.js:5:40)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 11 passed, 15 total\nSnapshots:   0 total\nTime:        1.594 s\nRan all test suites within paths \"<target>/__tests__/geckoProfiler.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-PIfygK/result.json\n"
+}

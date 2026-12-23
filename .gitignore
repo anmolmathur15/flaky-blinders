@@ -18,3 +18,4 @@ runs/*/checkpoint.json
 runs/*
 !runs/nightshift-2026-12-22/
 !runs/recovery-rehearsal/
+!runs/best-live-20261223-162100/
