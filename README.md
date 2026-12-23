@@ -117,37 +117,76 @@ In the overnight run Tirion made 11 attempts. The Judge approved 3 and rejected 
 
 ### Check candidate repairs on a target fork
 
-Connect a public target **fork you control** to SonarQube Cloud with PR
-analysis enabled. Its default branch must point at the same commit your
-local target checkout uses, and that branch must have a successful initial
-analysis. This workflow checks target PRs independently of the gate for
-Flaky Blinders itself.
+The Judge opens a draft PR after a Tirion candidate passes Jest. It waits
+for SonarQube to analyze that PR's exact head commit. A passing gate with
+zero unresolved issues moves the patch to human review. A failed gate
+returns findings to Tirion if another attempt is available. An unavailable
+result holds the candidate. The event log, report and dashboard record
+the decision and link to the PR.
 
-Set `UPB_API_KEY` and `TARGET_GITHUB_TOKEN` privately. Limit the GitHub token
-to the target fork, with Contents and Pull requests read/write access.
+#### Prepare the live test
+
+1. Fork [jest-webextension-mock](https://github.com/clarkbw/jest-webextension-mock/fork)
+   under an account that can create branches and PRs on that fork. Keep its
+   default branch at `cdf594aae40d1cb7b26638ec5a2608ebf65e27db`.
+2. Import that **target fork** into SonarQube Cloud, enable PR analysis
+   and wait for its first default-branch analysis to finish. Copy the
+   target's project key. The SonarQube project for Flaky Blinders checks
+   the tool itself.
+3. Install Node.js 22.18 or newer and Tirion. The repair worker expects
+   Tirion at `~/.local/bin/tirion`.
+4. In a private terminal, set `UPB_API_KEY` for the Paderborn model used by
+   Omega and the headless Tirion worker. Set `TARGET_GITHUB_TOKEN` to a
+   GitHub token scoped to the target fork, with **Contents** and **Pull
+   requests** read/write. Keep both out of recordings, chat and Git.
+   The target SonarQube project must be public so the Judge can read its
+   results without a SonarQube token.
+
+#### Run one candidate with a small model-call budget
+
+From the Flaky Blinders feature branch, install and test first. These
+commands need no credentials.
 
 ```bash
-npm run build
-npm run shift -- run --target ../flaky-blinders-target --duration 15m \
-  --max-cases 3 --max-attempts 3 --sonar-repo YOUR_NAME/jest-webextension-mock \
-  --run-id sonar-gate-check
+npm ci
+npm test
 ```
 
-By default, the SonarQube project key is `OWNER_REPO`. Add
-`--sonar-project ACTUAL_PROJECT_KEY` if yours differs.
+Clone the target fork once, substituting your GitHub login for `YOUR_NAME`.
+If the folder already exists, confirm its pinned revision and reuse it.
 
-After a candidate passes all Jest checks, the Judge opens a draft PR for the
-one-file patch and waits for SonarQube to report on that exact head commit.
-An OK gate with zero unresolved issues moves the patch to human review. A
-failed gate feeds its findings back to Tirion within the retry budget. A
-missing or stale result holds the candidate. The event log and report show
-the decision and the PR link. After an interruption, resume with the same
-run ID and credentials so Omega can reuse the branch and draft PR.
+```bash
+git clone https://github.com/YOUR_NAME/jest-webextension-mock.git ../flaky-blinders-target
+git -C ../flaky-blinders-target checkout --detach cdf594aae40d1cb7b26638ec5a2608ebf65e27db
+```
 
-The tool never merges a patch. To enforce a successful gate at merge time,
-configure the SonarQube check as required on the target fork after the first
-live PR analysis. Keep the 15-minute verification run separate from the
-published overnight log. Omit the SonarQube flags for the Jest-only workflow.
+In the terminal where you configured the two credentials, run:
+
+```bash
+RUN_ID="sonar-gate-$(date +%Y%m%d-%H%M%S)"
+npm run shift -- run --target ../flaky-blinders-target --duration 15m \
+  --max-cases 1 --max-attempts 1 --max-model-requests 5 \
+  --sonar-repo YOUR_NAME/jest-webextension-mock --run-id "$RUN_ID"
+```
+
+Use `--sonar-project ACTUAL_PROJECT_KEY` if the target project key differs
+from `YOUR_NAME_jest-webextension-mock`. The rehearsal allows one case,
+one Tirion repair attempt and at most five Omega model requests. The
+15-minute deadline also covers local test execution and SonarQube polling.
+
+Find the `Judge quality-gate` line and PR link in the terminal or
+`runs/$RUN_ID/events.jsonl`. A `passed` or `failed` line means the Judge
+read an actual result. Check that the PR head matches the analyzed commit.
+An `unavailable` line means the candidate was held. Check that the target
+fork has PR analysis enabled, the PR received an analysis, and the project
+key matches. Read `runs/$RUN_ID/report.md` for the full decision.
+
+If the run was interrupted, use `npm run shift -- resume --run-id "$RUN_ID"`
+in the same terminal before the original deadline. Omega reuses the
+candidate branch and draft PR. Keep this rehearsal separate from the
+published overnight run. After the first live PR check appears in GitHub,
+the target owner can require it on the default branch. The tool leaves
+merge approval to a person.
 
 ### Flaky Blinders project quality gate
 
