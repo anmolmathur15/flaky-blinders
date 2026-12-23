@@ -221,14 +221,15 @@ function compactExperiment(item: SourceExperiment, positions: Map<string, number
   const results = new Array<string>(positions.size).fill('.');
   for (const test of item.tests) results[positions.get(test.id)!] = RESULT_CODE[test.status] ?? 'S';
   // Without evidence files the log still records how many tests passed and failed.
-  const counts = /(\d+) passed, (\d+) failed/.exec(finish?.message ?? '');
-  const count = (code: string, fallback?: string) => item.tests.length
-    ? results.filter(value => value === code).length : Number(fallback ?? 0);
+  const words = (finish?.message ?? '').split(/[ ,]/);
+  const logged = (label: string) => words.includes(label) ? Number(words[words.indexOf(label) - 1]) : 0;
+  const count = (code: string, label: string) => item.tests.length
+    ? results.filter(value => value === code).length : logged(label);
   return {
     id: item.id, agent: item.agent, order: item.order, suite: item.suite, seed: item.seed,
     workspace: item.workspace ?? 'target', caseId: item.caseId, durationMs: item.durationMs,
     exitReason: item.exitReason, evidence: item.evidence, results: results.join(''),
-    passed: count('P', counts?.[1]), failed: count('F', counts?.[2]),
+    passed: count('P', 'passed'), failed: count('F', 'failed'),
     executed: item.caseId ? item.actualOrder.map(id => positions.get(id)!) : undefined,
   };
 }

@@ -95,7 +95,7 @@ const DESCRIPTIONS = {
   discovery: event => `Caught a flaky test: ${event.message.split('::').slice(1).join('::')}`,
   isolation: event => event.outcome === 'confirmed' ? `Confirmed: ${event.message.toLowerCase()}` : event.message,
   repair: event => `Asked Tirion for a repair, ${event.message.replace('Tirion ', '')}`,
-  verdict: event => `${event.outcome === READY ? 'Passed the patch for human review' : `Patch ${event.outcome}`}: ${event.message}`,
+  verdict: event => (event.outcome === READY ? 'Passed the patch for human review: ' : `Patch ${event.outcome}: `) + event.message,
   recovery: event => `Recovered after a restart: ${event.message}`,
   'case-report': event => `Updated the report: ${event.message}`,
 };

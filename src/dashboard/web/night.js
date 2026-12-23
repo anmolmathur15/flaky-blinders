@@ -1,4 +1,4 @@
-import { AGENTS, READY, byId, clock, clockSeconds, countUntil, describe, el, isLive, isMoment, number, state, svg } from './core.js';
+import { AGENTS, READY, byId, clock, clockSeconds, countUntil, describe, el, isLive, isMoment, number, plural, state, svg } from './core.js';
 
 export const LIT = '#ffd98a';
 export const DARK = '#10191b';
@@ -26,8 +26,8 @@ function drawHeavens() {
     svg('g', { id: 'stars' }, stars),
     svg('g', { id: 'moon' }, svg('circle', { r: 34, fill: '#f0efd9' }), svg('circle', { cx: 8, cy: -4, r: 25, fill: '#d5dccb', opacity: 0.5 })),
     svg('circle', { id: 'sun', cx: 880, r: 62, fill: '#ffd9a0' }),
-    svg('g', { fill: '#5b7b7c', opacity: 0.38 }, chimneys.filter((_, index) => index % 2 === 1).map(smoke)),
-    svg('g', { fill: '#1b3538' }, chimneys.map(stack), svg('path', { d: 'M0 520 V360 L70 320 L140 360 L210 320 L280 360 V340 H440 V300 H600 V372 L660 338 L720 372 L780 338 L840 372 V318 H960 V352 H1200 V520z' })),
+    svg('g', { fill: '#5b7b7c', opacity: 0.38 }, chimneys.filter((_, index) => index % 2 === 1).map((spot, index) => smoke(spot, index))),
+    svg('g', { fill: '#1b3538' }, chimneys.map(spot => stack(spot)), svg('path', { d: 'M0 520 V360 L70 320 L140 360 L210 320 L280 360 V340 H440 V300 H600 V372 L660 338 L720 372 L780 338 L840 372 V318 H960 V352 H1200 V520z' })),
   );
 }
 
@@ -51,7 +51,7 @@ function workshop(name, index) {
 function drawStreet() {
   byId('street').replaceChildren(
     svg('path', { d: 'M0 296 H1200 V330 H0z', fill: '#182325' }),
-    ...AGENTS.map(workshop),
+    ...AGENTS.map((name, index) => workshop(name, index)),
     svg('path', { d: 'M0 297 H1200 v5 H0z', fill: '#0c1314' }));
 }
 
@@ -107,7 +107,7 @@ function countsAt(count) {
 }
 
 function headline(totals, finished) {
-  if (!finished) return totals.cases ? `${number(totals.cases)} flaky ${totals.cases === 1 ? 'test' : 'tests'} caught so far` : 'The night shift is on';
+  if (!finished) return totals.cases ? `${plural(totals.cases, 'flaky test')} caught so far` : 'The night shift is on';
   if (totals.ready) return `Good morning. ${number(totals.ready)} ${totals.ready === 1 ? 'repair is' : 'repairs are'} ready for you`;
   return totals.cases ? `Good morning. ${number(totals.cases)} flaky tests need a look` : 'Good morning. No flaky tests turned up';
 }

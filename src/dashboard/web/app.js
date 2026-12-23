@@ -115,7 +115,10 @@ async function start() {
   byId('run-select').replaceChildren(...runs.map(id => el('option', { value: id }, runLabel(id))));
   byId('run-select').value = runs.includes(wanted) ? wanted : runs[0];
   byId('run-picker').hidden = false;
-  byId('run-select').addEventListener('change', event => { stop(); open(event.target.value); });
+  byId('run-select').addEventListener('change', event => {
+    stop();
+    open(event.target.value).catch(error => fail(error.message));
+  });
   setInterval(refresh, 10_000);
   return open(byId('run-select').value);
 }

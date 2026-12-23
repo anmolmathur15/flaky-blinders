@@ -43,7 +43,7 @@
   <div class="lanes">
     <div class="lane-names" id="lane-names" aria-hidden="true"></div>
     <div class="track" id="track">
-      <canvas id="lane-canvas" aria-hidden="true"></canvas>
+      <canvas id="lane-canvas">When each agent was busy during the shift. The run log below lists the same activity.</canvas>
       <div class="playhead" id="playhead" aria-hidden="true"></div>
       <input type="range" id="scrub" min="0" max="1000" value="1000" step="1" aria-label="Time in the shift">
       <output class="tip" id="lane-tip" hidden></output>
@@ -58,7 +58,7 @@
     <div class="sheet">
       <h2 id="film-title">The night in 30 seconds</h2>
       <div class="screen">
-        <canvas id="film-canvas" width="1920" height="1080" role="img" aria-label="A short film of the orchestrator passing work between the five agents. The story is written out below."></canvas>
+        <canvas id="film-canvas" width="1920" height="1080">A short film of the orchestrator passing work between the five agents. The story is written out below.</canvas>
         <button type="button" id="film-start"><span>Watch the film</span></button>
       </div>
       <div class="film-controls">
@@ -107,7 +107,7 @@
         <label class="check"><input type="checkbox" id="log-raw"> Original wording</label>
       </div>
       <p class="count" id="log-count" role="status"></p>
-      <ol class="entries" id="entries" tabindex="0" aria-label="Log entries"></ol>
+      <ol class="entries" id="entries" aria-label="Log entries"></ol>
       <button type="button" id="more-log" hidden>Show older entries</button>
     </div>
   </section>

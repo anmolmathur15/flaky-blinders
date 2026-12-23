@@ -345,5 +345,7 @@ export function setUpFilm() {
   full.hidden = !document.fullscreenEnabled;
   full.addEventListener('click', () => byId('film-canvas').requestFullscreen().catch(() => { full.hidden = true; }));
   // The first frame is drawn before the lettering has loaded.
-  document.fonts.ready.then(() => { if (film) drawFilm(); });
+  document.fonts.ready
+    .then(() => { if (film) drawFilm(); })
+    .catch(() => { /* The film stays readable in the fallback lettering. */ });
 }
