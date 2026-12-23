@@ -9,6 +9,7 @@ import { readEvents, replay } from './report/replay.js';
 import { prepareWorkspace } from './tools/workspace.js';
 import { executeShift, startState, writeReport, type ShiftState } from './runtime/shift.js';
 import { RunStore } from './runtime/store.js';
+import { dashboardServer, exportDashboard } from './dashboard/server.js';
 
 const root = new URL('../', import.meta.url);
 const help = `Flaky Blinders
@@ -19,9 +20,12 @@ npm run shift -- run --target ../target --duration 6h30m
 npm run shift -- resume --run-id RUN_ID
 npm run shift -- report --run-id RUN_ID
 npm run shift -- replay --run-id RUN_ID --seconds 25
+npm run shift -- dashboard
+npm run shift -- dashboard --run-id RUN_ID --export dashboard.html
 
 The target must be an authorized Git checkout with pinned Jest 26 jasmine2 dependencies.
 Run options: --max-attempts, --max-cases, --max-model-requests, --interval, --timeout, --source-url.
+Dashboard options: --port, --runs-dir, --export.
 `;
 
 function prepareTirion(dir: string): void {
@@ -30,6 +34,24 @@ function prepareTirion(dir: string): void {
   mkdirSync(settings, { recursive: true, mode: 0o700 });
   writeFileSync(join(settings, 'user-settings.toml'), readFileSync(new URL('tirion-settings.toml', root)), { mode: 0o600 });
   process.env.TIRION_HOME = dirname(settings);
+}
+
+function openDashboard(options: ReturnType<typeof argumentsFor>): void {
+  const runs = resolve(options.runsDir);
+  if (options.exportPath) {
+    if (!options.runId) throw new Error('Export requires --run-id');
+    exportDashboard(runs, options.runId, resolve(options.exportPath));
+    console.log('Saved ' + options.exportPath);
+    return;
+  }
+  const server = dashboardServer(runs);
+  server.on('error', error => {
+    console.error('The dashboard could not start: ' + error.message + '. Try another --port.');
+    process.exitCode = 1;
+  });
+  server.listen(options.port, '127.0.0.1', () => {
+    console.log('Dashboard ready at http://127.0.0.1:' + options.port + ' (press Ctrl+C to close)');
+  });
 }
 
 async function main() {
@@ -43,6 +65,10 @@ async function main() {
     const result = await ask('Probe', { instruction: 'Submit the exact assessment: flaky-blinders-tool-ok', evidence: ['probe'] }, ['probe'], 30_000);
     if (result.assessment !== 'flaky-blinders-tool-ok') throw new Error('Unexpected tool probe result');
     console.log('Omega tool call succeeded. Chat Completions request contained no reasoning parameter.');
+    return;
+  }
+  if (options.command === 'dashboard') {
+    openDashboard(options);
     return;
   }
   if (options.command === 'plan') {

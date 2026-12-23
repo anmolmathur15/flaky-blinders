@@ -28,7 +28,8 @@ export function argumentsFor(argv: string[]) {
       'max-model-requests': { type: 'string', default: '48' },
       interval: { type: 'string', default: '12s' }, timeout: { type: 'string', default: '45s' },
       'run-id': { type: 'string' }, seconds: { type: 'string', default: '25' },
-      'source-url': { type: 'string' }, help: { type: 'boolean', short: 'h' },
+      'source-url': { type: 'string' }, port: { type: 'string', default: '4173' },
+      'runs-dir': { type: 'string', default: 'runs' }, export: { type: 'string' }, help: { type: 'boolean', short: 'h' },
     },
   });
   const integer = (raw: string, key: string, min: number, max: number) => {
@@ -53,5 +54,7 @@ export function argumentsFor(argv: string[]) {
     maxModelRequests: integer(values['max-model-requests'], '--max-model-requests', 1, 500),
     timeoutMs: duration(values.timeout), intervalMs: duration(values.interval),
   } || undefined;
-  return { command: positionals[0], config, runId, seconds: integer(values.seconds, '--seconds', 0, 600), help: values.help };
+  return { command: positionals[0], config, runId, seconds: integer(values.seconds, '--seconds', 0, 600), help: values.help,
+    port: integer(values.port, '--port', 1024, 65_535), runsDir: values['runs-dir'], exportPath: values.export,
+  };
 }

@@ -1,8 +1,35 @@
+<p align="center"><img src="docs/banner.svg" alt="Flaky Blinders. Catches flaky tests while you sleep" width="100%"></p>
+
+<p align="center">
+  <a href="https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders"><img src="https://sonarcloud.io/api/project_badges/measure?project=anmolmathur15_flaky-blinders&amp;metric=alert_status" alt="SonarQube quality gate"></a>
+  <a href="https://github.com/anmolmathur15/flaky-blinders/actions/workflows/ci.yml"><img src="https://github.com/anmolmathur15/flaky-blinders/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+</p>
+
 # Flaky Blinders
 
-Flaky Blinders finds Jest tests that change outcome when their execution order changes. It saves the smallest passing and failing orders it can reproduce, asks Tirion to propose a targeted repair, and checks that repair in fresh Jest processes before putting it in the morning report for human review.
+A flaky test passes one day and fails the next, on the same code. Flaky Blinders is a crew of five agents that hunts those tests overnight.
 
-Built for [Night Shift](https://www.wemakedevs.org/hackathons/nightshift). The [SonarQube Cloud project](https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders) covers Flaky Blinders itself.
+It finds Jest tests that change outcome when their execution order changes. It saves the smallest passing and failing orders it can reproduce, asks **Tirion** to propose a targeted repair, and checks that repair in fresh Jest processes before putting it in the morning report for human review.
+
+![The night in 30 seconds. An orchestrator passes work between the Hunter, Investigator, Fixer, Judge and Reporter, with charts from the real run](docs/night-in-30-seconds.gif)
+
+*The six-hour run in 30 seconds, drawn from its own log. The [dashboard](#dashboard) plays the same film.*
+
+Built for [Night Shift](https://www.wemakedevs.org/hackathons/nightshift).
+
+## One real night
+
+The [published overnight run](runs/nightshift-2026-12-22/report.md) worked unattended for 6 hours and 5 minutes on [jest-webextension-mock](https://github.com/clarkbw/jest-webextension-mock).
+
+| Result | Count |
+| --- | ---: |
+| Experiments | 1,733 |
+| Test results recorded | 42,554 |
+| Tests that both passed and failed on the same code | 58 of 173 |
+| Causes confirmed | 6 |
+| Tirion repair attempts | 11 |
+| Repairs ready for human review | 3 |
+| Cases left for a person after their repairs were rejected | 3 |
 
 ## Quick start
 
@@ -34,6 +61,21 @@ npm run shift -- report --run-id RUN_ID
 npm run shift -- replay --run-id RUN_ID --seconds 25
 ```
 
+### Dashboard
+
+```bash
+npm run build
+npm run shift -- dashboard
+```
+
+Open the address it prints. The page includes a 30-second film of the night, drawn from the run's own numbers. It replays the whole shift, shows what each agent was doing at any moment, and holds the morning report, the evidence for each flaky test and a searchable run log. It reads `runs/` and never starts, stops or edits a run. It updates by itself while a shift is in progress.
+
+A run folder needs only `events.jsonl` and `evidence/`, so a published run works without its private checkpoint. Use `--runs-dir` to read another folder. Save one run as a single page that opens without a server:
+
+```bash
+npm run shift -- dashboard --run-id RUN_ID --export dashboard.html
+```
+
 Open `runs/RUN_ID/report.md` for review decisions, exact reproductions, evidence, and diffs. The timestamped `events.jsonl` is the source for replay. Run workspaces and checkpoints are local and ignored by Git. Review evidence before sharing it.
 
 ## Published run evidence
@@ -59,10 +101,31 @@ Omega coordinates tool steps and supplies scoped model assessments. The experime
 
 The current adapter supports single-project Jest 26 Jasmine targets. Custom orders preserve `describe` boundaries. Timing perturbations, automatic PRs, and other test runners are outside this release.
 
-## SonarQube and development
+## Tirion
+
+Tirion writes every repair. For each confirmed case, the Fixer sends Tirion the failing order, the passing order, the error and one test file. Tirion answers with a revised file, working in its own copy of the project with tools denied. If the Judge rejects the patch, the reason goes back to Tirion for another attempt.
+
+In the overnight run Tirion made 11 attempts. The Judge approved 3 and rejected 8. Every patch is kept in the [run evidence](runs/nightshift-2026-12-22/evidence/).
+
+## SonarQube
+
+[SonarQube Cloud](https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders) analyses Flaky Blinders itself, and the badge at the top shows the current quality gate. The gate first failed on security and reliability. [Commit 8c12514](https://github.com/anmolmathur15/flaky-blinders/commit/8c1251442dc363d4da533f255ae649828c477698) fixed those findings and turned it green.
 
 GitHub Actions runs a clean npm install, TypeScript checking, and application tests. The linked SonarQube project can use automatic analysis of `main` through `.sonarcloud.properties`. To switch deliberately to CI analysis, turn off automatic analysis in SonarQube Cloud, set the GitHub repository variable `SONAR_ANALYSIS_MODE=ci`, and add the `SONAR_TOKEN` GitHub Actions secret. The CI analysis waits for the configured quality gate.
 
-Tirion and its Paderborn model contributed to development of the checkpoint store and reproduction minimizer and are used for repair proposals. Codex and its delegated agents assisted with implementation, verification, and documentation. The runtime uses the Omega TypeScript SDK and the Paderborn Chat Completions gateway.
+## How it was built
+
+- **Tirion** and its Paderborn model contributed to development of the checkpoint store and reproduction minimizer, and write the repair proposals.
+- **Omega** runs the agents through its TypeScript SDK and the Paderborn Chat Completions gateway.
+- **Codex** and its delegated agents assisted with implementation, verification, and documentation.
+- **Claude Code** built the dashboard in `src/dashboard/`, the film and the logo, and updated this README.
+
+## Team
+
+Built by team padercoders:
+
+- Anmol Mathur (team lead)
+- Niharika Aggarwal
+- Mitul Nasit
 
 See [setup and pilot measurements](SETUP.md), [implementation plan](PLAN.md), and [contributor instructions](AGENTS.md). Licensed under [MIT](LICENSE).

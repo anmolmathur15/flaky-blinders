@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flaky Blinders night shift</title>
+<meta name="claude:search" content="Interactive dashboard for a Flaky Blinders run. Scrub or replay the whole night shift, see what each agent was doing, read the morning report, compare test orders and patches, and search the run log. A street at night that turns to dawn sits above a newspaper-like report.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='46' fill='%23123034'/%3E%3Cpath d='M28 200c3-32 30-46 72-46s69 14 72 46z' fill='%230a1a1d'/%3E%3Cpath d='M78 158l22 22 22-22 10 10-32 32-32-32z' fill='%23ff8a62'/%3E%3Ccircle cx='100' cy='112' r='58' fill='%23ffe9bd'/%3E%3Cpath d='M57 117l12 13 22-25' fill='none' stroke='%231b7a6f' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M112 107l25 25m0-25l-25 25' fill='none' stroke='%23d6402a' stroke-width='12' stroke-linecap='round'/%3E%3Cg transform='rotate(-7 100 70)'%3E%3Cpath d='M23 88C16 47 57 24 101 24s86 23 78 64c-22-15-134-15-156 0z' fill='%23ff8a62'/%3E%3Cpath d='M101 26c-20 14-31 30-34 51m34-51c20 14 31 30 34 51' fill='none' stroke='%23b9502f' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='101' cy='24' r='7' fill='%23b9502f'/%3E%3Cpath d='M36 83c30-15 100-15 130 0 9 7 5 23-6 21-30-13-88-13-118 0-11 2-15-14-6-21z' fill='%237c2f1b'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="scene" id="scene">
+  <div class="sky" aria-hidden="true">
+    <div class="dawn" id="dawn"></div>
+    <svg id="heavens" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice"></svg>
+  </div>
+  <div class="topbar">
+    <strong class="brand"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="46" fill="#123034"/><path d="M28 200c3-32 30-46 72-46s69 14 72 46z" fill="#0a1a1d"/><path d="M78 158l22 22 22-22 10 10-32 32-32-32z" fill="#ff8a62"/><circle cx="100" cy="112" r="58" fill="#ffe9bd"/><path d="M57 117l12 13 22-25" fill="none" stroke="#1b7a6f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M112 107l25 25m0-25l-25 25" fill="none" stroke="#d6402a" stroke-width="12" stroke-linecap="round"/><g transform="rotate(-7 100 70)"><path d="M23 88C16 47 57 24 101 24s86 23 78 64c-22-15-134-15-156 0z" fill="#ff8a62"/><path d="M101 26c-20 14-31 30-34 51m34-51c20 14 31 30 34 51" fill="none" stroke="#b9502f" stroke-width="4" stroke-linecap="round"/><circle cx="101" cy="24" r="7" fill="#b9502f"/><path d="M36 83c30-15 100-15 130 0 9 7 5 23-6 21-30-13-88-13-118 0-11 2-15-14-6-21z" fill="#7c2f1b"/></g></svg>Flaky Blinders</strong>
+    <nav aria-label="Sections"><a href="#film">30-second film</a><a href="#report">Morning report</a><a href="#suspects">Suspects</a><a href="#log">Run log</a></nav>
+    <label class="runs" id="run-picker" hidden>Run <select id="run-select"></select></label>
+  </div>
+  <p class="banner" id="sample" hidden></p>
+  <div class="opening">
+    <div>
+      <h1 id="headline">Opening the night's records</h1>
+      <p class="speech" id="speech" aria-live="off"></p>
+    </div>
+    <p class="clock"><b id="clock">--:--</b><span id="clock-note"></span></p>
+  </div>
+  <svg id="street" viewBox="0 0 1200 330" role="img" aria-label="Five workshops, one for each agent. A window lights up while its agent works."></svg>
+  <div class="crew" id="crew" role="group" aria-label="Filter the run log by agent"></div>
+</header>
+
+<section class="shift" aria-label="Shift replay">
+  <div class="transport">
+    <button type="button" class="primary" id="play">Replay the night</button>
+    <label>Whole shift in <select id="speed"><option value="20">20 seconds</option><option value="45" selected>45 seconds</option><option value="120">2 minutes</option></select></label>
+    <button type="button" id="previous-moment">Previous moment</button>
+    <button type="button" id="next-moment">Next moment</button>
+    <span class="live">The replay slows down when the crew is busy</span>
+    <span class="live" id="live" hidden>Shift in progress, updating every 10 seconds</span>
+  </div>
+  <div class="lanes">
+    <div class="lane-names" id="lane-names" aria-hidden="true"></div>
+    <div class="track" id="track">
+      <canvas id="lane-canvas">When each agent was busy during the shift. The run log below lists the same activity.</canvas>
+      <div class="playhead" id="playhead" aria-hidden="true"></div>
+      <input type="range" id="scrub" min="0" max="1000" value="1000" step="1" aria-label="Time in the shift">
+      <output class="tip" id="lane-tip" hidden></output>
+    </div>
+  </div>
+  <div class="hours" id="hours" aria-hidden="true"></div>
+  <dl class="tally" id="tally"></dl>
+</section>
+
+<main>
+  <section class="film" id="film" aria-labelledby="film-title" hidden>
+    <div class="sheet">
+      <h2 id="film-title">The night in 30 seconds</h2>
+      <div class="screen">
+        <canvas id="film-canvas" width="1920" height="1080">A short film of the orchestrator passing work between the five agents. The story is written out below.</canvas>
+        <button type="button" id="film-start"><span>Watch the film</span></button>
+      </div>
+      <div class="film-controls">
+        <button type="button" id="film-play">Play</button>
+        <input type="range" id="film-scrub" min="0" max="30" step="0.01" value="0" aria-label="Position in the film">
+        <span id="film-time"></span>
+        <button type="button" id="film-full">Full screen</button>
+      </div>
+      <details><summary>Read the story instead</summary><ol id="film-story"></ol></details>
+    </div>
+  </section>
+
+  <section class="paper" id="report">
+    <div class="sheet">
+      <div class="masthead"><h2>Morning report</h2><p id="edition"></p></div>
+      <dl class="totals" id="totals"></dl>
+      <div class="cases">
+        <div class="queue" id="queue" role="tablist" aria-label="Flaky tests" aria-orientation="vertical"></div>
+        <article class="case" id="case" role="tabpanel" tabindex="-1"></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper suspects" id="suspects">
+    <div class="sheet">
+      <h2>The suspects</h2>
+      <p class="lede" id="suspect-summary"></p>
+      <div class="filters">
+        <label>Find a test <input type="search" id="suspect-search"></label>
+        <label>Suite <select id="suspect-suite"></select></label>
+      </div>
+      <ul class="key"><li><i class="mark failed"></i>Failed</li><li><i class="mark passed"></i>Passed</li></ul>
+      <div id="suspect-list"></div>
+      <button type="button" id="more-suspects" hidden>Show more tests</button>
+    </div>
+  </section>
+
+  <section class="ledger" id="log">
+    <div class="sheet">
+      <h2>Run log</h2>
+      <p class="lede" id="log-summary"></p>
+      <div class="filters">
+        <label>Search <input type="search" id="log-search"></label>
+        <label>Agent <select id="log-agent"></select></label>
+        <label>Show <select id="log-kind"><option value="all">Everything</option><option value="moments">Key moments</option><option value="problems">Problems</option></select></label>
+        <label class="check"><input type="checkbox" id="log-raw"> Original wording</label>
+      </div>
+      <p class="count" id="log-count" role="status"></p>
+      <ol class="entries" id="entries" aria-label="Log entries"></ol>
+      <button type="button" id="more-log" hidden>Show older entries</button>
+    </div>
+  </section>
+</main>
+<dialog id="experiment" aria-labelledby="experiment-title"></dialog>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
