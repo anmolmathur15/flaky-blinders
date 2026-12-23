@@ -10,7 +10,7 @@ const duties = {
   Hunter: 'Select a useful next experiment from the given options. Use the actual observed results.',
   Investigator: 'Explain the most plausible test dependency. Separate a confirmed reproduction from an inferred cause.',
   Fixer: 'Pass a concise evidence-based repair brief to Tirion. Scope it to the authorized test file.',
-  Judge: 'Summarize verification evidence, any newly failing tests and the remaining human review.',
+  Judge: 'Summarize verification evidence, the SonarQube result when available, any newly failing tests and the remaining human review.',
   Reporter: 'Summarize the completed shift, emphasizing actionable and unresolved cases.',
   Probe: 'Confirm tool interoperability. Submit the exact text requested by the caller.',
 } as const;

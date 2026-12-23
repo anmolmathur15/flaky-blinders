@@ -13,6 +13,8 @@ export interface ShiftEvent {
   message: string;
   caseId?: string;
   artifact?: string;
+  qualityGate?: string;
+  pullRequest?: string;
 }
 
 export function atomicText(path: string, text: string): void {

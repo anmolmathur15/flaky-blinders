@@ -115,13 +115,88 @@ In the overnight run Tirion made 11 attempts. The Judge approved 3 and rejected 
 
 ## SonarQube
 
+### Check candidate repairs on a target fork
+
+The Judge opens a draft PR after a Tirion candidate passes Jest. It waits
+for SonarQube to analyze that PR's exact head commit. A passing gate with
+zero unresolved issues moves the patch to human review. A failed gate
+returns findings to Tirion if another attempt is available. An unavailable
+result holds the candidate. The event log, report and dashboard record
+the decision and link to the PR.
+
+#### Prepare the live test
+
+1. Fork [jest-webextension-mock](https://github.com/clarkbw/jest-webextension-mock/fork)
+   under an account that can create branches and PRs on that fork. Keep its
+   default branch at `cdf594aae40d1cb7b26638ec5a2608ebf65e27db`.
+2. Import that **target fork** into SonarQube Cloud, enable PR analysis
+   and wait for its first default-branch analysis to finish. Copy the
+   target's project key. The SonarQube project for Flaky Blinders checks
+   the tool itself.
+3. Install Node.js 22.18 or newer and Tirion. The repair worker expects
+   Tirion at `~/.local/bin/tirion`.
+4. In a private terminal, set `UPB_API_KEY` for the Paderborn model used by
+   Omega and the headless Tirion worker. Set `TARGET_GITHUB_TOKEN` to a
+   GitHub token scoped to the target fork, with **Contents** and **Pull
+   requests** read/write. Keep both out of recordings, chat and Git.
+   The target SonarQube project must be public so the Judge can read its
+   results without a SonarQube token.
+
+#### Run one candidate with a small model-call budget
+
+From the Flaky Blinders feature branch, install and test first. These
+commands need no credentials.
+
+```bash
+npm ci
+npm test
+```
+
+Clone the target fork once, substituting your GitHub login for `YOUR_NAME`.
+If the folder already exists, confirm its pinned revision and reuse it.
+
+```bash
+git clone https://github.com/YOUR_NAME/jest-webextension-mock.git ../flaky-blinders-target
+git -C ../flaky-blinders-target checkout --detach cdf594aae40d1cb7b26638ec5a2608ebf65e27db
+```
+
+In the terminal where you configured the two credentials, run:
+
+```bash
+RUN_ID="sonar-gate-$(date +%Y%m%d-%H%M%S)"
+npm run shift -- run --target ../flaky-blinders-target --duration 15m \
+  --max-cases 1 --max-attempts 1 --max-model-requests 5 \
+  --sonar-repo YOUR_NAME/jest-webextension-mock --run-id "$RUN_ID"
+```
+
+Use `--sonar-project ACTUAL_PROJECT_KEY` if the target project key differs
+from `YOUR_NAME_jest-webextension-mock`. The rehearsal allows one case,
+one Tirion repair attempt and at most five Omega model requests. The
+15-minute deadline also covers local test execution and SonarQube polling.
+
+Find the `Judge quality-gate` line and PR link in the terminal or
+`runs/$RUN_ID/events.jsonl`. A `passed` or `failed` line means the Judge
+read an actual result. Check that the PR head matches the analyzed commit.
+An `unavailable` line means the candidate was held. Check that the target
+fork has PR analysis enabled, the PR received an analysis, and the project
+key matches. Read `runs/$RUN_ID/report.md` for the full decision.
+
+If the run was interrupted, use `npm run shift -- resume --run-id "$RUN_ID"`
+in the same terminal before the original deadline. Omega reuses the
+candidate branch and draft PR. Keep this rehearsal separate from the
+published overnight run. After the first live PR check appears in GitHub,
+the target owner can require it on the default branch. The tool leaves
+merge approval to a person.
+
+### Flaky Blinders project quality gate
+
 [SonarQube Cloud](https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders) analyses Flaky Blinders itself, and the badge at the top shows the current quality gate. The gate first failed on security and reliability. [Commit 8c12514](https://github.com/anmolmathur15/flaky-blinders/commit/8c1251442dc363d4da533f255ae649828c477698) fixed those findings and turned it green.
 
 GitHub Actions runs a clean npm install, TypeScript checking, and application tests. The linked SonarQube project can use automatic analysis of `main` through `.sonarcloud.properties`. To switch deliberately to CI analysis, turn off automatic analysis in SonarQube Cloud, set the GitHub repository variable `SONAR_ANALYSIS_MODE=ci`, and add the `SONAR_TOKEN` GitHub Actions secret. The CI analysis waits for the configured quality gate.
 
 ## How it was built
 
-- **Tirion** and its Paderborn model contributed to development of the checkpoint store and reproduction minimizer, and write the repair proposals.
+- **Tirion** and its Paderborn model contributed to development of the checkpoint store and reproduction minimizer, and write the repair proposals. Tirion also drafted the candidate PR checker. Codex reviewed and revised its request handling before integration.
 - **Omega** runs the agents through its TypeScript SDK and the Paderborn Chat Completions gateway.
 - **Codex** and its delegated agents assisted with implementation, verification, and documentation.
 - **Claude Code** built the dashboard in `src/dashboard/`, the film and the logo, and updated this README.

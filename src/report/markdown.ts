@@ -8,6 +8,8 @@ export interface ShiftEvent {
   message: string;
   caseId?: string;
   artifact?: string;
+  qualityGate?: string;
+  pullRequest?: string;
 }
 export interface ReportExperiment {
   id: string;
@@ -41,6 +43,7 @@ export interface ReportCase {
     diff?: string;
     experimentIds: string[];
     qualityGate: string;
+    pullRequest?: string;
     patchFingerprint?: string;
     tirionEvidenceHash?: string;
   }[];
@@ -112,6 +115,9 @@ export function renderReport(summary: ReportSummary): string {
       if (repair.diff) lines.push('  - ' + pathLink(repair.diff, 'Review diff'));
       if (refs.length) lines.push('  - Before and after evidence · ' + refs.join(', '));
       lines.push('  - ' + safe(repair.qualityGate));
+      if (repair.pullRequest && /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/pull\/[1-9]\d*$/.test(repair.pullRequest)) {
+        lines.push('  - [Review draft pull request](' + repair.pullRequest + ')');
+      }
     }
     lines.push('');
   }

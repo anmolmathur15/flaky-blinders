@@ -10,6 +10,7 @@ export interface ShiftConfig {
   intervalMs: number;
   timeoutMs: number;
   sourceUrl?: string;
+  sonar?: { repository: string; projectKey: string };
 }
 
 export function duration(value: string): number {
@@ -23,6 +24,7 @@ export function duration(value: string): number {
 export function argumentsFor(argv: string[]) {
   const { positionals, values } = parseArgs({
     args: argv, allowPositionals: true, options: {
+      'sonar-repo': { type: 'string' }, 'sonar-project': { type: 'string' },
       target: { type: 'string' }, duration: { type: 'string', default: '6h30m' },
       'max-attempts': { type: 'string', default: '2' }, 'max-cases': { type: 'string', default: '4' },
       'max-model-requests': { type: 'string', default: '48' },
@@ -47,7 +49,16 @@ export function argumentsFor(argv: string[]) {
   if (sourceUrl && !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(sourceUrl)) {
     throw new Error('Use a GitHub repository URL without a revision for --source-url');
   }
+  const repository = values['sonar-repo'];
+  const project = values['sonar-project'];
+  if (repository !== undefined || project !== undefined) {
+    if (positionals[0] !== 'run' || !target || !repository || !/^[a-z0-9][a-z0-9-]{0,38}\/[a-z0-9_][\w.-]{0,99}$/i.test(repository)) {
+      throw new Error('Use --sonar-repo OWNER/NAME on a new run with --target');
+    }
+    if (project !== undefined && !/^[\w.:-]{1,200}$/.test(project)) throw new Error('Invalid --sonar-project key');
+  }
   const config: ShiftConfig | undefined = target && {
+    sonar: repository ? { repository, projectKey: project ?? repository.replace('/', '_') } : undefined,
     target: resolve(target), sourceUrl, durationMs: duration(values.duration),
     maxAttempts: integer(values['max-attempts'], '--max-attempts', 0, 5),
     maxCases: integer(values['max-cases'], '--max-cases', 1, 100),
