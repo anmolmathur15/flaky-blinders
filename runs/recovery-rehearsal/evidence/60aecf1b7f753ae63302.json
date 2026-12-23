@@ -1,0 +1,10 @@
+{
+  "exitReason": "timeout",
+  "durationMs": 504,
+  "tests": [],
+  "actualOrder": [],
+  "artifactPath": "<app>/runs/recovery-rehearsal/evidence/60aecf1b7f753ae63302.json",
+  "exitCode": null,
+  "stdout": "",
+  "stderr": ""
+}

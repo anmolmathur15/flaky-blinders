@@ -1,0 +1,28 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1427,
+  "tests": [
+    {
+      "id": "__tests__/webNavigation.test.js::browser.webNavigation onHistoryStateUpdated listener",
+      "suite": "__tests__/webNavigation.test.js",
+      "fullName": "browser.webNavigation onHistoryStateUpdated listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/webNavigation.test.js::browser.webNavigation onCompleted listener",
+      "suite": "__tests__/webNavigation.test.js",
+      "fullName": "browser.webNavigation onCompleted listener",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/webNavigation.test.js::browser.webNavigation onHistoryStateUpdated listener",
+    "__tests__/webNavigation.test.js::browser.webNavigation onCompleted listener"
+  ],
+  "artifactPath": "30ef7c06128a07bbd234.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/webNavigation.test.js\n  browser.webNavigation\n    ✓ onHistoryStateUpdated listener (1 ms)\n    ✓ onCompleted listener\n\nTest Suites: 1 passed, 1 total\nTests:       2 passed, 2 total\nSnapshots:   0 total\nTime:        1.049 s\nRan all test suites within paths \"<target>/__tests__/webNavigation.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-nOO5Sx/result.json\n"
+}

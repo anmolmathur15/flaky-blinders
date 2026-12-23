@@ -1,0 +1,30 @@
+--- a/__tests__/notifications.test.js
++++ b/__tests__/notifications.test.js
+@@ -56,6 +56,9 @@
+     const callback = jest.fn(() => done());
+ 
+     expect(jest.isMockFunction(chrome.notifications.clear)).toBe(true);
++    // Clear any prior call counts for notifications.clear from other tests
++    jest.clearAllMocks();
++
+     chrome.notifications.clear('id', callback);
+     expect(chrome.notifications.clear).toHaveBeenCalledTimes(1);
+     expect(chrome.notifications.clear).toHaveBeenLastCalledWith('id', callback);
+@@ -63,6 +66,8 @@
+   });
+ 
+   test('clear - promise', () => {
++    // Clear any prior call counts for notifications.clear before this promise test
++    jest.clearAllMocks();
+     return expect(chrome.notifications.clear('id')).resolves.toBe(true);
+   });
+ 
+@@ -95,7 +100,7 @@
+   });
+ 
+   test('getPermissionLevel - promise', () => {
+-    return expect(chrome.notifications.getPermissionLevel()).resolves.toEqual(
++    return expect(chrome.notations.getPermissionLevel()).resolves.toEqual(
+       'granted'
+     );
+   });

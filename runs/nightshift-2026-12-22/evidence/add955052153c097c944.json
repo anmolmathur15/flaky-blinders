@@ -1,0 +1,44 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1064,
+  "tests": [
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputChanged.addListener",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toBeCalled()\n\nExpected number of calls: >= 1\nReceived number of calls:    0\n    at Object.<anonymous> (<target>/__tests__/omnibox.test.js:20:53)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputEntered.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.setDefaultSuggestion",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputStarted.addListener",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener"
+  ],
+  "artifactPath": "add955052153c097c944.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/omnibox.test.js\n  ✕ chrome.omnibox.onInputChanged.addListener (1 ms)\n  ✓ chrome.omnibox.onInputEntered.addListener (1 ms)\n  ✓ chrome.omnibox.setDefaultSuggestion\n  ✓ chrome.omnibox.onInputStarted.addListener\n\n  ● chrome.omnibox.onInputChanged.addListener\n\n    expect(jest.fn()).toBeCalled()\n\n    Expected number of calls: >= 1\n    Received number of calls:    0\n\n      18 |   );\n      19 |   chrome.omnibox.onInputChanged.addListener(() => {});\n    > 20 |   expect(chrome.omnibox.onInputStarted.addListener).toBeCalled();\n         |                                                     ^\n      21 | });\n      22 |\n      23 | test('chrome.omnibox.onInputEntered.addListener', () => {\n\n      at Object.<anonymous> (__tests__/omnibox.test.js:20:53)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 3 passed, 4 total\nSnapshots:   0 total\nTime:        0.706 s\nRan all test suites within paths \"<target>/__tests__/omnibox.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-Mls1DE/result.json\n"
+}

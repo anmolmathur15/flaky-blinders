@@ -1,0 +1,29 @@
+--- a/__tests__/commands.test.js
++++ b/__tests__/commands.test.js
+@@ -1,19 +1,24 @@
+ describe('browser.commands', () => {
++  afterEach(() => {
++    jest.clearAllMocks();
++  });
++
+   test('getAll', (done) => {
+     const callback = jest.fn(() => done());
+     expect(jest.isMockFunction(browser.commands.getAll)).toBe(true);
+     browser.commands.getAll(callback);
+     expect(browser.commands.getAll).toHaveBeenCalledTimes(1);
+-    expect(callback).toBeCalled();
++    expect(callback).toHaveBeenCalled();
+   });
+   test('getAll promise', () => {
++    expect(jest.isMockFunction(browser.commands.getAll)).toBe(true);
+     return expect(browser.commands.getAll()).resolves.toBeUndefined();
+   });
+   test('onCommand.addListener', () => {
+     expect(jest.isMockFunction(browser.commands.onCommand.addListener)).toBe(
+       true
+     );
+-    browser.commands.onCommand.addListener(() => {});
++    browser.commands.onCommand.addListener(jest.fn());
+     expect(browser.commands.onCommand.addListener).toHaveBeenCalledTimes(1);
+   });
+ });

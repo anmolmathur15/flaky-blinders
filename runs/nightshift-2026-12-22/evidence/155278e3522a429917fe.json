@@ -1,0 +1,60 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1065,
+  "tests": [
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.onAdded.addListener",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.onAdded.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.getAll",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.getAll",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.contains",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.contains",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.onRemoved.addListener",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.onRemoved.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.request",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.request",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.remove",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.remove",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/permissions.test.js::chrome.permissions.onAdded.addListener",
+    "__tests__/permissions.test.js::chrome.permissions.getAll",
+    "__tests__/permissions.test.js::chrome.permissions.contains",
+    "__tests__/permissions.test.js::chrome.permissions.onRemoved.addListener",
+    "__tests__/permissions.test.js::chrome.permissions.request",
+    "__tests__/permissions.test.js::chrome.permissions.remove"
+  ],
+  "artifactPath": "155278e3522a429917fe.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/permissions.test.js\n  ✓ chrome.permissions.onAdded.addListener (1 ms)\n  ✓ chrome.permissions.getAll\n  ✓ chrome.permissions.contains\n  ✓ chrome.permissions.onRemoved.addListener\n  ✓ chrome.permissions.request (1 ms)\n  ✓ chrome.permissions.remove\n\nTest Suites: 1 passed, 1 total\nTests:       6 passed, 6 total\nSnapshots:   0 total\nTime:        0.73 s\nRan all test suites within paths \"<target>/__tests__/permissions.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-Llap70/result.json\n"
+}

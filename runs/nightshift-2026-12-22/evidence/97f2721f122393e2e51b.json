@@ -1,0 +1,188 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1127,
+  "tests": [
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads show",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads show",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads pause",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads pause",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads acceptDanger Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads acceptDanger Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads erase Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads erase Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads setShelfEnabled",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads setShelfEnabled",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads cancel",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads cancel",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads open",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads open",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads showDefaultFolder",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads showDefaultFolder",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads removeFile Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads removeFile Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads download",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads download",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads erase",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads erase",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/downloads.test.js:53:36)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads pause Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads pause Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads getFileIcon",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads getFileIcon",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads download Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads download Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads removeFile",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads removeFile",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/downloads.test.js:106:41)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads search",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads search",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads resume Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads resume Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads search Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads search Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads cancel Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads cancel Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads acceptDanger",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads acceptDanger",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/downloads.test.js:8:43)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads getFileIcon Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads getFileIcon Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads resume",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads resume",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/downloads.test.js:121:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    }
+  ],
+  "actualOrder": [
+    "__tests__/downloads.test.js::browser.downloads show",
+    "__tests__/downloads.test.js::browser.downloads pause",
+    "__tests__/downloads.test.js::browser.downloads acceptDanger Promise",
+    "__tests__/downloads.test.js::browser.downloads erase Promise",
+    "__tests__/downloads.test.js::browser.downloads setShelfEnabled",
+    "__tests__/downloads.test.js::browser.downloads cancel",
+    "__tests__/downloads.test.js::browser.downloads open",
+    "__tests__/downloads.test.js::browser.downloads showDefaultFolder",
+    "__tests__/downloads.test.js::browser.downloads removeFile Promise",
+    "__tests__/downloads.test.js::browser.downloads download",
+    "__tests__/downloads.test.js::browser.downloads erase",
+    "__tests__/downloads.test.js::browser.downloads pause Promise",
+    "__tests__/downloads.test.js::browser.downloads getFileIcon",
+    "__tests__/downloads.test.js::browser.downloads download Promise",
+    "__tests__/downloads.test.js::browser.downloads removeFile",
+    "__tests__/downloads.test.js::browser.downloads search",
+    "__tests__/downloads.test.js::browser.downloads resume Promise",
+    "__tests__/downloads.test.js::browser.downloads search Promise",
+    "__tests__/downloads.test.js::browser.downloads cancel Promise",
+    "__tests__/downloads.test.js::browser.downloads acceptDanger",
+    "__tests__/downloads.test.js::browser.downloads getFileIcon Promise",
+    "__tests__/downloads.test.js::browser.downloads resume"
+  ],
+  "artifactPath": "97f2721f122393e2e51b.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/downloads.test.js\n  browser.downloads\n    ✓ show (1 ms)\n    ✓ pause\n    ✓ acceptDanger Promise\n    ✓ erase Promise\n    ✓ setShelfEnabled\n    ✓ cancel (1 ms)\n    ✓ open\n    ✓ showDefaultFolder\n    ✓ removeFile Promise\n    ✓ download\n    ✕ erase (1 ms)\n    ✓ pause Promise\n    ✓ getFileIcon\n    ✓ download Promise\n    ✕ removeFile (1 ms)\n    ✓ search\n    ✓ resume Promise\n    ✓ search Promise\n    ✓ cancel Promise\n    ✕ acceptDanger\n    ✓ getFileIcon Promise\n    ✕ resume\n\n  ● browser.downloads › erase\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      51 |     expect(jest.isMockFunction(chrome.downloads.erase)).toBe(true);\n      52 |     chrome.downloads.erase(query, callback);\n    > 53 |     expect(chrome.downloads.erase).toHaveBeenCalledTimes(1);\n         |                                    ^\n      54 |     expect(chrome.downloads.erase).toHaveBeenLastCalledWith(query, callback);\n      55 |     expect(callback).toHaveBeenCalled();\n      56 |   });\n\n      at Object.<anonymous> (__tests__/downloads.test.js:53:36)\n\n  ● browser.downloads › removeFile\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      104 |     expect(jest.isMockFunction(chrome.downloads.removeFile)).toBe(true);\n      105 |     chrome.downloads.removeFile(downloadId, callback);\n    > 106 |     expect(chrome.downloads.removeFile).toHaveBeenCalledTimes(1);\n          |                                         ^\n      107 |     expect(chrome.downloads.removeFile).toHaveBeenLastCalledWith(downloadId, callback);\n      108 |     expect(callback).toHaveBeenCalled();\n      109 |   });\n\n      at Object.<anonymous> (__tests__/downloads.test.js:106:41)\n\n  ● browser.downloads › acceptDanger\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n       6 |     expect(jest.isMockFunction(chrome.downloads.acceptDanger)).toBe(true);\n       7 |     chrome.downloads.acceptDanger(downloadId, callback);\n    >  8 |     expect(chrome.downloads.acceptDanger).toHaveBeenCalledTimes(1);\n         |                                           ^\n       9 |     expect(chrome.downloads.acceptDanger).toHaveBeenLastCalledWith(downloadId, callback);\n      10 |     expect(callback).toHaveBeenCalled();\n      11 |   });\n\n      at Object.<anonymous> (__tests__/downloads.test.js:8:43)\n\n  ● browser.downloads › resume\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      119 |     expect(jest.isMockFunction(chrome.downloads.resume)).toBe(true);\n      120 |     chrome.downloads.resume(downloadId, callback);\n    > 121 |     expect(chrome.downloads.resume).toHaveBeenCalledTimes(1);\n          |                                     ^\n      122 |     expect(chrome.downloads.resume).toHaveBeenLastCalledWith(downloadId, callback);\n      123 |     expect(callback).toHaveBeenCalled();\n      124 |   });\n\n      at Object.<anonymous> (__tests__/downloads.test.js:121:37)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 18 passed, 22 total\nSnapshots:   0 total\nTime:        0.78 s\nRan all test suites within paths \"<target>/__tests__/downloads.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-5UUXgn/result.json\n"
+}

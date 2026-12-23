@@ -1,0 +1,372 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1111,
+  "tests": [
+    {
+      "id": "__tests__/storage.test.js::browser.storage local real scenario",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local real scenario",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local getBytesInUse",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local getBytesInUse",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local clear promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local clear promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local clear",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local clear",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 3\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:105:31)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local set",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local set",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:85:29)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get a invalid key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get a invalid key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 4\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get an array key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get an array key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 5\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get a string key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get a string key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 6\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get an object key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get an object key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 7\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local set promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local set promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local remove",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local remove",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:95:32)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local getBytesInUse promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local getBytesInUse promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local remove promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync getBytesInUse",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync getBytesInUse",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync set promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync set promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync clear",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync clear",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync remove",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync remove",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync remove promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get an object key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get an object key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get a invalid key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get a invalid key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get a string key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get a string key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get an array key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get an array key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync clear promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync clear promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync real scenario",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync real scenario",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync getBytesInUse promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync getBytesInUse promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync set",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync set",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:85:29)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get promise",
+      "status": "failed",
+      "failure": "Error: expect(received).resolves.toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n  Object {\n-   \"key\": undefined,\n+   \"key\": \"foo\",\n  }\n    at Object.toEqual (<target>/node_modules/expect/build/index.js:198:20)\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:69:50)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get promise",
+      "status": "failed",
+      "failure": "Error: expect(received).resolves.toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n  Object {\n-   \"key\": undefined,\n+   \"key\": \"foo\",\n  }\n    at Object.toEqual (<target>/node_modules/expect/build/index.js:198:20)\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:69:50)\n    at Object.asyncJestTest (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed getBytesInUse promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed getBytesInUse promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed getBytesInUse",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed getBytesInUse",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:75:39)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed remove promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed real scenario",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed real scenario",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get a invalid key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get a invalid key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 5\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get a string key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get a string key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 6\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get an array key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get an array key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 7\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get an object key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get an object key",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 8\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:59:31)\n    at Object.asyncJestLifecycle (<target>/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:58:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed set promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed set promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed set",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed set",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 3\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:85:29)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed clear promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed clear promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed clear",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed clear",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 3\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:105:31)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed remove",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed remove",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 3\n    at Object.<anonymous> (<target>/__tests__/storage.test.js:95:32)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage onChanged.addListener",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage onChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage onChanged.removeListener",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage onChanged.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage onChanged.hasListener",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage onChanged.hasListener",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/storage.test.js::browser.storage local real scenario",
+    "__tests__/storage.test.js::browser.storage local getBytesInUse",
+    "__tests__/storage.test.js::browser.storage local clear promise",
+    "__tests__/storage.test.js::browser.storage local clear",
+    "__tests__/storage.test.js::browser.storage local set",
+    "__tests__/storage.test.js::browser.storage local get a invalid key",
+    "__tests__/storage.test.js::browser.storage local get an array key",
+    "__tests__/storage.test.js::browser.storage local get a string key",
+    "__tests__/storage.test.js::browser.storage local get an object key",
+    "__tests__/storage.test.js::browser.storage local set promise",
+    "__tests__/storage.test.js::browser.storage local remove",
+    "__tests__/storage.test.js::browser.storage local get promise",
+    "__tests__/storage.test.js::browser.storage local getBytesInUse promise",
+    "__tests__/storage.test.js::browser.storage local remove promise",
+    "__tests__/storage.test.js::browser.storage sync getBytesInUse",
+    "__tests__/storage.test.js::browser.storage sync set promise",
+    "__tests__/storage.test.js::browser.storage sync clear",
+    "__tests__/storage.test.js::browser.storage sync remove",
+    "__tests__/storage.test.js::browser.storage sync remove promise",
+    "__tests__/storage.test.js::browser.storage sync get an object key",
+    "__tests__/storage.test.js::browser.storage sync get a invalid key",
+    "__tests__/storage.test.js::browser.storage sync get a string key",
+    "__tests__/storage.test.js::browser.storage sync get an array key",
+    "__tests__/storage.test.js::browser.storage sync clear promise",
+    "__tests__/storage.test.js::browser.storage sync real scenario",
+    "__tests__/storage.test.js::browser.storage sync getBytesInUse promise",
+    "__tests__/storage.test.js::browser.storage sync set",
+    "__tests__/storage.test.js::browser.storage sync get promise",
+    "__tests__/storage.test.js::browser.storage managed get promise",
+    "__tests__/storage.test.js::browser.storage managed getBytesInUse promise",
+    "__tests__/storage.test.js::browser.storage managed getBytesInUse",
+    "__tests__/storage.test.js::browser.storage managed remove promise",
+    "__tests__/storage.test.js::browser.storage managed real scenario",
+    "__tests__/storage.test.js::browser.storage managed get a invalid key",
+    "__tests__/storage.test.js::browser.storage managed get a string key",
+    "__tests__/storage.test.js::browser.storage managed get an array key",
+    "__tests__/storage.test.js::browser.storage managed get an object key",
+    "__tests__/storage.test.js::browser.storage managed set promise",
+    "__tests__/storage.test.js::browser.storage managed set",
+    "__tests__/storage.test.js::browser.storage managed clear promise",
+    "__tests__/storage.test.js::browser.storage managed clear",
+    "__tests__/storage.test.js::browser.storage managed remove",
+    "__tests__/storage.test.js::browser.storage onChanged.addListener",
+    "__tests__/storage.test.js::browser.storage onChanged.removeListener",
+    "__tests__/storage.test.js::browser.storage onChanged.hasListener"
+  ],
+  "artifactPath": "25fca3bdcbe855f448cb.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/storage.test.js\n  browser.storage\n    ✓ onChanged.addListener\n    ✓ onChanged.removeListener\n    ✓ onChanged.hasListener\n    local\n      ✓ real scenario (2 ms)\n      ✓ getBytesInUse\n      ✓ clear promise\n      ✕ clear (2 ms)\n      ✕ set (1 ms)\n      ✓ set promise\n      ✕ remove\n      ✓ get promise\n      ✓ getBytesInUse promise\n      ✓ remove promise\n      get\n        ✕ a invalid key\n        ✕ an array key\n        ✕ a string key\n        ✕ an object key (1 ms)\n    sync\n      ✓ getBytesInUse\n      ✓ set promise\n      ✓ clear\n      ✓ remove\n      ✓ remove promise\n      ✓ clear promise\n      ✓ real scenario\n      ✓ getBytesInUse promise\n      ✕ set\n      ✕ get promise (1 ms)\n      get\n        ✓ an object key\n        ✓ a invalid key\n        ✓ a string key\n        ✓ an array key (1 ms)\n    managed\n      ✕ get promise\n      ✓ getBytesInUse promise\n      ✕ getBytesInUse\n      ✓ remove promise (1 ms)\n      ✓ real scenario\n      ✓ set promise\n      ✕ set\n      ✓ clear promise\n      ✕ clear (1 ms)\n      ✕ remove (1 ms)\n      get\n        ✕ a invalid key (1 ms)\n        ✕ a string key\n        ✕ an array key\n        ✕ an object key\n\n  ● browser.storage › local › clear\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 3\n\n      103 |         expect(jest.isMockFunction(browser.storage.sync.clear)).toBe(true);\n      104 |         storage.clear(callback);\n    > 105 |         expect(storage.clear).toHaveBeenCalledTimes(1);\n          |                               ^\n      106 |         expect(callback).toBeCalled();\n      107 |       });\n      108 |       test('clear promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:105:31)\n\n  ● browser.storage › local › set\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      83 |         expect(jest.isMockFunction(storage.set)).toBe(true);\n      84 |         storage.set({ key: 'foo' }, callback);\n    > 85 |         expect(storage.set).toHaveBeenCalledTimes(1);\n         |                             ^\n      86 |         expect(callback).toBeCalled();\n      87 |       });\n      88 |       test('set promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:85:29)\n\n  ● browser.storage › local › get › a invalid key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 4\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › local › get › an array key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 5\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › local › get › a string key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 6\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › local › get › an object key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 7\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › local › remove\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      93 |         expect(jest.isMockFunction(storage.remove)).toBe(true);\n      94 |         storage.remove('key', callback);\n    > 95 |         expect(storage.remove).toHaveBeenCalledTimes(1);\n         |                                ^\n      96 |         expect(callback).toBeCalled();\n      97 |       });\n      98 |       test('remove promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:95:32)\n\n  ● browser.storage › sync › set\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      83 |         expect(jest.isMockFunction(storage.set)).toBe(true);\n      84 |         storage.set({ key: 'foo' }, callback);\n    > 85 |         expect(storage.set).toHaveBeenCalledTimes(1);\n         |                             ^\n      86 |         expect(callback).toBeCalled();\n      87 |       });\n      88 |       test('set promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:85:29)\n\n  ● browser.storage › sync › get promise\n\n    expect(received).resolves.toEqual(expected) // deep equality\n\n    - Expected  - 1\n    + Received  + 1\n\n      Object {\n    -   \"key\": undefined,\n    +   \"key\": \"foo\",\n      }\n\n      67 |       test('get promise', () => {\n      68 |         const key = 'key';\n    > 69 |         return expect(storage.get(key)).resolves.toEqual({ key: undefined });\n         |                                                  ^\n      70 |       });\n      71 |       test('getBytesInUse', (done) => {\n      72 |         const callback = jest.fn(() => done());\n\n      at Object.toEqual (node_modules/expect/build/index.js:198:20)\n      at Object.<anonymous> (__tests__/storage.test.js:69:50)\n\n  ● browser.storage › managed › get promise\n\n    expect(received).resolves.toEqual(expected) // deep equality\n\n    - Expected  - 1\n    + Received  + 1\n\n      Object {\n    -   \"key\": undefined,\n    +   \"key\": \"foo\",\n      }\n\n      67 |       test('get promise', () => {\n      68 |         const key = 'key';\n    > 69 |         return expect(storage.get(key)).resolves.toEqual({ key: undefined });\n         |                                                  ^\n      70 |       });\n      71 |       test('getBytesInUse', (done) => {\n      72 |         const callback = jest.fn(() => done());\n\n      at Object.toEqual (node_modules/expect/build/index.js:198:20)\n      at Object.<anonymous> (__tests__/storage.test.js:69:50)\n\n  ● browser.storage › managed › getBytesInUse\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      73 |         expect(jest.isMockFunction(storage.getBytesInUse)).toBe(true);\n      74 |         storage.getBytesInUse('key', callback);\n    > 75 |         expect(storage.getBytesInUse).toHaveBeenCalledTimes(1);\n         |                                       ^\n      76 |         expect(callback).toBeCalled();\n      77 |       });\n      78 |       test('getBytesInUse promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:75:39)\n\n  ● browser.storage › managed › get › a invalid key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 5\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › managed › get › a string key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 6\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › managed › get › an array key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 7\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › managed › get › an object key\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 8\n\n      57 |         });\n      58 |         afterEach(() => {\n    > 59 |           expect(storage.get).toHaveBeenCalledTimes(1);\n         |                               ^\n      60 |           storage.clear();\n      61 |           storage.get.mockClear();\n      62 |           storage.set.mockClear();\n\n      at Object.<anonymous> (__tests__/storage.test.js:59:31)\n\n  ● browser.storage › managed › set\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 3\n\n      83 |         expect(jest.isMockFunction(storage.set)).toBe(true);\n      84 |         storage.set({ key: 'foo' }, callback);\n    > 85 |         expect(storage.set).toHaveBeenCalledTimes(1);\n         |                             ^\n      86 |         expect(callback).toBeCalled();\n      87 |       });\n      88 |       test('set promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:85:29)\n\n  ● browser.storage › managed › clear\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 3\n\n      103 |         expect(jest.isMockFunction(browser.storage.sync.clear)).toBe(true);\n      104 |         storage.clear(callback);\n    > 105 |         expect(storage.clear).toHaveBeenCalledTimes(1);\n          |                               ^\n      106 |         expect(callback).toBeCalled();\n      107 |       });\n      108 |       test('clear promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:105:31)\n\n  ● browser.storage › managed › remove\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 3\n\n      93 |         expect(jest.isMockFunction(storage.remove)).toBe(true);\n      94 |         storage.remove('key', callback);\n    > 95 |         expect(storage.remove).toHaveBeenCalledTimes(1);\n         |                                ^\n      96 |         expect(callback).toBeCalled();\n      97 |       });\n      98 |       test('remove promise', () => {\n\n      at Object.<anonymous> (__tests__/storage.test.js:95:32)\n\nTest Suites: 1 failed, 1 total\nTests:       18 failed, 27 passed, 45 total\nSnapshots:   0 total\nTime:        0.752 s\nRan all test suites within paths \"<target>/__tests__/storage.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-UfhEM5/result.json\n"
+}

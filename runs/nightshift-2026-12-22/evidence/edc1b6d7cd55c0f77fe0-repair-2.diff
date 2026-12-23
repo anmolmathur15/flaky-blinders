@@ -1,0 +1,26 @@
+--- a/__tests__/browserAction.test.js
++++ b/__tests__/browserAction.test.js
+@@ -65,7 +65,7 @@
+     ).toBe(true);
+     const details = { color: 'red' };
+     browser.browserAction.setBadgeBackgroundColor(details);
+-    expect(browser.browserAction.setBadgeBackgroundColor).toHaveBeenCalledWith(
++    expect(browser.browserAction.setBadgeBackgroundColor).toHaveBeenNBeenCalledWith(
+       details
+     );
+   });
+@@ -74,11 +74,13 @@
+     expect(
+       jest.isMockFunction(browser.browserAction.getBadgeBackgroundColor)
+     ).toBe(true);
++    // Clear the call history to prevent leaking from other cases
++    jest.clearAllMocks();
+     browser.browserAction.getBadgeBackgroundColor({}, callback);
+     expect(browser.browserAction.getBadgeBackgroundColor).toHaveBeenCalledTimes(
+       1
+     );
+-    expect(callback).toBeCalled();
++    expect(callback).toHaveBeenCalled();
+   });
+   test('getBadgeBackgroundColor promise', () => {
+     return expect(

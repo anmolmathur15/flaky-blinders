@@ -1,0 +1,44 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1486,
+  "tests": [
+    {
+      "id": "__tests__/setup.test.js::globals chrome",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals chrome",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals browser",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals browser",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals for firefox cloneInto",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals for firefox cloneInto",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals for firefox exportFunction",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals for firefox exportFunction",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/setup.test.js::globals chrome",
+    "__tests__/setup.test.js::globals browser",
+    "__tests__/setup.test.js::globals for firefox cloneInto",
+    "__tests__/setup.test.js::globals for firefox exportFunction"
+  ],
+  "artifactPath": "a29c95c79c9653594dde.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/setup.test.js\n  globals\n    ✓ chrome (1 ms)\n    ✓ browser\n  globals for firefox\n    ✓ cloneInto (1 ms)\n    ✓ exportFunction\n\nTest Suites: 1 passed, 1 total\nTests:       4 passed, 4 total\nSnapshots:   0 total\nTime:        1.081 s\nRan all test suites within paths \"<target>/__tests__/setup.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-uqykL3/result.json\n"
+}

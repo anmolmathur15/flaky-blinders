@@ -1,0 +1,10 @@
+{
+  "exitReason": "error",
+  "durationMs": 1204,
+  "tests": [],
+  "actualOrder": [],
+  "artifactPath": "a1928d74c6e73079f8d2.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/tabs.test.js\n  ● Test suite failed to run\n\n    SyntaxError: <target>/__tests__/tabs.test.js: Unexpected token, expected \",\" (129:0)\n\n      127 |   });\n      128 |   test('sendMessage listener', (d\n    > 129 | one) => {\n          | ^\n      130 |     const listener = jest.fn();\n      131 |     browser.runtime.onMessage.addListener(listener);\n      132 |     chrome.tabs.sendMessage(1, { test: 'message' }, done);\n\n      at instantiate (node_modules/@babel/core/node_modules/@babel/parser/src/parse-error/credentials.js:61:22)\n      at toParseError (node_modules/@babel/core/node_modules/@babel/parser/src/parse-error.js:58:12)\n      at Parser.raise (node_modules/@babel/core/node_modules/@babel/parser/src/tokenizer/index.js:1736:19)\n      at Parser.unexpected (node_modules/@babel/core/node_modules/@babel/parser/src/tokenizer/index.js:1781:16)\n      at Parser.expect (node_modules/@babel/core/node_modules/@babel/parser/src/parser/util.js:153:28)\n      at Parser.parseParenAndDistinguishExpression (node_modules/@babel/core/node_modules/@babel/parser/src/parser/expression.js:1698:14)\n      at Parser.parseExprAtom (node_modules/@babel/core/node_modules/@babel/parser/src/parser/expression.js:1123:21)\n      at Parser.parseExprSubscripts (node_modules/@babel/core/node_modules/@babel/parser/src/parser/expression.js:683:23)\n      at Parser.parseUpdate (node_modules/@babel/core/node_modules/@babel/parser/src/parser/expression.js:662:21)\n      at Parser.parseMaybeUnary (node_modules/@babel/core/node_modules/@babel/parser/src/parser/expression.js:631:23)\n\nTest Suites: 1 failed, 1 total\nTests:       0 total\nSnapshots:   0 total\nTime:        0.819 s\nRan all test suites within paths \"<target>/__tests__/tabs.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-1Z99Sd/result.json\n"
+}

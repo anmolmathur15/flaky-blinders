@@ -1,0 +1,147 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1196,
+  "tests": [
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs create promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs create promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs create",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs create",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs get",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs get",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs getCurrent",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs getCurrent",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs connect",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs connect",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs duplicate",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs duplicate",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs remove",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs remove",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs remove promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs remove promise",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs query",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs query",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs highlight",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs highlight",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs update",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs update",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs move",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs move",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.addListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.addListener",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.removeListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.removeListener",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.hasListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.hasListener",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs reload",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs reload",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage listener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage listener",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage promise",
+      "status": "pending",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/tabs.test.js::browser.tabs create promise",
+    "__tests__/tabs.test.js::browser.tabs create"
+  ],
+  "artifactPath": "0afaf760fdfb6f6655ab.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/tabs.test.js\n  browser.tabs\n    ✓ create promise (1 ms)\n    ✓ create (1 ms)\n    ○ skipped get\n    ○ skipped getCurrent\n    ○ skipped connect\n    ○ skipped duplicate\n    ○ skipped remove\n    ○ skipped remove promise\n    ○ skipped query\n    ○ skipped highlight\n    ○ skipped update\n    ○ skipped move\n    ○ skipped onUpdated.addListener\n    ○ skipped onUpdated.removeListener\n    ○ skipped onUpdated.hasListener\n    ○ skipped reload\n    ○ skipped sendMessage\n    ○ skipped sendMessage listener\n    ○ skipped sendMessage promise\n\nTest Suites: 1 passed, 1 total\nTests:       17 skipped, 2 passed, 19 total\nSnapshots:   0 total\nTime:        0.797 s\nRan all test suites within paths \"<target>/__tests__/tabs.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-3xuA3X/result.json\n"
+}

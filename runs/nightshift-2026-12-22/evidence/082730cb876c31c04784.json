@@ -1,0 +1,10 @@
+{
+  "exitReason": "error",
+  "durationMs": 1181,
+  "tests": [],
+  "actualOrder": [],
+  "artifactPath": "082730cb876c31c04784.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/omnibox.test.js\n  ● Test suite failed to run\n\n    SyntaxError: <target>/__tests__/omnibox.test.js: Missing semicolon. (28:1)\n\n      26 |   );\n      27 |   chrome.omnibox.onInputEntered.addListener(() => {});\n    > 28 | n  expect(chrome.omnibox.onInputEntered.addListener).toBeCalled();\n         |  ^\n      29 | });\n\n      at instantiate (node_modules/@babel/core/node_modules/@babel/parser/src/parse-error/credentials.js:61:22)\n      at toParseError (node_modules/@babel/core/node_modules/@babel/parser/src/parse-error.js:58:12)\n      at Parser.raise (node_modules/@babel/core/node_modules/@babel/parser/src/tokenizer/index.js:1736:19)\n      at Parser.semicolon (node_modules/@babel/core/node_modules/@babel/parser/src/parser/util.js:146:10)\n      at Parser.parseExpressionStatement (node_modules/@babel/core/node_modules/@babel/parser/src/parser/statement.js:1007:10)\n      at Parser.parseStatementContent (node_modules/@babel/core/node_modules/@babel/parser/src/parser/statement.js:477:19)\n      at Parser.parseStatement (node_modules/@babel/core/node_modules/@babel/parser/src/parser/statement.js:329:17)\n      at Parser.parseBlockOrModuleBlockBody (node_modules/@babel/core/node_modules/@babel/parser/src/parser/statement.js:1082:25)\n      at Parser.parseBlockBody (node_modules/@babel/core/node_modules/@babel/parser/src/parser/statement.js:1058:10)\n      at Parser.parseBlock (node_modules/@babel/core/node_modules/@babel/parser/src/parser/statement.js:1028:10)\n\nTest Suites: 1 failed, 1 total\nTests:       0 total\nSnapshots:   0 total\nTime:        0.826 s\nRan all test suites within paths \"<target>/__tests__/omnibox.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-MuKgFx/result.json\n"
+}

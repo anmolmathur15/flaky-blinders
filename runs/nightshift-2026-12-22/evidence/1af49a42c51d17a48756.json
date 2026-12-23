@@ -1,0 +1,119 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1148,
+  "tests": [
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeBackgroundColor promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeBackgroundColor",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/browserAction.test.js:78:59)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setTitle",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setTitle",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getTitle",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getTitle",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getTitle promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getTitle promise",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setIcon",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setIcon",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setPopup",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setPopup",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getPopup",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getPopup",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getPopup promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getPopup promise",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setBadgeText",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setBadgeText",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeText",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeText",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeText promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeText promise",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setBadgeBackgroundColor",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setBadgeBackgroundColor",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction enable",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction enable",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction disable",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction disable",
+      "status": "pending",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor promise",
+    "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor"
+  ],
+  "artifactPath": "1af49a42c51d17a48756.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/browserAction.test.js\n  browser.browserAction\n    ✓ getBadgeBackgroundColor promise (1 ms)\n    ✕ getBadgeBackgroundColor (1 ms)\n    ○ skipped setTitle\n    ○ skipped getTitle\n    ○ skipped getTitle promise\n    ○ skipped setIcon\n    ○ skipped setPopup\n    ○ skipped getPopup\n    ○ skipped getPopup promise\n    ○ skipped setBadgeText\n    ○ skipped getBadgeText\n    ○ skipped getBadgeText promise\n    ○ skipped setBadgeBackgroundColor\n    ○ skipped enable\n    ○ skipped disable\n\n  ● browser.browserAction › getBadgeBackgroundColor\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      76 |     ).toBe(true);\n      77 |     browser.browserAction.getBadgeBackgroundColor({}, callback);\n    > 78 |     expect(browser.browserAction.getBadgeBackgroundColor).toHaveBeenCalledTimes(\n         |                                                           ^\n      79 |       1\n      80 |     );\n      81 |     expect(callback).toBeCalled();\n\n      at Object.<anonymous> (__tests__/browserAction.test.js:78:59)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 13 skipped, 1 passed, 15 total\nSnapshots:   0 total\nTime:        0.804 s\nRan all test suites within paths \"<target>/__tests__/browserAction.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-Y8P42z/result.json\n"
+}

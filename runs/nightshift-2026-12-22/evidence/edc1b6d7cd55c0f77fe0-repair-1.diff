@@ -1,0 +1,27 @@
+--- a/__tests__/browserAction.test.js
++++ b/__tests__/browserAction.test.js
+@@ -48,7 +48,8 @@
+   });
+   test('getBadgeText', (done) => {
+     const callback = jest.fn(() => done());
+-    expect(jest.isMockFunction(browser.browserAction.getBadgeText)).toBe(true);
++    expect(jest.isMockFor(browser.browserAction.getBadgeText)).toBe(true);
++    jest.clearAllMocks();
+     browser.browserAction.getBadgeText({}, callback);
+     expect(browser.browserAction.getBadgeText).toHaveBeenCalledTimes(1);
+     expect(callback).toBeCalled();
+@@ -74,6 +75,7 @@
+     expect(
+       jest.isMockFunction(browser.browserAction.getBadgeBackgroundColor)
+     ).toBe(true);
++    jest.clearAllMocks();
+     browser.browserAction.getBadgeBackgroundColor({}, callback);
+     expect(browser.browserAction.getBadgeBackgroundColor).toHaveBeenCalledTimes(
+       1
+@@ -96,4 +98,4 @@
+     browser.browserAction.disable();
+     expect(browser.browserAction.disable).toHaveBeenCalled();
+   });
+-});
++});
+\ No newline at end of file

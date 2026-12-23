@@ -1,0 +1,10 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1358,
+  "tests": [],
+  "actualOrder": [],
+  "artifactPath": "<app>/runs/recovery-rehearsal/evidence/299f7d67caa6e47c625b.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/downloads.test.js\n  ● Test suite failed to run\n\n    ENOENT: no such file or directory, open 'node:fs'\n\n      1 | // Jest 26 jasmine2 setup hook: reorder registered siblings without moving tests\n      2 | // across describe boundaries, preserving Jasmine's before/after hook semantics.\n    > 3 | const fs = require('node:fs')\n        |            ^\n      4 | const { relative, sep } = require('node:path')\n      5 | const env = jasmine.getEnv()\n      6 | const mode = process.env.FB_ORDER || 'original'\n\n      at Runtime.readFile (node_modules/jest-runtime/build/index.js:1987:21)\n      at Object.<anonymous> (../../../../src/tools/jasmine-order.cjs:3:12)\n\nTest Suites: 1 failed, 1 total\nTests:       0 total\nSnapshots:   0 total\nTime:        0.964 s\nRan all test suites within paths \"<target>/__tests__/downloads.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-ZwqLtQ/result.json\n"
+}

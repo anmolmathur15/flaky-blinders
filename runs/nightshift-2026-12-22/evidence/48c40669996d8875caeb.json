@@ -1,0 +1,36 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1762,
+  "tests": [
+    {
+      "id": "__tests__/commands.test.js::browser.commands onCommand.addListener",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands onCommand.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll promise",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/commands.test.js:6:37)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    }
+  ],
+  "actualOrder": [
+    "__tests__/commands.test.js::browser.commands onCommand.addListener",
+    "__tests__/commands.test.js::browser.commands getAll promise",
+    "__tests__/commands.test.js::browser.commands getAll"
+  ],
+  "artifactPath": "48c40669996d8875caeb.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/commands.test.js\n  browser.commands\n    ✓ onCommand.addListener (1 ms)\n    ✓ getAll promise\n    ✕ getAll (1 ms)\n\n  ● browser.commands › getAll\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      4 |     expect(jest.isMockFunction(browser.commands.getAll)).toBe(true);\n      5 |     browser.commands.getAll(callback);\n    > 6 |     expect(browser.commands.getAll).toHaveBeenCalledTimes(1);\n        |                                     ^\n      7 |     expect(callback).toBeCalled();\n      8 |   });\n      9 |   test('getAll promise', () => {\n\n      at Object.<anonymous> (__tests__/commands.test.js:6:37)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 2 passed, 3 total\nSnapshots:   0 total\nTime:        1.209 s\nRan all test suites within paths \"<target>/__tests__/commands.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-p2pYKu/result.json\n"
+}

@@ -1,0 +1,13 @@
+--- a/__tests__/browserAction.test.js
++++ b/__tests__/browserAction.test.js
+@@ -74,6 +74,10 @@
+     expect(
+       jest.isMockFunction(browser.browserAction.getBadgeBackgroundColor)
+     ).toBe(true);
++
++    // Clear mock to prevent call-count leakage from prior test
++    jest.clearAllMocks();
++
+     browser.browserAction.getBadgeBackgroundColor({}, callback);
+     expect(browser.browserAction.getBadgeBackgroundColor).toHaveBeenCalledTimes(
+       1

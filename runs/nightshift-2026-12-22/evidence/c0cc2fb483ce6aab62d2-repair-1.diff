@@ -1,0 +1,18 @@
+--- a/__tests__/geckoProfiler.test.js
++++ b/__tests__/geckoProfiler.test.js
+@@ -1,4 +1,8 @@
+ describe('browser.geckoProfiler', () => {
++  beforeEach(() => {
++    jest.clearAllMocks();
++  });
++  
+   test('stop', () => {
+     expect(jest.isMockFunction(browser.geckoProfiler.stop)).toBe(true);
+     browser.geckoProfiler.stop();
+@@ -70,4 +74,4 @@
+       1
+     );
+   });
+-});
++});
+\ No newline at end of file

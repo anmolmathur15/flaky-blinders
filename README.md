@@ -36,6 +36,15 @@ npm run shift -- replay --run-id RUN_ID --seconds 25
 
 Open `runs/RUN_ID/report.md` for review decisions, exact reproductions, evidence, and diffs. The timestamped `events.jsonl` is the source for replay. Run workspaces and checkpoints are local and ignored by Git. Review evidence before sharing it.
 
+## Published run evidence
+
+Reviewed, sanitized artifacts of completed runs are committed under `runs/` so the timestamped log is public and dashboards can be built on real data:
+
+- [Six-hour overnight run](runs/nightshift-2026-12-22/report.md) — [event log](runs/nightshift-2026-12-22/events.jsonl) (3,585 events), [experiment evidence](runs/nightshift-2026-12-22/evidence/) (1,744 files, including repair diffs) and the console `launch.log`.
+- [Crash-recovery rehearsal](runs/recovery-rehearsal/report.md) — [event log](runs/recovery-rehearsal/events.jsonl) showing a forced stop and resume without duplicate work.
+
+Each run's `private/` workspace, Omega transcripts, `checkpoint.json` and `owner.sqlite` stay local and are git-ignored; personal paths and credentials are redacted before publishing. To build a UI over the results, consume `events.jsonl` and `evidence/*.json` — their shapes are the `ShiftEvent`, `ReportExperiment` and `ReportCase` types in `src/report/markdown.ts`.
+
 ## How a shift works
 
 | Role | Work |

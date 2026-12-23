@@ -1,0 +1,132 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1080,
+  "tests": [
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onButtonClicked.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onButtonClicked.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getAll - promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getAll - promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications create",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications create",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications clear - promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications clear - promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications clear",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications clear",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/notifications.test.js:60:40)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onShowSettings.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onShowSettings.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getPermissionLevel",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getPermissionLevel",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications create promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications create promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications update",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications update",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getPermissionLevel - promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getPermissionLevel - promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onClicked.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onClicked.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onClosed.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onClosed.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications update promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications update promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getAll",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getAll",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/notifications.test.js:74:41)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onPermissionLevelChanged.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onPermissionLevelChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/notifications.test.js::chrome.notifications onButtonClicked.addListener",
+    "__tests__/notifications.test.js::chrome.notifications getAll - promise",
+    "__tests__/notifications.test.js::chrome.notifications create",
+    "__tests__/notifications.test.js::chrome.notifications clear - promise",
+    "__tests__/notifications.test.js::chrome.notifications clear",
+    "__tests__/notifications.test.js::chrome.notifications onShowSettings.addListener",
+    "__tests__/notifications.test.js::chrome.notifications getPermissionLevel",
+    "__tests__/notifications.test.js::chrome.notifications create promise",
+    "__tests__/notifications.test.js::chrome.notifications update",
+    "__tests__/notifications.test.js::chrome.notifications getPermissionLevel - promise",
+    "__tests__/notifications.test.js::chrome.notifications onClicked.addListener",
+    "__tests__/notifications.test.js::chrome.notifications onClosed.addListener",
+    "__tests__/notifications.test.js::chrome.notifications update promise",
+    "__tests__/notifications.test.js::chrome.notifications getAll",
+    "__tests__/notifications.test.js::chrome.notifications onPermissionLevelChanged.addListener"
+  ],
+  "artifactPath": "d22aa92c4dd9f1d57523.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/notifications.test.js\n  chrome.notifications\n    ✓ onButtonClicked.addListener (1 ms)\n    ✓ getAll - promise\n    ✓ create (2 ms)\n    ✓ clear - promise\n    ✕ clear (1 ms)\n    ✓ onShowSettings.addListener\n    ✓ getPermissionLevel\n    ✓ create promise (1 ms)\n    ✓ update\n    ✓ getPermissionLevel - promise\n    ✓ onClicked.addListener\n    ✓ onClosed.addListener\n    ✓ update promise\n    ✕ getAll\n    ✓ onPermissionLevelChanged.addListener (1 ms)\n\n  ● chrome.notifications › clear\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      58 |     expect(jest.isMockFunction(chrome.notifications.clear)).toBe(true);\n      59 |     chrome.notifications.clear('id', callback);\n    > 60 |     expect(chrome.notifications.clear).toHaveBeenCalledTimes(1);\n         |                                        ^\n      61 |     expect(chrome.notifications.clear).toHaveBeenLastCalledWith('id', callback);\n      62 |     expect(callback).toHaveBeenLastCalledWith(true);\n      63 |   });\n\n      at Object.<anonymous> (__tests__/notifications.test.js:60:40)\n\n  ● chrome.notifications › getAll\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      72 |     expect(jest.isMockFunction(chrome.notifications.getAll)).toBe(true);\n      73 |     chrome.notifications.getAll(callback);\n    > 74 |     expect(chrome.notifications.getAll).toHaveBeenCalledTimes(1);\n         |                                         ^\n      75 |     expect(chrome.notifications.getAll).toHaveBeenLastCalledWith(callback);\n      76 |     expect(callback).toHaveBeenLastCalledWith([]);\n      77 |   });\n\n      at Object.<anonymous> (__tests__/notifications.test.js:74:41)\n\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 13 passed, 15 total\nSnapshots:   0 total\nTime:        0.741 s\nRan all test suites within paths \"<target>/__tests__/notifications.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-I2c3YB/result.json\n"
+}

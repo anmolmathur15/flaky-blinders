@@ -1,0 +1,44 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1054,
+  "tests": [
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputStarted.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputEntered.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.setDefaultSuggestion",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion"
+  ],
+  "artifactPath": "23456d9c13b17de0d2d6.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/omnibox.test.js\n  ✓ chrome.omnibox.onInputStarted.addListener (1 ms)\n  ✓ chrome.omnibox.onInputEntered.addListener\n  ✓ chrome.omnibox.onInputChanged.addListener\n  ✓ chrome.omnibox.setDefaultSuggestion\n\nTest Suites: 1 passed, 1 total\nTests:       4 passed, 4 total\nSnapshots:   0 total\nTime:        0.703 s\nRan all test suites within paths \"<target>/__tests__/omnibox.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-3XcONP/result.json\n"
+}

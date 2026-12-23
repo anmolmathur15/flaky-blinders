@@ -10,5 +10,11 @@ __pycache__/
 *.py[cod]
 .DS_Store
 
-# Local run evidence and workspaces
-runs/
+# Run workspaces, Omega transcripts, Tirion copies, checkpoints and locks stay local.
+runs/*/private/
+runs/*/owner.sqlite
+runs/*/checkpoint.json
+# Only reviewed, sanitized artifacts of the published runs are committed.
+runs/*
+!runs/nightshift-2026-12-22/
+!runs/recovery-rehearsal/

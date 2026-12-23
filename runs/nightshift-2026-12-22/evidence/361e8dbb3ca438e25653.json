@@ -1,0 +1,28 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1051,
+  "tests": [
+    {
+      "id": "__tests__/i18n.test.js::browser.i18n getUILanguage",
+      "suite": "__tests__/i18n.test.js",
+      "fullName": "browser.i18n getUILanguage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/i18n.test.js::browser.i18n getMessage",
+      "suite": "__tests__/i18n.test.js",
+      "fullName": "browser.i18n getMessage",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/i18n.test.js::browser.i18n getUILanguage",
+    "__tests__/i18n.test.js::browser.i18n getMessage"
+  ],
+  "artifactPath": "361e8dbb3ca438e25653.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/i18n.test.js\n  browser.i18n\n    ✓ getUILanguage (1 ms)\n    ✓ getMessage\n\nTest Suites: 1 passed, 1 total\nTests:       2 passed, 2 total\nSnapshots:   0 total\nTime:        0.699 s\nRan all test suites within paths \"<target>/__tests__/i18n.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-fAUDkF/result.json\n"
+}

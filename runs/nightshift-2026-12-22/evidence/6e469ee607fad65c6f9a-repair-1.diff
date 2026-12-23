@@ -1,0 +1,37 @@
+--- a/__tests__/tabs.test.js
++++ b/__tests__/tabs.test.js
+@@ -1,4 +1,8 @@
+ describe('browser.tabs', () => {
++  beforeEach(() => {
++    jest.clearAllMocks();
++  });
++
+   test('get', (done) => {
+     const callback = jest.fn(() => done());
+     expect(jest.isMockFunction(chrome.tabs.get)).toBe(true);
+@@ -77,9 +81,9 @@
+     chrome.tabs.update(1, props, callback);
+     expect(chrome.tabs.update).toHaveBeenCalledTimes(1);
+     expect(callback).toHaveBeenCalledTimes(1);
+-    expect(callback).toHaveBeenCalledWith({ id: 1, pinned: true });
+-    chrome.tabs.update(props);
+-    expect(chrome.tabs.update).toHaveBeenCalledTimes(2);
++    expect(callback).toHaveBeenReturnedWith({ id: 1, pinned: true });
++    expect(chrome.tabs.update(props)).toBeUndefined();
++    expect(chrome.tabs.update).toHaveBeenCalledTimes(1); // should remain at 1 after promise form
+   });
+   test('move', (done) => {
+     const callback = jest.fn(() => done());
+@@ -119,9 +123,10 @@
+     expect(chrome.tabs.sendMessage).toHaveBeenCalledTimes(1);
+     expect(callback).toHaveBeenCalledTimes(1);
+     chrome.tabs.sendMessage(1, { test: 'message' });
+-    expect(chrome.tabs.sendMessage).toHaveBeenCalledTimes(2);
++    expect(chrome.tabs.sendMessage).toHaveBeenCalledTimes(1); // should remain at 1 after promise form
+   });
+-  test('sendMessage listener', (done) => {
++  test('sendMessage listener', (d
++one) => {
+     const listener = jest.fn();
+     browser.runtime.onMessage.addListener(listener);
+     chrome.tabs.sendMessage(1, { test: 'message' }, done);

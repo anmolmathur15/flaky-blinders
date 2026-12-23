@@ -1,0 +1,9 @@
+(node:84688) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+SHIFT recovery-rehearsal · deadline 2026-12-22T22:43:11.211Z
+2026-12-22T22:40:11.231Z #1 Hunter shift started Pinned cdf594aae40d1cb7b26638ec5a2608ebf65e27db · Node v22.24.0 · Jest 26.6.3
+2026-12-22T22:40:11.258Z #2 Hunter experiment started 84ccb23f07de9f1a92e1 original full suite
+(node:84688) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+2026-12-22T22:40:13.505Z #3 Hunter experiment completed 84ccb23f07de9f1a92e1 · 173 passed, 0 failed
+2026-12-22T22:40:16.295Z #4 Hunter model-tool recorded The upcoming reverse and seeded order experiments will measure the impact of execution order on the observed results. The reverse order experiment will test whether reversing the sequence of operations or inputs changes the outcomes, helping to detect order-dependent behaviors or biases. The seeded order experiment will introduce a fixed seed for randomization, allowing assessment of reproducibility and consistency when the order is controlled and deterministic. Together, these experiments can reveal whether the original baseline results are sensitive to execution order or randomness, providing confidence in their robustness or highlighting potential confounding factors.
+2026-12-22T22:40:16.308Z #5 Hunter experiment started bfa944e3378af9270498 reverse full suite

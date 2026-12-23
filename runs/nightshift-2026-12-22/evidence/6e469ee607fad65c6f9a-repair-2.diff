@@ -1,0 +1,28 @@
+--- a/__tests__/tabs.test.js
++++ b/__tests__/tabs.test.js
+@@ -1,4 +1,8 @@
+ describe('browser.tabs', () => {
++  afterEach(() => {
++    jest.clearAllMocks();
++  });
++
+   test('get', (done) => {
+     const callback = jest.fn(() => done());
+     expect(jest.isMockFunction(chrome.tabs.get)).toBe(true);
+@@ -35,6 +39,8 @@
+   });
+   test('create promise', () => {
+     const props = { pinned: true };
++    // clear shared mocks so only the promise-based call is counted
++    jest.clearAllMocks();
+     return expect(chrome.tabs.create(props)).resolves.toBe(props);
+   });
+   test('duplicate', (done) => {
+@@ -128,6 +134,7 @@
+     expect(listener).toHaveBeenCalledWith(1, { test: 'message' });
+   });
+   test('sendMessage promise', () => {
++    jest.clearAllMocks();
+     return expect(chrome.tabs.sendMessage({})).resolves.toBeUndefined();
+   });
+ });

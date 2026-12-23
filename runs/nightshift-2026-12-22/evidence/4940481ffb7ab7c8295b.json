@@ -1,0 +1,172 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1090,
+  "tests": [
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onConnect.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onConnect.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime sendMessage",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime sendMessage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime getURL",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime getURL",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime sendMessage promise",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime sendMessage promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessage.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessage.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime connect",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime connect",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onInstalled.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onInstalled.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onConnect.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onConnect.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessage.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessage.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onInstalled.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onInstalled.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onConnect.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onConnect.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime openOptionsPage",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime openOptionsPage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime getManifest",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime getManifest",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime connect.onMessage listener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime connect.onMessage listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessageExternal.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessageExternal.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessageExternal.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessageExternal.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime sendMessage listener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime sendMessage listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onInstalled.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onInstalled.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessageExternal.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessageExternal.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessage.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessage.removeListener",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/runtime.test.js::browser.runtime onConnect.addListener",
+    "__tests__/runtime.test.js::browser.runtime sendMessage",
+    "__tests__/runtime.test.js::browser.runtime getURL",
+    "__tests__/runtime.test.js::browser.runtime sendMessage promise",
+    "__tests__/runtime.test.js::browser.runtime onMessage.addListener",
+    "__tests__/runtime.test.js::browser.runtime connect",
+    "__tests__/runtime.test.js::browser.runtime onInstalled.hasListener",
+    "__tests__/runtime.test.js::browser.runtime onConnect.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onMessage.hasListener",
+    "__tests__/runtime.test.js::browser.runtime onInstalled.addListener",
+    "__tests__/runtime.test.js::browser.runtime onConnect.hasListener",
+    "__tests__/runtime.test.js::browser.runtime openOptionsPage",
+    "__tests__/runtime.test.js::browser.runtime getManifest",
+    "__tests__/runtime.test.js::browser.runtime connect.onMessage listener",
+    "__tests__/runtime.test.js::browser.runtime onMessageExternal.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onMessageExternal.hasListener",
+    "__tests__/runtime.test.js::browser.runtime sendMessage listener",
+    "__tests__/runtime.test.js::browser.runtime onInstalled.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onMessageExternal.addListener",
+    "__tests__/runtime.test.js::browser.runtime onMessage.removeListener"
+  ],
+  "artifactPath": "4940481ffb7ab7c8295b.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/runtime.test.js\n  browser.runtime\n    ✓ onConnect.addListener (1 ms)\n    ✓ sendMessage\n    ✓ getURL (1 ms)\n    ✓ sendMessage promise\n    ✓ onMessage.addListener (1 ms)\n    ✓ connect\n    ✓ onInstalled.hasListener\n    ✓ onConnect.removeListener\n    ✓ onMessage.hasListener\n    ✓ onInstalled.addListener (1 ms)\n    ✓ onConnect.hasListener\n    ✓ openOptionsPage\n    ✓ getManifest\n    ✓ connect.onMessage listener\n    ✓ onMessageExternal.removeListener\n    ✓ onMessageExternal.hasListener\n    ✓ sendMessage listener (1 ms)\n    ✓ onInstalled.removeListener\n    ✓ onMessageExternal.addListener\n    ✓ onMessage.removeListener\n\nTest Suites: 1 passed, 1 total\nTests:       20 passed, 20 total\nSnapshots:   0 total\nTime:        0.743 s\nRan all test suites within paths \"<target>/__tests__/runtime.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-krFaj0/result.json\n"
+}

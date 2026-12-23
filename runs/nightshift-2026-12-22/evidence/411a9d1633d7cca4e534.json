@@ -1,0 +1,36 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1059,
+  "tests": [
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands onCommand.addListener",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands onCommand.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll promise",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll promise",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/commands.test.js::browser.commands getAll",
+    "__tests__/commands.test.js::browser.commands onCommand.addListener",
+    "__tests__/commands.test.js::browser.commands getAll promise"
+  ],
+  "artifactPath": "411a9d1633d7cca4e534.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/commands.test.js\n  browser.commands\n    ✓ getAll (1 ms)\n    ✓ onCommand.addListener (1 ms)\n    ✓ getAll promise\n\nTest Suites: 1 passed, 1 total\nTests:       3 passed, 3 total\nSnapshots:   0 total\nTime:        0.722 s\nRan all test suites within paths \"<target>/__tests__/commands.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-aUrJ3K/result.json\n"
+}

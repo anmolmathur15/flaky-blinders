@@ -1,0 +1,42 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1118,
+  "tests": [
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputStarted.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.setDefaultSuggestion",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputEntered.addListener",
+      "status": "pending",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener"
+  ],
+  "artifactPath": "<app>/runs/recovery-rehearsal/evidence/d832b1e137e2c7caa723.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/omnibox.test.js\n  ✓ chrome.omnibox.onInputStarted.addListener (1 ms)\n  ✓ chrome.omnibox.onInputChanged.addListener\n  ○ skipped chrome.omnibox.setDefaultSuggestion\n  ○ skipped chrome.omnibox.onInputEntered.addListener\n\nTest Suites: 1 passed, 1 total\nTests:       2 skipped, 2 passed, 4 total\nSnapshots:   0 total\nTime:        0.769 s\nRan all test suites within paths \"<target>/__tests__/omnibox.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-iI3NMt/result.json\n"
+}

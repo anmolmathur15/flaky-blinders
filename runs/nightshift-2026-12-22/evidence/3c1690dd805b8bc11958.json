@@ -1,0 +1,164 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1093,
+  "tests": [
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs remove promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs get",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs get",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs create promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs create promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs connect",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs connect",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs reload",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs reload",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs query",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs query",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.addListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs create",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs create",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/tabs.test.js:32:32)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.removeListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs duplicate",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs duplicate",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs remove",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs remove",
+      "status": "failed",
+      "failure": "Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\nExpected number of calls: 1\nReceived number of calls: 2\n    at Object.<anonymous> (<target>/__tests__/tabs.test.js:52:32)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (<target>/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at <target>/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs highlight",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs highlight",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.hasListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage listener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs update",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs update",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs getCurrent",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs getCurrent",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs move",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs move",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/tabs.test.js::browser.tabs sendMessage",
+    "__tests__/tabs.test.js::browser.tabs remove promise",
+    "__tests__/tabs.test.js::browser.tabs get",
+    "__tests__/tabs.test.js::browser.tabs create promise",
+    "__tests__/tabs.test.js::browser.tabs connect",
+    "__tests__/tabs.test.js::browser.tabs reload",
+    "__tests__/tabs.test.js::browser.tabs query",
+    "__tests__/tabs.test.js::browser.tabs onUpdated.addListener",
+    "__tests__/tabs.test.js::browser.tabs sendMessage promise",
+    "__tests__/tabs.test.js::browser.tabs create",
+    "__tests__/tabs.test.js::browser.tabs onUpdated.removeListener",
+    "__tests__/tabs.test.js::browser.tabs duplicate",
+    "__tests__/tabs.test.js::browser.tabs remove",
+    "__tests__/tabs.test.js::browser.tabs highlight",
+    "__tests__/tabs.test.js::browser.tabs onUpdated.hasListener",
+    "__tests__/tabs.test.js::browser.tabs sendMessage listener",
+    "__tests__/tabs.test.js::browser.tabs update",
+    "__tests__/tabs.test.js::browser.tabs getCurrent",
+    "__tests__/tabs.test.js::browser.tabs move"
+  ],
+  "artifactPath": "3c1690dd805b8bc11958.json",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "FAIL __tests__/tabs.test.js\n  browser.tabs\n    ✓ sendMessage (1 ms)\n    ✓ remove promise\n    ✓ get (1 ms)\n    ✓ create promise\n    ✓ connect\n    ✓ reload\n    ✓ query (1 ms)\n    ✓ onUpdated.addListener\n    ✓ sendMessage promise\n    ✕ create (1 ms)\n    ✓ onUpdated.removeListener\n    ✓ duplicate\n    ✕ remove\n    ✓ highlight\n    ✓ onUpdated.hasListener\n    ✓ sendMessage listener (1 ms)\n    ✓ update\n    ✓ getCurrent\n    ✓ move\n\n  ● browser.tabs › create\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      30 |     expect(jest.isMockFunction(chrome.tabs.create)).toBe(true);\n      31 |     chrome.tabs.create(props, callback);\n    > 32 |     expect(chrome.tabs.create).toHaveBeenCalledTimes(1);\n         |                                ^\n      33 |     expect(callback).toHaveBeenCalledTimes(1);\n      34 |     expect(callback).toHaveBeenCalledWith(props);\n      35 |   });\n\n      at Object.<anonymous> (__tests__/tabs.test.js:32:32)\n\n  ● browser.tabs › remove\n\n    expect(jest.fn()).toHaveBeenCalledTimes(expected)\n\n    Expected number of calls: 1\n    Received number of calls: 2\n\n      50 |     expect(jest.isMockFunction(chrome.tabs.remove)).toBe(true);\n      51 |     chrome.tabs.remove([1], callback);\n    > 52 |     expect(chrome.tabs.remove).toHaveBeenCalledTimes(1);\n         |                                ^\n      53 |     expect(callback).toHaveBeenCalledTimes(1);\n      54 |   });\n      55 |   test('remove promise', () => {\n\n      at Object.<anonymous> (__tests__/tabs.test.js:52:32)\n\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 17 passed, 19 total\nSnapshots:   0 total\nTime:        0.738 s\nRan all test suites within paths \"<target>/__tests__/tabs.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-tYyUs1/result.json\n"
+}
