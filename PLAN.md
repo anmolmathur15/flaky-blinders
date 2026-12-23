@@ -18,7 +18,7 @@ The core CLI, Jest adapter, Omega tool workflows, Paderborn provider, Tirion rep
 
 A real pilot rehearsal pinned the public target at `cdf594a`. The app retained its completed baseline after a forced stop during the reverse-order run and resumed in a fresh process. The rehearsal reproduced the commands mock-count dependency and the omnibox listener mismatch. Tirion produced candidates that passed both reduced orders, isolation, the original full suite, and an additional seeded order. This rehearsal is separate from the unattended qualification run.
 
-Open work includes verifying the event gate on the published implementation, checking final unattended evidence, filming the demo, collecting feedback, and submitting. The optional dashboard and automated PRs are deferred.
+Open work includes verifying the event gate on the published implementation, checking final unattended evidence, filming the demo, collecting feedback, and submitting. The read-only dashboard is implemented in `src/dashboard/`. Automated PRs are deferred.
 
 ## First milestone
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Flaky Blinders logo: a face in a flat cap with a tick for one eye and a cross for the other">
+<rect width="200" height="200" rx="46" fill="#123034"/>
+<path d="M28 200c3-32 30-46 72-46s69 14 72 46z" fill="#0a1a1d"/>
+<path d="M78 158l22 22 22-22 10 10-32 32-32-32z" fill="#ff8a62"/>
+<circle cx="100" cy="112" r="58" fill="#ffe9bd"/>
+<path d="M57 117l12 13 22-25" fill="none" stroke="#1b7a6f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 107l25 25m0-25l-25 25" fill="none" stroke="#d6402a" stroke-width="12" stroke-linecap="round"/>
+<g transform="rotate(-7 100 70)"><path d="M23 88C16 47 57 24 101 24s86 23 78 64c-22-15-134-15-156 0z" fill="#ff8a62"/>
+<path d="M101 26c-20 14-31 30-34 51m34-51c20 14 31 30 34 51" fill="none" stroke="#b9502f" stroke-width="4" stroke-linecap="round"/>
+<circle cx="101" cy="24" r="7" fill="#b9502f"/>
+<path d="M36 83c30-15 100-15 130 0 9 7 5 23-6 21-30-13-88-13-118 0-11 2-15-14-6-21z" fill="#7c2f1b"/></g>
+</svg>
