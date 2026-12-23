@@ -12,7 +12,7 @@ function matches(event, query, agent, kind) {
 }
 
 function entry(event, raw, onSeek) {
-  const time = state.times[event.seq - 1];
+  const time = Date.parse(event.timestamp);
   const experiment = event.outcome !== 'started' && event.step === 'experiment' && experimentOf(event);
   const finding = isMoment(event) && caseOf(event);
   const text = raw ? `#${event.seq} ${event.step}: ${event.outcome} ${event.message}` : describe(event);

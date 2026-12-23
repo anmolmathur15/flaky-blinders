@@ -100,6 +100,7 @@ async function refresh() {
 
 /** Generated run IDs begin with a date and time. Runs that a person named keep their name. */
 const runLabel = id => {
+  if (id === 'best-live-20261223-162100') return 'BEST · 10-minute rehearsal';
   const stamp = /^(\d{4}-\d\d-\d\dT\d\d)-(\d\d)-(\d\d)-(\d{3}Z)/.exec(id);
   if (!stamp) return id;
   const time = new Date(`${stamp[1]}:${stamp[2]}:${stamp[3]}.${stamp[4]}`);

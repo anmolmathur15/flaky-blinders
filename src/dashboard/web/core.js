@@ -47,12 +47,40 @@ export function countUntil(time) {
   return low;
 }
 
-const KEY_STEPS = new Set(['discovery', 'isolation', 'repair', 'verdict', 'recovery', 'shift']);
+const KEY_STEPS = new Set(['discovery', 'isolation', 'repair', 'quality-gate', 'verdict', 'recovery', 'shift']);
 export const isMoment = event => KEY_STEPS.has(event.step);
 const PROBLEMS = new Set(['timeout', 'error', 'failed', 'deferred', 'unconfirmed', 'rejected', 'interrupted']);
 export const isProblem = event => PROBLEMS.has(event.outcome);
 export const caseOf = event => state.run.cases.find(item => item.id === event.caseId);
 export const experimentOf = event => state.byEvidence.get(event.artifact);
+
+/** External services are not agents; use only recorded events, never an assumed result. */
+export const hasTargetWorkflow = run => run.targetGateConfigured === true || (run.events ?? []).some(event => event.step === 'quality-gate');
+export const safePullRequest = url => typeof url === 'string' && /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/pull\/[1-9]\d*$/.test(url) ? url : undefined;
+
+/** Repair-start boundaries prevent a later attempt inheriting an earlier attempt's gate. */
+export function attemptEvents(run, caseId, attempt) {
+  const events = (run.events ?? []).filter(event => event.caseId === caseId);
+  const starts = events.flatMap((event, index) => event.step === 'repair' && event.outcome === 'started' ? [index] : []);
+  const start = starts.find(index => Number(/\battempt (\d+)\b/i.exec(events[index].message ?? '')?.[1]) === attempt);
+  if (start === undefined) return [];
+  return events.slice(start, starts.find(index => index > start) ?? events.length);
+}
+
+export function workflowFor(run, caseId, attempt) {
+  const events = attempt === undefined
+    ? (run.events ?? []).filter(event => caseId === undefined || event.caseId === caseId)
+    : attemptEvents(run, caseId, attempt);
+  const gateEvent = events.findLast(event => event.step === 'quality-gate');
+  const outcomes = { started: 'pending', passed: 'passed', failed: 'failed', unavailable: 'unavailable' };
+  const url = events.findLast(event => event.step === 'quality-gate' && safePullRequest(event.pullRequest))?.pullRequest;
+  return {
+    tirion: events.some(event => event.agent === 'Fixer' && event.step === 'repair' && event.outcome === 'started'),
+    gate: gateEvent ? (Object.hasOwn(outcomes, gateEvent.outcome) ? outcomes[gateEvent.outcome] : 'other') : 'not recorded',
+    gateEvent,
+    pullRequest: safePullRequest(url),
+  };
+}
 
 /**
  * Replay pace. Half of the replay follows the clock. The other half goes to the busy steps,
@@ -95,6 +123,7 @@ const DESCRIPTIONS = {
   discovery: event => `Caught a flaky test: ${event.message.split('::').slice(1).join('::')}`,
   isolation: event => event.outcome === 'confirmed' ? `Confirmed: ${event.message.toLowerCase()}` : event.message,
   repair: event => `Asked Tirion for a repair, ${event.message.replace('Tirion ', '')}`,
+  'quality-gate': event => event.outcome === 'started' ? 'Checking the candidate with the target SonarQube gate' : `Target SonarQube ${event.outcome}: ${event.message}`,
   verdict: event => (event.outcome === READY ? 'Passed the patch for human review: ' : `Patch ${event.outcome}: `) + event.message,
   recovery: event => `Recovered after a restart: ${event.message}`,
   'case-report': event => `Updated the report: ${event.message}`,

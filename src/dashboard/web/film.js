@@ -1,4 +1,4 @@
-import { AGENTS, READY, byId, clock, duration, el, number, plural, state } from './core.js';
+import { AGENTS, READY, attemptEvents, byId, clock, duration, el, hasTargetWorkflow, number, plural, state, workflowFor } from './core.js';
 import { BODY, CAP, DARK, LIT, PROPS, clamp } from './night.js';
 
 /** A 30-second film drawn from the run itself, so its numbers always match the report. */
@@ -25,7 +25,7 @@ const ease = value => 1 - (1 - value) ** 3;
 function trialLengths(finding) {
   const target = state.run.tests.findIndex(test => test.id === finding.testId);
   const failing = state.run.experiments.filter(item => item.caseId === finding.id && item.agent === 'Investigator' && item.results[target] === 'F');
-  return [...new Set(failing.map(item => item.executed.length))].sort((a, b) => b - a).slice(0, 5);
+  return [...new Set(failing.map(item => item.executed?.length ?? 0).filter(Boolean))].sort((a, b) => b - a).slice(0, 5);
 }
 
 const eventTime = (finding, step) => state.times[state.run.events.findLastIndex(event => event.caseId === finding.id && event.step === step)] ?? state.start;
@@ -33,17 +33,21 @@ const eventTime = (finding, step) => state.times[state.run.events.findLastIndex(
 /** Follow the case with the longest path from many tests to few. */
 function gather() {
   const { run } = state;
+  const best = hasTargetWorkflow(run);
   const investigated = run.cases.filter(item => item.cause && item.repairs.length);
   const score = item => (item.status === READY ? 1000 : 0) + (trialLengths(item)[0] ?? 0) * 10 + item.repairs.length;
-  const lead = investigated.sort((a, b) => score(b) - score(a))[0];
+  const lead = investigated.sort((a, b) => score(b) - score(a))[0] ?? (best ? run.cases.find(item => item.cause) ?? run.cases[0] : undefined);
   if (!lead) return undefined;
   const verdicts = run.events.filter(event => event.step === 'verdict').map(event => event.outcome === READY);
   const ready = run.cases.filter(item => item.status === READY).length;
   const observed = run.cases.filter(item => item.status === 'observed').length;
-  const patch = lead.repairs.at(-1).diffText ?? '';
+  const patch = lead.repairs.at(-1)?.diffText ?? '';
   const flaky = new Set(run.cases.map(item => item.testId));
+  const attempt = lead.repairs.at(-1)?.attempt ?? Number(/\battempt (\d+)\b/i.exec(run.events.findLast(event => event.caseId === lead.id && event.step === 'repair' && event.outcome === 'started')?.message ?? '')?.[1]);
+  const workflow = workflowFor(run, lead.id, attempt || undefined);
+  const decision = attempt ? attemptEvents(run, lead.id, attempt).findLast(event => event.step === 'verdict')?.outcome : undefined;
   return {
-    lead, verdicts, ready, observed, open: run.cases.length - ready - observed, approved: verdicts.filter(Boolean).length,
+    lead, best, workflow, decision, verdicts, ready, observed, open: run.cases.length - ready - observed, approved: verdicts.filter(Boolean).length,
     lengths: trialLengths(lead), flaky: run.tests.map(test => flaky.has(test.id)),
     patch: patch.split('\n').filter(line => !/^(---|\+\+\+|@@)/.test(line) && line.trim()).slice(0, 8),
     results: run.experiments.reduce((sum, item) => sum + item.passed + item.failed, 0),
@@ -54,12 +58,12 @@ function gather() {
 
 function captions() {
   return [
-    [SCENES.night, 'One orchestrator, built on Omega, runs five agents all night'],
+    [SCENES.night, film.best ? 'One orchestrator, built on Omega, coordinates five agents' : 'One orchestrator, built on Omega, runs five agents all night'],
     [SCENES.hunt, 'It sends the Hunter to rerun the same tests in shuffled orders'],
-    [SCENES.narrow, 'The Investigator removes tests until only the cause is left'],
-    [SCENES.repair, 'The Fixer hands the evidence to Tirion, which writes a patch'],
-    [SCENES.judge, 'The Judge retests every patch. A bad one is rejected'],
-    [SCENES.morning, 'By morning, the Reporter has your decisions ready'],
+    [SCENES.narrow, film.best && !film.lead.cause ? 'A cause has not been confirmed in the recorded evidence' : 'The Investigator removes tests until only the cause is left'],
+    [SCENES.repair, film.best && !film.patch.length ? 'A candidate patch is not available in the recorded evidence' : 'The Fixer hands the evidence to Tirion, which writes a patch'],
+    [SCENES.judge, film.best ? 'The report shows the recorded Jest and target SonarQube evidence' : 'The Judge retests every patch. A bad one is rejected'],
+    [SCENES.morning, film.best ? 'The Reporter hands the recorded decision to a person' : 'By morning, the Reporter has your decisions ready'],
   ];
 }
 
@@ -71,12 +75,12 @@ function deliveries() {
     ['hub', 'Hunter', 4.4, 5.4, 'Shuffle the tests', LIT],
     ['Hunter', 'hub', 8.9, 9.8, plural(run.cases.length, 'flaky test'), FAIL],
     ['hub', 'Investigator', 10, 10.9, 'Find the cause', LIT],
-    ['Investigator', 'hub', 13.9, 14.8, 'Cause found', PASS],
+    ['Investigator', 'hub', 13.9, 14.8, film.best && !film.lead.cause ? 'Not confirmed' : 'Cause found', film.best && !film.lead.cause ? LIT : PASS],
     ['hub', 'Fixer', 15, 15.9, 'Repair this', LIT],
-    ['Fixer', 'hub', 18.5, 19.3, 'New patch', PASS],
+    ['Fixer', 'hub', 18.5, 19.3, film.best && !film.patch.length ? 'Not recorded' : 'New patch', film.best && !film.patch.length ? LIT : PASS],
     ['hub', 'Judge', 19.4, 20.2, 'Check it', LIT],
-    ...(rejected ? [['Judge', 'hub', 21, 21.6, 'Rejected', FAIL], ['hub', 'Fixer', 21.6, 22.2, 'Try again', FAIL], ['Fixer', 'hub', 22.4, 22.9, 'Better patch', PASS], ['hub', 'Judge', 22.9, 23.4, 'Check again', LIT]] : []),
-    ['Judge', 'hub', 24, 24.7, film.approved ? 'Approved' : 'Needs a person', film.approved ? PASS : LIT],
+    ...(rejected && !film.best ? [['Judge', 'hub', 21, 21.6, 'Rejected', FAIL], ['hub', 'Fixer', 21.6, 22.2, 'Try again', FAIL], ['Fixer', 'hub', 22.4, 22.9, 'Better patch', PASS], ['hub', 'Judge', 22.9, 23.4, 'Check again', LIT]] : []),
+    ['Judge', 'hub', 24, 24.7, film.best ? (film.decision === READY ? 'Ready to review' : film.decision ? 'Decision recorded' : 'Not recorded') : (film.approved ? 'Approved' : 'Needs a person'), (film.best ? film.decision === READY : film.approved) ? PASS : LIT],
     ['hub', 'Reporter', 24.8, 25.6, 'Write it up', LIT],
   ];
 }
@@ -185,6 +189,43 @@ function drawDelivery(context, [from, to, start, end, label, color], time) {
   write(context, label, left + width / 2, y + 9, 25, { weight: 700, align: 'center', color: '#1d1207' });
 }
 
+/** A separate service rail keeps external tools distinct from the five Omega roles. */
+function drawServices(context, time) {
+  const { workflow } = film;
+  if (!film.best) return;
+  const services = [
+    ['Tirion', workflow.tirion && time >= 15.5 && time < 20],
+    ['GitHub', Boolean(workflow.pullRequest) && time >= 20.5 && time < 22.5],
+    ['SonarQube', Boolean(workflow.gateEvent) && time >= 22 && time < 25.2],
+  ];
+  const handoff = time >= 16 && time < 19 ? ['Fixer', 0, 16, 19]
+    : time >= 20.5 && time < 22 && workflow.pullRequest ? ['Judge', 1, 20.5, 22]
+      : time >= 22 && time < 24 && workflow.gateEvent ? ['Judge', 2, 22, 24] : undefined;
+  if (handoff && (handoff[1] !== 0 || workflow.tirion)) {
+    const [agent, index, start, end] = handoff;
+    const [x, y] = SEATS[agent];
+    const targetX = 779 + index * 170;
+    const progress = ease(between(time, start, end));
+    context.strokeStyle = LIT;
+    context.lineWidth = 3;
+    context.beginPath();
+    context.moveTo(x, y);
+    context.lineTo(targetX, 45);
+    context.stroke();
+    context.beginPath();
+    context.arc(x + (targetX - x) * progress, y + (45 - y) * progress, 8, 0, Math.PI * 2);
+    context.fillStyle = LIT;
+    context.fill();
+  }
+  services.forEach(([name, active], index) => {
+    const x = 702 + index * 170;
+    block(context, x, 20, 155, 50, active ? LIT : '#315655', 8);
+    write(context, name, x + 77, 53, 24, { align: 'center', weight: 700, color: active ? DARK : CHALK });
+    write(context, ['Fixer → candidate', 'Jest → target PR', 'PR head → Judge'][index], x + 77, 92, 18, { align: 'center', color: active ? LIT : MUTED });
+    if (index < services.length - 1) write(context, '›', x + 163, 54, 28, { align: 'center', color: MUTED });
+  });
+}
+
 function sceneNight(context, time) {
   const grow = ease(between(time, 0.4, 3.4));
   const figures = [[duration((state.end - state.start) * grow), 'of unattended work'], [number(Math.round(state.run.experiments.length * grow)), 'experiments'], [number(Math.round(film.results * grow)), 'test results']];
@@ -215,7 +256,7 @@ function heading(context, text) {
 
 function sceneNarrow(context, time) {
   const { lengths } = film;
-  heading(context, lengths.length > 1 ? `From ${lengths[0]} tests down to ${lengths.at(-1)}` : 'The smallest order that still fails');
+  heading(context, film.best && !film.lead.cause ? 'Cause not confirmed' : lengths.length > 1 ? `From ${lengths[0]} tests down to ${lengths.at(-1)}` : 'The smallest order that still fails');
   write(context, film.lead.fullName, PANEL.x, 178, 25, { color: MUTED, width: PANEL.width });
   const gap = 380 / Math.max(3, lengths.length);
   lengths.forEach((length, index) => {
@@ -246,6 +287,23 @@ function sceneRepair(context, time) {
 }
 
 function sceneJudge(context, time) {
+  if (film.best) {
+    const { gate, gateEvent, pullRequest } = film.workflow;
+    heading(context, 'Target verification');
+    const rows = [
+      ['Jest', 'See checks in the report'],
+      ['GitHub', pullRequest ? `PR #${pullRequest.split('/').at(-1)} recorded` : 'PR not recorded'],
+      ['SonarQube', `Target gate: ${gate}`],
+      ['Decision', film.decision ?? 'Not recorded'],
+    ];
+    rows.forEach(([name, value], index) => {
+      const y = 205 + index * 82;
+      write(context, name, PANEL.x, y, 31, { weight: 700, color: MUTED });
+      write(context, value, PANEL.x + 190, y, 27, { width: 345, color: index === 2 && gate === 'failed' ? FAIL : CHALK });
+    });
+    write(context, gateEvent?.qualityGate ?? gateEvent?.message ?? 'No target gate event recorded', PANEL.x, 570, 20, { color: MUTED, width: PANEL.width });
+    return;
+  }
   const { verdicts, approved } = film;
   heading(context, `${plural(verdicts.length, 'patch', 'patches')} judged, ${number(approved)} approved`);
   const columns = Math.min(6, Math.max(4, Math.ceil(verdicts.length / 2)));
@@ -287,13 +345,14 @@ function drawFilm() {
   context.setTransform(canvas.width / 1280, 0, 0, canvas.height / 720, 0, 0);
   backdrop(context, time);
   drawCrew(context, time);
+  drawServices(context, time);
   const stage = Object.values(SCENES).findLastIndex(start => time >= start);
   const began = Object.values(SCENES)[stage];
   context.save();
   context.globalAlpha = began ? between(time, began, began + 0.35) : 1;
   [sceneNight, sceneHunt, sceneNarrow, sceneRepair, sceneJudge, sceneMorning][stage](context, time);
   context.restore();
-  write(context, clock(film.clocks.findLast(([start]) => time >= start)[1]), 1240, 62, 46, { font: DISPLAY, align: 'right', color: LIT });
+  if (!film.best) write(context, clock(film.clocks.findLast(([start]) => time >= start)[1]), 1240, 62, 46, { font: DISPLAY, align: 'right', color: LIT });
   write(context, captions()[stage][1], 640, 684, 46, { font: DISPLAY, align: 'center', width: 1200 });
   byId('film-scrub').value = String(position);
   byId('film-time').textContent = `${Math.floor(position)} of ${LENGTH} seconds`;
@@ -323,11 +382,19 @@ function playFilm() {
 }
 
 export function showFilm() {
+  if (playing) pauseFilm();
+  position = 0;
+  byId('film-start').hidden = false;
   film = gather();
   byId('film').hidden = !film;
   if (!film) return pauseFilm();
+  byId('film-title').textContent = film.best ? 'BEST in 30 seconds · condensed narrative' : 'The night in 30 seconds';
+  const workflow = film.workflow;
   byId('film-story').replaceChildren(...captions().map(([, text]) => el('li', {}, `${text}.`)),
-    el('li', {}, `The result: ${plural(state.run.cases.length, 'flaky test')}, ${plural(film.verdicts.length, 'patch', 'patches')} judged and ${number(film.approved)} approved.`));
+    ...(film.best ? [el('li', {}, `Condensed narrative, not a timestamped replay. Recorded external workflow: Tirion ${workflow.tirion ? 'requested' : 'not recorded'}; GitHub PR ${workflow.pullRequest ? `#${workflow.pullRequest.split('/').at(-1)} recorded` : 'not recorded'}; target SonarQube ${workflow.gate}. No automatic merge.`)] : []),
+    el('li', {}, film.best
+      ? `The result: ${plural(state.run.cases.length, 'flaky test')}, ${plural(film.verdicts.length, 'patch', 'patches')} judged and ${number(film.ready)} ready for human review.`
+      : `The result: ${plural(state.run.cases.length, 'flaky test')}, ${plural(film.verdicts.length, 'patch', 'patches')} judged and ${number(film.approved)} approved.`));
   drawFilm();
 }
 

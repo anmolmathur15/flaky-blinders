@@ -1,4 +1,4 @@
-import { AGENTS, READY, byId, clock, clockSeconds, countUntil, describe, el, isLive, isMoment, number, plural, state, svg } from './core.js';
+import { AGENTS, READY, byId, clock, clockSeconds, countUntil, describe, el, hasTargetWorkflow, isLive, isMoment, number, plural, state, svg, workflowFor } from './core.js';
 
 export const LIT = '#ffd98a';
 export const DARK = '#10191b';
@@ -131,6 +131,20 @@ export function paintNight() {
   }
   byId('headline').textContent = headline(totals, finished);
   byId('speech').replaceChildren(...(event ? [el('b', {}, event.agent), ' ', describe(event)] : []));
+  const workflow = byId('workflow');
+  workflow.hidden = !hasTargetWorkflow(state.run);
+  if (!workflow.hidden) {
+    const history = { events: state.run.events.slice(0, count) };
+    const lastRepair = history.events.findLast(item => item.step === 'repair' && item.outcome === 'started');
+    const attempt = Number(/\battempt (\d+)\b/i.exec(lastRepair?.message ?? '')?.[1]);
+    const recorded = attempt && lastRepair?.caseId ? workflowFor(history, lastRepair.caseId, attempt) : workflowFor(history);
+    workflow.replaceChildren(
+      el('strong', {}, 'External workflow'),
+      el('span', {}, `Tirion: ${recorded.tirion ? 'repair requested' : 'not yet recorded'}`),
+      recorded.pullRequest ? el('a', { href: recorded.pullRequest, target: '_blank', rel: 'noopener noreferrer' }, 'GitHub: recorded PR') : el('span', {}, 'GitHub PR: not recorded yet'),
+      el('span', {}, `Target SonarQube: ${recorded.gate}`),
+      el('span', {}, 'No automatic merge'));
+  }
   byId('clock').textContent = clock(state.now);
   byId('clock-note').textContent = finished ? endNote() : `${Math.round(progress * 100)}% of the shift`;
   byId('playhead').style.left = `${progress * 100}%`;

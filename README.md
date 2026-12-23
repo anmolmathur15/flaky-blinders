@@ -65,7 +65,7 @@ npm run shift -- replay --run-id RUN_ID --seconds 25
 
 [Watch the overnight run in 30 seconds](https://flaky-blinders.vercel.app/). Open the full dashboard or the crash-recovery rehearsal from the homepage to replay the saved shifts, search their logs, and inspect proposed patches. The [SonarQube rehearsal evidence](src/dashboard/web/evidence.html) is included in the dashboard build.
 
-Run `npm run build:dashboard` to build the public demo into `dist/dashboard-site/`. Open `dist/dashboard-site/index.html` to play the film and access both dashboards. The static demo uses published run evidence and needs no API key.
+Run `npm run build:dashboard` to build the public demo into `dist/dashboard-site/`. Open `dist/dashboard-site/index.html` to play the six-hour film and access the overnight, recovery and 10-minute BEST dashboards. The static demo uses published run evidence and needs no API key. The BEST replay distinguishes the five Omega agents from external Tirion, GitHub and target SonarQube, and shows only recorded gate outcomes. The earlier six-hour replay retains its original workflow.
 
 For live progress on your own machine, run:
 
@@ -203,6 +203,7 @@ GitHub Actions runs a clean npm install, TypeScript checking, and application te
 - **Omega** runs the agents through its TypeScript SDK and the Paderborn Chat Completions gateway.
 - **Codex** and its delegated agents assisted with implementation, verification, and documentation.
 - **Claude Code** built the dashboard in `src/dashboard/`, the film and the logo, and updated this README.
+- **ChatGPT (OpenCode)** implemented the BEST dashboard replay and verification. A headless Tirion attempt for this dashboard could not run because the checkout's provider settings were not trusted; no trust setting was changed.
 
 ## Team
 

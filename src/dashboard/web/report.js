@@ -1,4 +1,4 @@
-import { READY, byId, clock, countUntil, day, duration, el, isLive, number, orderWords, plural, state } from './core.js';
+import { READY, byId, clock, countUntil, day, duration, el, hasTargetWorkflow, isLive, number, orderWords, plural, safePullRequest, state, workflowFor } from './core.js';
 
 const RESULT = { P: ['passed', 'Passed'], F: ['failed', 'Failed'], S: ['missing', 'Skipped'], '.': ['missing', 'Not run'] };
 const resultOf = (experiment, testIndex) => RESULT[experiment?.results[testIndex] ?? '.'];
@@ -123,7 +123,8 @@ function narrowing(finding) {
 const CHECKS = ['The order that failed', 'The order that passed', 'On its own', 'The full test suite', 'A new shuffled order'];
 
 function checkTable(finding, repair) {
-  if (repair.experimentIds.length !== CHECKS.length * 2) return undefined;
+  if (!repair.experimentIds?.length) return hasTargetWorkflow(state.run) ? el('p', {}, 'Jest check evidence not recorded for this attempt.') : undefined;
+  if (repair.experimentIds.length !== CHECKS.length * 2 && !hasTargetWorkflow(state.run)) return undefined;
   const target = testIndex(finding);
   const cell = id => {
     const experiment = state.byExperiment.get(id);
@@ -134,6 +135,19 @@ function checkTable(finding, repair) {
   return el('div', { class: 'scroll' }, el('table', {},
     el('thead', {}, el('tr', {}, ['Judge’s check', 'Before', 'With the patch'].map(name => el('th', { scope: 'col' }, name)))),
     el('tbody', {}, CHECKS.map((name, index) => el('tr', {}, el('th', { scope: 'row' }, name), cell(repair.experimentIds[index * 2]), cell(repair.experimentIds[index * 2 + 1]))))));
+}
+
+function targetEvidence(finding, repair) {
+  if (!hasTargetWorkflow(state.run)) return undefined;
+  const workflow = workflowFor(state.run, finding.id, repair.attempt);
+  const gate = workflow.gateEvent;
+  const commit = gate?.analyzedCommit;
+  return el('section', {}, el('h4', {}, 'Target workflow evidence'),
+    el('p', {}, `Target SonarQube: ${workflow.gate}${gate?.timestamp ? ` · ${gate.timestamp}` : ''}`),
+    gate?.message && el('p', {}, gate.message),
+    el('p', {}, `Analyzed commit: ${typeof commit === 'string' && /^[a-f0-9]{40}$/i.test(commit) ? commit : 'not recorded in the event'}`),
+    workflow.pullRequest ? el('a', { href: workflow.pullRequest, target: '_blank', rel: 'noopener noreferrer' }, `Open recorded target PR #${workflow.pullRequest.split('/').at(-1)}`) : el('p', {}, 'Target PR: not recorded for this attempt.'),
+    el('p', { class: 'fine' }, 'Target analysis is separate from Flaky Blinders analysis. A recorded decision is not approval or a merge.'));
 }
 
 const DIFF_KIND = { '+': 'added', '-': 'removed', '@': 'hunk' };
@@ -152,12 +166,20 @@ function diffView(repair) {
 }
 
 function repairs(finding) {
-  if (!finding.repairs.length) return undefined;
+  const started = caseEvents(finding, 'repair').filter(event => event.outcome === 'started');
+  const pending = hasTargetWorkflow(state.run) ? started.flatMap(event => {
+    const attempt = Number(/\battempt (\d+)\b/i.exec(event.message)?.[1]);
+    return attempt && !finding.repairs.some(repair => repair.attempt === attempt)
+      ? [{ attempt, status: 'in progress', reason: 'No Judge verdict recorded for this attempt.', experimentIds: [] }] : [];
+  }) : [];
+  const all = [...finding.repairs, ...pending].sort((a, b) => a.attempt - b.attempt);
+  if (!all.length) return undefined;
   return el('section', {}, el('h4', {}, 'Tirion’s repairs, and the Judge’s verdict'),
-    finding.repairs.map((repair, index) => el('details', { class: 'repair', open: index === finding.repairs.length - 1 },
-      el('summary', {}, `Attempt ${repair.attempt} `, el('span', { class: `badge ${repair.status === READY ? 'passed' : 'failed'}` }, statusWords(repair.status))),
-      el('p', {}, repair.reason), checkTable(finding, repair), diffView(repair), el('p', { class: 'fine' }, repair.qualityGate),
-      /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/pull\/[1-9]\d*$/.test(repair.pullRequest ?? '')
+    all.map((repair, index) => el('details', { class: 'repair', open: index === all.length - 1 },
+      el('summary', {}, `Attempt ${repair.attempt} `, el('span', { class: `badge ${repair.status === READY ? 'passed' : repair.status === 'in progress' ? 'missing' : 'failed'}` }, statusWords(repair.status))),
+      el('p', {}, repair.reason), checkTable(finding, repair), diffView(repair),
+      targetEvidence(finding, repair) ?? el('p', { class: 'fine' }, repair.qualityGate),
+      !hasTargetWorkflow(state.run) && safePullRequest(repair.pullRequest)
         ? el('a', { href: repair.pullRequest, target: '_blank', rel: 'noopener noreferrer' }, 'Open draft pull request')
         : undefined)));
 }

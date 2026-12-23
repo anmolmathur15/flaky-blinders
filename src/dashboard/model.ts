@@ -21,6 +21,8 @@ interface RunSource {
   experiments: SourceExperiment[];
   cases: ReportCase[];
   events: ShiftEvent[];
+  /** Only the presence of the target gate is exposed, never its configuration. */
+  targetGateConfigured?: boolean;
 }
 
 export interface DashboardExperiment {
@@ -209,6 +211,7 @@ function fromCheckpoint(text: string): RunSource {
   return {
     source: 'checkpoint', status: state.status, startedAt: state.startedAt, finishedAt: state.finishedAt, deadline: state.deadline,
     revision: state.target?.revision, jestVersion: state.target?.jestVersion, modelRequests: state.modelRequests,
+    targetGateConfigured: Boolean(state.config?.sonar),
     tirionAttempts: state.tirionAttempts ?? 0, usage: state.unreportedUsage ? undefined : state.usage,
     experiments: state.experiments, cases: state.cases, events: state.events,
   };
