@@ -13,7 +13,7 @@ It finds Jest tests that change outcome when their execution order changes. It s
 
 ![The night in 30 seconds. An orchestrator passes work between the Hunter, Investigator, Fixer, Judge and Reporter, with charts from the real run](docs/night-in-30-seconds.gif)
 
-*The six-hour run in 30 seconds, drawn from its own log. The [dashboard](#dashboard) plays the same film.*
+*The six-hour run in 30 seconds, drawn from its own log. The [public dashboard](https://flaky-blinders.vercel.app/) plays the same film.*
 
 Built for [Night Shift](https://www.wemakedevs.org/hackathons/nightshift).
 
@@ -62,6 +62,8 @@ npm run shift -- replay --run-id RUN_ID --seconds 25
 ```
 
 ### Dashboard
+
+[Open the public dashboard](https://flaky-blinders.vercel.app/) to replay the saved overnight and crash-recovery runs, search their logs, and inspect proposed patches.
 
 Run `npm run build:dashboard` to build the public demo into `dist/dashboard-site/`. Open `dist/dashboard-site/index.html` to choose between the saved overnight and crash-recovery runs. The static demo uses published run evidence and needs no API key.
 
