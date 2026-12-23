@@ -24,5 +24,5 @@
   "artifactPath": "60aecf1b7f753ae63302.json",
   "exitCode": 0,
   "stdout": "",
-  "stderr": "PASS __tests__/webNavigation.test.js\n  browser.webNavigation\n    ✓ onCompleted listener (1 ms)\n    ✓ onHistoryStateUpdated listener (1 ms)\n\nTest Suites: 1 passed, 1 total\nTests:       2 passed, 2 total\nSnapshots:   0 total\nTime:        0.929 s\nRan all test suites within paths \"<target>/__tests__/webNavigation.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-1w1MwP/result.json\n"
+  "stderr": "PASS __tests__/webNavigation.test.js\n  browser.webNavigation\n    ✓ onCompleted listener (1 ms)\n    ✓ onHistoryStateUpdated listener (1 ms)\n\nTest Suites: 1 passed, 1 total\nTests:       2 passed, 2 total\nSnapshots:   0 total\nTime:        0.929 s\nRan all test suites within paths \"<target>/__tests__/webNavigation.test.js\".\nTest results written to: <temporary-result>\n"
 }

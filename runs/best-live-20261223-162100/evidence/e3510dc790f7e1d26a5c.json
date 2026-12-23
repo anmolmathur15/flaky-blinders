@@ -40,5 +40,5 @@
   "artifactPath": "e3510dc790f7e1d26a5c.json",
   "exitCode": 0,
   "stdout": "",
-  "stderr": "PASS __tests__/omnibox.test.js\n  ✓ chrome.omnibox.setDefaultSuggestion (1 ms)\n  ✓ chrome.omnibox.onInputStarted.addListener\n  ✓ chrome.omnibox.onInputEntered.addListener\n  ✓ chrome.omnibox.onInputChanged.addListener\n\nTest Suites: 1 passed, 1 total\nTests:       4 passed, 4 total\nSnapshots:   0 total\nTime:        1.067 s\nRan all test suites within paths \"<target>/__tests__/omnibox.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-jpXgAO/result.json\n"
+  "stderr": "PASS __tests__/omnibox.test.js\n  ✓ chrome.omnibox.setDefaultSuggestion (1 ms)\n  ✓ chrome.omnibox.onInputStarted.addListener\n  ✓ chrome.omnibox.onInputEntered.addListener\n  ✓ chrome.omnibox.onInputChanged.addListener\n\nTest Suites: 1 passed, 1 total\nTests:       4 passed, 4 total\nSnapshots:   0 total\nTime:        1.067 s\nRan all test suites within paths \"<target>/__tests__/omnibox.test.js\".\nTest results written to: <temporary-result>\n"
 }

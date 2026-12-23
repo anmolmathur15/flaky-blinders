@@ -24,5 +24,5 @@
   "artifactPath": "6f65b3857be51e9a9bec.json",
   "exitCode": 0,
   "stdout": "",
-  "stderr": "PASS __tests__/i18n.test.js\n  browser.i18n\n    ✓ getMessage (1 ms)\n    ✓ getUILanguage\n\nTest Suites: 1 passed, 1 total\nTests:       2 passed, 2 total\nSnapshots:   0 total\nTime:        0.954 s\nRan all test suites within paths \"<target>/__tests__/i18n.test.js\".\nTest results written to: ../../../../../../../../../../var/folders/30/3kbm51ks0fndjxxfmhy6wk000000gn/T/flaky-jest-ER8N5z/result.json\n"
+  "stderr": "PASS __tests__/i18n.test.js\n  browser.i18n\n    ✓ getMessage (1 ms)\n    ✓ getUILanguage\n\nTest Suites: 1 passed, 1 total\nTests:       2 passed, 2 total\nSnapshots:   0 total\nTime:        0.954 s\nRan all test suites within paths \"<target>/__tests__/i18n.test.js\".\nTest results written to: <temporary-result>\n"
 }
