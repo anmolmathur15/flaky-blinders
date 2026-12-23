@@ -1,0 +1,1396 @@
+{
+  "exitReason": "completed",
+  "durationMs": 2814,
+  "tests": [
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime connect",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime connect",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime connect.onMessage listener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime connect.onMessage listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime getURL",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime getURL",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime sendMessage",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime sendMessage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime sendMessage listener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime sendMessage listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime sendMessage promise",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime sendMessage promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessage.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessage.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessage.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessage.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessage.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessage.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessageExternal.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessageExternal.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessageExternal.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessageExternal.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onMessageExternal.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onMessageExternal.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onConnect.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onConnect.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onConnect.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onConnect.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onConnect.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onConnect.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onInstalled.addListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onInstalled.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onInstalled.removeListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onInstalled.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime onInstalled.hasListener",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime onInstalled.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime openOptionsPage",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime openOptionsPage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/runtime.test.js::browser.runtime getManifest",
+      "suite": "__tests__/runtime.test.js",
+      "fullName": "browser.runtime getManifest",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads acceptDanger",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads acceptDanger",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads acceptDanger Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads acceptDanger Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads cancel",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads cancel",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads cancel Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads cancel Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads download",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads download",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads download Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads download Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads erase",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads erase",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads erase Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads erase Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads getFileIcon",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads getFileIcon",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads getFileIcon Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads getFileIcon Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads open",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads open",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads pause",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads pause",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads pause Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads pause Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads removeFile",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads removeFile",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads removeFile Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads removeFile Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads resume",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads resume",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads resume Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads resume Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads search",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads search",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads search Promise",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads search Promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads setShelfEnabled",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads setShelfEnabled",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads show",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads show",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/downloads.test.js::browser.downloads showDefaultFolder",
+      "suite": "__tests__/downloads.test.js",
+      "fullName": "browser.downloads showDefaultFolder",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage onChanged.addListener",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage onChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage onChanged.removeListener",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage onChanged.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage onChanged.hasListener",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage onChanged.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get a string key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get a string key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get an array key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get an array key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get an object key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get an object key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get a invalid key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get a invalid key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync get promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync get promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync getBytesInUse",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync getBytesInUse",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync getBytesInUse promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync getBytesInUse promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync set",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync set",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync set promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync set promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync remove",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync remove",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync remove promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync clear",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync clear",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync clear promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync clear promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage sync real scenario",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage sync real scenario",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get a string key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get a string key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get an array key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get an array key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get an object key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get an object key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get a invalid key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get a invalid key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local get promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local get promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local getBytesInUse",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local getBytesInUse",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local getBytesInUse promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local getBytesInUse promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local set",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local set",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local set promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local set promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local remove",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local remove",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local remove promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local clear",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local clear",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local clear promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local clear promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage local real scenario",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage local real scenario",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get a string key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get a string key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get an array key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get an array key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get an object key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get an object key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get a invalid key",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get a invalid key",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed get promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed get promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed getBytesInUse",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed getBytesInUse",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed getBytesInUse promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed getBytesInUse promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed set",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed set",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed set promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed set promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed remove",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed remove",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed remove promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed clear",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed clear",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed clear promise",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed clear promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/storage.test.js::browser.storage managed real scenario",
+      "suite": "__tests__/storage.test.js",
+      "fullName": "browser.storage managed real scenario",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs get",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs get",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs getCurrent",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs getCurrent",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs connect",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs connect",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs create",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs create",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs create promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs create promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs duplicate",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs duplicate",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs remove",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs remove",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs remove promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs remove promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs query",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs query",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs highlight",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs highlight",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs update",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs update",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs move",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs move",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.addListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.removeListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.removeListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs onUpdated.hasListener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs onUpdated.hasListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs reload",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs reload",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage listener",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/tabs.test.js::browser.tabs sendMessage promise",
+      "suite": "__tests__/tabs.test.js",
+      "fullName": "browser.tabs sendMessage promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications create",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications create",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications create promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications create promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications update",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications update",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications update promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications update promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications clear",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications clear",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications clear - promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications clear - promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getAll",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getAll",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getAll - promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getAll - promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getPermissionLevel",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getPermissionLevel",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications getPermissionLevel - promise",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications getPermissionLevel - promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onClosed.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onClosed.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onClicked.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onClicked.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onButtonClicked.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onButtonClicked.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onPermissionLevelChanged.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onPermissionLevelChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/notifications.test.js::chrome.notifications onShowSettings.addListener",
+      "suite": "__tests__/notifications.test.js",
+      "fullName": "chrome.notifications onShowSettings.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setTitle",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setTitle",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getTitle",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getTitle",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getTitle promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getTitle promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setIcon",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setIcon",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setPopup",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setPopup",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getPopup",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getPopup",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getPopup promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getPopup promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setBadgeText",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setBadgeText",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeText",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeText",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeText promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeText promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction setBadgeBackgroundColor",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction setBadgeBackgroundColor",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeBackgroundColor",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor promise",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction getBadgeBackgroundColor promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction enable",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction enable",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/browserAction.test.js::browser.browserAction disable",
+      "suite": "__tests__/browserAction.test.js",
+      "fullName": "browser.browserAction disable",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler stop",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler stop promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler start",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler start",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler start promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler start promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler pause",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler pause promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler resume",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler resume promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfile",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfile promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfileAsArrayBuffer",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getProfileAsArrayBuffer promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getSymbols",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols promise",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler getSymbols promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/geckoProfiler.test.js::browser.geckoProfiler onRunning.addListener",
+      "suite": "__tests__/geckoProfiler.test.js",
+      "fullName": "browser.geckoProfiler onRunning.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.contains",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.contains",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.getAll",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.getAll",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.remove",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.remove",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.request",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.request",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.onAdded.addListener",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.onAdded.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/permissions.test.js::chrome.permissions.onRemoved.addListener",
+      "suite": "__tests__/permissions.test.js",
+      "fullName": "chrome.permissions.onRemoved.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.setDefaultSuggestion",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputStarted.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputChanged.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+      "suite": "__tests__/omnibox.test.js",
+      "fullName": "chrome.omnibox.onInputEntered.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/webNavigation.test.js::browser.webNavigation onCompleted listener",
+      "suite": "__tests__/webNavigation.test.js",
+      "fullName": "browser.webNavigation onCompleted listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/webNavigation.test.js::browser.webNavigation onHistoryStateUpdated listener",
+      "suite": "__tests__/webNavigation.test.js",
+      "fullName": "browser.webNavigation onHistoryStateUpdated listener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll promise",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll promise",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands onCommand.addListener",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands onCommand.addListener",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals browser",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals browser",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals chrome",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals chrome",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals for firefox exportFunction",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals for firefox exportFunction",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/setup.test.js::globals for firefox cloneInto",
+      "suite": "__tests__/setup.test.js",
+      "fullName": "globals for firefox cloneInto",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/i18n.test.js::browser.i18n getMessage",
+      "suite": "__tests__/i18n.test.js",
+      "fullName": "browser.i18n getMessage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/i18n.test.js::browser.i18n getUILanguage",
+      "suite": "__tests__/i18n.test.js",
+      "fullName": "browser.i18n getUILanguage",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/extension.test.js::browser.extension getURL",
+      "suite": "__tests__/extension.test.js",
+      "fullName": "browser.extension getURL",
+      "status": "passed",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/runtime.test.js::browser.runtime connect",
+    "__tests__/runtime.test.js::browser.runtime connect.onMessage listener",
+    "__tests__/runtime.test.js::browser.runtime getURL",
+    "__tests__/runtime.test.js::browser.runtime sendMessage",
+    "__tests__/runtime.test.js::browser.runtime sendMessage listener",
+    "__tests__/runtime.test.js::browser.runtime sendMessage promise",
+    "__tests__/runtime.test.js::browser.runtime onMessage.addListener",
+    "__tests__/runtime.test.js::browser.runtime onMessage.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onMessage.hasListener",
+    "__tests__/runtime.test.js::browser.runtime onMessageExternal.addListener",
+    "__tests__/runtime.test.js::browser.runtime onMessageExternal.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onMessageExternal.hasListener",
+    "__tests__/runtime.test.js::browser.runtime onConnect.addListener",
+    "__tests__/runtime.test.js::browser.runtime onConnect.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onConnect.hasListener",
+    "__tests__/runtime.test.js::browser.runtime onInstalled.addListener",
+    "__tests__/runtime.test.js::browser.runtime onInstalled.removeListener",
+    "__tests__/runtime.test.js::browser.runtime onInstalled.hasListener",
+    "__tests__/runtime.test.js::browser.runtime openOptionsPage",
+    "__tests__/runtime.test.js::browser.runtime getManifest",
+    "__tests__/downloads.test.js::browser.downloads acceptDanger",
+    "__tests__/downloads.test.js::browser.downloads acceptDanger Promise",
+    "__tests__/downloads.test.js::browser.downloads cancel",
+    "__tests__/downloads.test.js::browser.downloads cancel Promise",
+    "__tests__/downloads.test.js::browser.downloads download",
+    "__tests__/downloads.test.js::browser.downloads download Promise",
+    "__tests__/downloads.test.js::browser.downloads erase",
+    "__tests__/downloads.test.js::browser.downloads erase Promise",
+    "__tests__/downloads.test.js::browser.downloads getFileIcon",
+    "__tests__/downloads.test.js::browser.downloads getFileIcon Promise",
+    "__tests__/downloads.test.js::browser.downloads open",
+    "__tests__/downloads.test.js::browser.downloads pause",
+    "__tests__/downloads.test.js::browser.downloads pause Promise",
+    "__tests__/downloads.test.js::browser.downloads removeFile",
+    "__tests__/downloads.test.js::browser.downloads removeFile Promise",
+    "__tests__/downloads.test.js::browser.downloads resume",
+    "__tests__/downloads.test.js::browser.downloads resume Promise",
+    "__tests__/downloads.test.js::browser.downloads search",
+    "__tests__/downloads.test.js::browser.downloads search Promise",
+    "__tests__/downloads.test.js::browser.downloads setShelfEnabled",
+    "__tests__/downloads.test.js::browser.downloads show",
+    "__tests__/downloads.test.js::browser.downloads showDefaultFolder",
+    "__tests__/storage.test.js::browser.storage onChanged.addListener",
+    "__tests__/storage.test.js::browser.storage onChanged.removeListener",
+    "__tests__/storage.test.js::browser.storage onChanged.hasListener",
+    "__tests__/storage.test.js::browser.storage sync get a string key",
+    "__tests__/storage.test.js::browser.storage sync get an array key",
+    "__tests__/storage.test.js::browser.storage sync get an object key",
+    "__tests__/storage.test.js::browser.storage sync get a invalid key",
+    "__tests__/storage.test.js::browser.storage sync get promise",
+    "__tests__/storage.test.js::browser.storage sync getBytesInUse",
+    "__tests__/storage.test.js::browser.storage sync getBytesInUse promise",
+    "__tests__/storage.test.js::browser.storage sync set",
+    "__tests__/storage.test.js::browser.storage sync set promise",
+    "__tests__/storage.test.js::browser.storage sync remove",
+    "__tests__/storage.test.js::browser.storage sync remove promise",
+    "__tests__/storage.test.js::browser.storage sync clear",
+    "__tests__/storage.test.js::browser.storage sync clear promise",
+    "__tests__/storage.test.js::browser.storage sync real scenario",
+    "__tests__/storage.test.js::browser.storage local get a string key",
+    "__tests__/storage.test.js::browser.storage local get an array key",
+    "__tests__/storage.test.js::browser.storage local get an object key",
+    "__tests__/storage.test.js::browser.storage local get a invalid key",
+    "__tests__/storage.test.js::browser.storage local get promise",
+    "__tests__/storage.test.js::browser.storage local getBytesInUse",
+    "__tests__/storage.test.js::browser.storage local getBytesInUse promise",
+    "__tests__/storage.test.js::browser.storage local set",
+    "__tests__/storage.test.js::browser.storage local set promise",
+    "__tests__/storage.test.js::browser.storage local remove",
+    "__tests__/storage.test.js::browser.storage local remove promise",
+    "__tests__/storage.test.js::browser.storage local clear",
+    "__tests__/storage.test.js::browser.storage local clear promise",
+    "__tests__/storage.test.js::browser.storage local real scenario",
+    "__tests__/storage.test.js::browser.storage managed get a string key",
+    "__tests__/storage.test.js::browser.storage managed get an array key",
+    "__tests__/storage.test.js::browser.storage managed get an object key",
+    "__tests__/storage.test.js::browser.storage managed get a invalid key",
+    "__tests__/storage.test.js::browser.storage managed get promise",
+    "__tests__/storage.test.js::browser.storage managed getBytesInUse",
+    "__tests__/storage.test.js::browser.storage managed getBytesInUse promise",
+    "__tests__/storage.test.js::browser.storage managed set",
+    "__tests__/storage.test.js::browser.storage managed set promise",
+    "__tests__/storage.test.js::browser.storage managed remove",
+    "__tests__/storage.test.js::browser.storage managed remove promise",
+    "__tests__/storage.test.js::browser.storage managed clear",
+    "__tests__/storage.test.js::browser.storage managed clear promise",
+    "__tests__/storage.test.js::browser.storage managed real scenario",
+    "__tests__/tabs.test.js::browser.tabs get",
+    "__tests__/tabs.test.js::browser.tabs getCurrent",
+    "__tests__/tabs.test.js::browser.tabs connect",
+    "__tests__/tabs.test.js::browser.tabs create",
+    "__tests__/tabs.test.js::browser.tabs create promise",
+    "__tests__/tabs.test.js::browser.tabs duplicate",
+    "__tests__/tabs.test.js::browser.tabs remove",
+    "__tests__/tabs.test.js::browser.tabs remove promise",
+    "__tests__/tabs.test.js::browser.tabs query",
+    "__tests__/tabs.test.js::browser.tabs highlight",
+    "__tests__/tabs.test.js::browser.tabs update",
+    "__tests__/tabs.test.js::browser.tabs move",
+    "__tests__/tabs.test.js::browser.tabs onUpdated.addListener",
+    "__tests__/tabs.test.js::browser.tabs onUpdated.removeListener",
+    "__tests__/tabs.test.js::browser.tabs onUpdated.hasListener",
+    "__tests__/tabs.test.js::browser.tabs reload",
+    "__tests__/tabs.test.js::browser.tabs sendMessage",
+    "__tests__/tabs.test.js::browser.tabs sendMessage listener",
+    "__tests__/tabs.test.js::browser.tabs sendMessage promise",
+    "__tests__/notifications.test.js::chrome.notifications create",
+    "__tests__/notifications.test.js::chrome.notifications create promise",
+    "__tests__/notifications.test.js::chrome.notifications update",
+    "__tests__/notifications.test.js::chrome.notifications update promise",
+    "__tests__/notifications.test.js::chrome.notifications clear",
+    "__tests__/notifications.test.js::chrome.notifications clear - promise",
+    "__tests__/notifications.test.js::chrome.notifications getAll",
+    "__tests__/notifications.test.js::chrome.notifications getAll - promise",
+    "__tests__/notifications.test.js::chrome.notifications getPermissionLevel",
+    "__tests__/notifications.test.js::chrome.notifications getPermissionLevel - promise",
+    "__tests__/notifications.test.js::chrome.notifications onClosed.addListener",
+    "__tests__/notifications.test.js::chrome.notifications onClicked.addListener",
+    "__tests__/notifications.test.js::chrome.notifications onButtonClicked.addListener",
+    "__tests__/notifications.test.js::chrome.notifications onPermissionLevelChanged.addListener",
+    "__tests__/notifications.test.js::chrome.notifications onShowSettings.addListener",
+    "__tests__/browserAction.test.js::browser.browserAction setTitle",
+    "__tests__/browserAction.test.js::browser.browserAction getTitle",
+    "__tests__/browserAction.test.js::browser.browserAction getTitle promise",
+    "__tests__/browserAction.test.js::browser.browserAction setIcon",
+    "__tests__/browserAction.test.js::browser.browserAction setPopup",
+    "__tests__/browserAction.test.js::browser.browserAction getPopup",
+    "__tests__/browserAction.test.js::browser.browserAction getPopup promise",
+    "__tests__/browserAction.test.js::browser.browserAction setBadgeText",
+    "__tests__/browserAction.test.js::browser.browserAction getBadgeText",
+    "__tests__/browserAction.test.js::browser.browserAction getBadgeText promise",
+    "__tests__/browserAction.test.js::browser.browserAction setBadgeBackgroundColor",
+    "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor",
+    "__tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor promise",
+    "__tests__/browserAction.test.js::browser.browserAction enable",
+    "__tests__/browserAction.test.js::browser.browserAction disable",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler stop promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler start",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler start promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler pause promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler resume promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols promise",
+    "__tests__/geckoProfiler.test.js::browser.geckoProfiler onRunning.addListener",
+    "__tests__/permissions.test.js::chrome.permissions.contains",
+    "__tests__/permissions.test.js::chrome.permissions.getAll",
+    "__tests__/permissions.test.js::chrome.permissions.remove",
+    "__tests__/permissions.test.js::chrome.permissions.request",
+    "__tests__/permissions.test.js::chrome.permissions.onAdded.addListener",
+    "__tests__/permissions.test.js::chrome.permissions.onRemoved.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.setDefaultSuggestion",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputStarted.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener",
+    "__tests__/omnibox.test.js::chrome.omnibox.onInputEntered.addListener",
+    "__tests__/webNavigation.test.js::browser.webNavigation onCompleted listener",
+    "__tests__/webNavigation.test.js::browser.webNavigation onHistoryStateUpdated listener",
+    "__tests__/commands.test.js::browser.commands getAll",
+    "__tests__/commands.test.js::browser.commands getAll promise",
+    "__tests__/commands.test.js::browser.commands onCommand.addListener",
+    "__tests__/setup.test.js::globals browser",
+    "__tests__/setup.test.js::globals chrome",
+    "__tests__/setup.test.js::globals for firefox exportFunction",
+    "__tests__/setup.test.js::globals for firefox cloneInto",
+    "__tests__/i18n.test.js::browser.i18n getMessage",
+    "__tests__/i18n.test.js::browser.i18n getUILanguage",
+    "__tests__/extension.test.js::browser.extension getURL"
+  ],
+  "artifactPath": "84ccb23f07de9f1a92e1.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/runtime.test.js\nPASS __tests__/downloads.test.js\nPASS __tests__/storage.test.js\nPASS __tests__/tabs.test.js\nPASS __tests__/notifications.test.js\nPASS __tests__/browserAction.test.js\nPASS __tests__/geckoProfiler.test.js\nPASS __tests__/permissions.test.js\nPASS __tests__/omnibox.test.js\nPASS __tests__/webNavigation.test.js\nPASS __tests__/commands.test.js\nPASS __tests__/setup.test.js\nPASS __tests__/i18n.test.js\nPASS __tests__/extension.test.js\n\nTest Suites: 14 passed, 14 total\nTests:       173 passed, 173 total\nSnapshots:   0 total\nTime:        2.165 s\nRan all test suites.\nTest results written to: <temporary-result>\n"
+}

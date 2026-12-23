@@ -1,0 +1,34 @@
+{
+  "exitReason": "completed",
+  "durationMs": 1198,
+  "tests": [
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll",
+      "status": "passed",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands getAll promise",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands getAll promise",
+      "status": "pending",
+      "failure": ""
+    },
+    {
+      "id": "__tests__/commands.test.js::browser.commands onCommand.addListener",
+      "suite": "__tests__/commands.test.js",
+      "fullName": "browser.commands onCommand.addListener",
+      "status": "pending",
+      "failure": ""
+    }
+  ],
+  "actualOrder": [
+    "__tests__/commands.test.js::browser.commands getAll"
+  ],
+  "artifactPath": "cdecd5ecbe620526b0b6.json",
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "PASS __tests__/commands.test.js\n  browser.commands\n    ✓ getAll (1 ms)\n    ○ skipped getAll promise\n    ○ skipped onCommand.addListener\n\nTest Suites: 1 passed, 1 total\nTests:       2 skipped, 1 passed, 3 total\nSnapshots:   0 total\nTime:        0.848 s\nRan all test suites within paths \"<target>/__tests__/commands.test.js\".\nTest results written to: <temporary-result>\n"
+}

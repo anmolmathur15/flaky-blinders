@@ -1,4 +1,4 @@
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { loadRun } from './model.js';
 import { renderHome, renderStandalone } from './server.js';
@@ -16,4 +16,5 @@ const pages = [
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output, { recursive: true });
 for (const [file, html] of pages) writeFileSync(join(output, file), html);
+copyFileSync(resolve('src/dashboard/web/evidence.html'), join(output, 'evidence.html'));
 console.log(`Built the homepage and two dashboards in ${output}`);

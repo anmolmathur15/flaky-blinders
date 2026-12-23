@@ -1,0 +1,184 @@
+
+> flaky-blinders@1.0.0 shift
+> node dist/cli.js run --target <target-checkout> --duration 10m --max-cases 1 --max-attempts 2 --max-model-requests 8 --sonar-repo anmolmathur15/jest-webextension-mock --source-url https://github.com/anmolmathur15/jest-webextension-mock --run-id best-live-20261223-162100
+
+(node:6034) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+SHIFT best-live-20261223-162100 · deadline 2026-12-23T16:31:04.797Z
+2026-12-23T16:21:04.815Z #1 Hunter shift started Pinned cdf594aae40d1cb7b26638ec5a2608ebf65e27db · Node v22.24.0 · Jest 26.6.3
+2026-12-23T16:21:04.831Z #2 Hunter experiment started 84ccb23f07de9f1a92e1 original full suite
+(node:6034) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+2026-12-23T16:21:07.765Z #3 Hunter experiment completed 84ccb23f07de9f1a92e1 · 173 passed, 0 failed
+2026-12-23T16:21:09.209Z #4 Hunter model-tool recorded The upcoming reverse and seeded order experiments will measure the impact of execution order on test outcomes. Specifically, the reverse order experiment can detect order-dependent biases or cumulative effects (e.g., resource exhaustion, state leakage) by running tests in reverse sequence relative to the baseline. The seeded order experiment can evaluate the reproducibility and stability of results under a fixed, pseudo-randomized order, helping isolate whether test interactions or environmental factors (rather than the tests themselves) are influencing outcomes.
+2026-12-23T16:21:09.227Z #5 Hunter experiment started bfa944e3378af9270498 reverse full suite
+2026-12-23T16:21:11.191Z #6 Hunter experiment completed bfa944e3378af9270498 · 115 passed, 58 failed
+2026-12-23T16:21:11.205Z #7 Hunter discovery mixed __tests__/runtime.test.js::browser.runtime connect
+2026-12-23T16:21:11.217Z #8 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads search
+2026-12-23T16:21:11.232Z #9 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads resume
+2026-12-23T16:21:11.247Z #10 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads removeFile
+2026-12-23T16:21:11.258Z #11 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads pause
+2026-12-23T16:21:11.273Z #12 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads getFileIcon
+2026-12-23T16:21:11.288Z #13 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads erase
+2026-12-23T16:21:11.302Z #14 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads download
+2026-12-23T16:21:11.318Z #15 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads cancel
+2026-12-23T16:21:11.335Z #16 Hunter discovery mixed __tests__/downloads.test.js::browser.downloads acceptDanger
+2026-12-23T16:21:11.348Z #17 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed clear
+2026-12-23T16:21:11.363Z #18 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed remove
+2026-12-23T16:21:11.378Z #19 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed set
+2026-12-23T16:21:11.393Z #20 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed getBytesInUse
+2026-12-23T16:21:11.406Z #21 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed get promise
+2026-12-23T16:21:11.422Z #22 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed get a invalid key
+2026-12-23T16:21:11.439Z #23 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed get an object key
+2026-12-23T16:21:11.457Z #24 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed get an array key
+2026-12-23T16:21:11.474Z #25 Hunter discovery mixed __tests__/storage.test.js::browser.storage managed get a string key
+2026-12-23T16:21:11.491Z #26 Hunter discovery mixed __tests__/storage.test.js::browser.storage local clear
+2026-12-23T16:21:11.508Z #27 Hunter discovery mixed __tests__/storage.test.js::browser.storage local remove
+2026-12-23T16:21:11.526Z #28 Hunter discovery mixed __tests__/storage.test.js::browser.storage local set
+2026-12-23T16:21:11.543Z #29 Hunter discovery mixed __tests__/storage.test.js::browser.storage local getBytesInUse
+2026-12-23T16:21:11.556Z #30 Hunter discovery mixed __tests__/storage.test.js::browser.storage local get promise
+2026-12-23T16:21:11.574Z #31 Hunter discovery mixed __tests__/storage.test.js::browser.storage local get a invalid key
+2026-12-23T16:21:11.594Z #32 Hunter discovery mixed __tests__/storage.test.js::browser.storage local get an object key
+2026-12-23T16:21:11.613Z #33 Hunter discovery mixed __tests__/storage.test.js::browser.storage local get an array key
+2026-12-23T16:21:11.626Z #34 Hunter discovery mixed __tests__/storage.test.js::browser.storage local get a string key
+2026-12-23T16:21:11.643Z #35 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync clear
+2026-12-23T16:21:11.661Z #36 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync remove
+2026-12-23T16:21:11.678Z #37 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync set
+2026-12-23T16:21:11.699Z #38 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync getBytesInUse
+2026-12-23T16:21:11.716Z #39 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync get promise
+2026-12-23T16:21:11.733Z #40 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync get a invalid key
+2026-12-23T16:21:11.751Z #41 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync get an object key
+2026-12-23T16:21:11.773Z #42 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync get an array key
+2026-12-23T16:21:11.793Z #43 Hunter discovery mixed __tests__/storage.test.js::browser.storage sync get a string key
+2026-12-23T16:21:11.810Z #44 Hunter discovery mixed __tests__/tabs.test.js::browser.tabs sendMessage
+2026-12-23T16:21:11.826Z #45 Hunter discovery mixed __tests__/tabs.test.js::browser.tabs remove
+2026-12-23T16:21:11.845Z #46 Hunter discovery mixed __tests__/tabs.test.js::browser.tabs create
+2026-12-23T16:21:11.864Z #47 Hunter discovery mixed __tests__/notifications.test.js::chrome.notifications getPermissionLevel
+2026-12-23T16:21:11.880Z #48 Hunter discovery mixed __tests__/notifications.test.js::chrome.notifications getAll
+2026-12-23T16:21:11.898Z #49 Hunter discovery mixed __tests__/notifications.test.js::chrome.notifications clear
+2026-12-23T16:21:11.917Z #50 Hunter discovery mixed __tests__/notifications.test.js::chrome.notifications update
+2026-12-23T16:21:11.934Z #51 Hunter discovery mixed __tests__/notifications.test.js::chrome.notifications create
+2026-12-23T16:21:11.950Z #52 Hunter discovery mixed __tests__/browserAction.test.js::browser.browserAction getBadgeBackgroundColor
+2026-12-23T16:21:11.966Z #53 Hunter discovery mixed __tests__/browserAction.test.js::browser.browserAction getBadgeText
+2026-12-23T16:21:11.983Z #54 Hunter discovery mixed __tests__/browserAction.test.js::browser.browserAction getPopup
+2026-12-23T16:21:12.002Z #55 Hunter discovery mixed __tests__/browserAction.test.js::browser.browserAction getTitle
+2026-12-23T16:21:12.023Z #56 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler getSymbols
+2026-12-23T16:21:12.042Z #57 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler getProfileAsArrayBuffer
+2026-12-23T16:21:12.062Z #58 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler getProfile
+2026-12-23T16:21:12.081Z #59 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler resume
+2026-12-23T16:21:12.098Z #60 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler pause
+2026-12-23T16:21:12.118Z #61 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler start
+2026-12-23T16:21:12.136Z #62 Hunter discovery mixed __tests__/geckoProfiler.test.js::browser.geckoProfiler stop
+2026-12-23T16:21:12.151Z #63 Hunter discovery mixed __tests__/omnibox.test.js::chrome.omnibox.onInputChanged.addListener
+2026-12-23T16:21:12.168Z #64 Hunter discovery mixed __tests__/commands.test.js::browser.commands getAll
+2026-12-23T16:21:12.227Z #65 Investigator experiment started 6e9a530cc66afaef7c1f custom __tests__/commands.test.js
+2026-12-23T16:21:13.536Z #66 Investigator experiment completed 6e9a530cc66afaef7c1f · 1 passed, 0 failed
+2026-12-23T16:21:13.549Z #67 Investigator experiment started 976b443ef30745f3dd4e custom __tests__/commands.test.js
+2026-12-23T16:21:14.733Z #68 Investigator experiment completed 976b443ef30745f3dd4e · 1 passed, 0 failed
+2026-12-23T16:21:14.743Z #69 Investigator experiment started 270f95a7956a727f5f3b custom __tests__/commands.test.js
+2026-12-23T16:21:15.963Z #70 Investigator experiment completed 270f95a7956a727f5f3b · 2 passed, 1 failed
+2026-12-23T16:21:15.974Z #71 Investigator experiment started cdecd5ecbe620526b0b6 custom __tests__/commands.test.js
+2026-12-23T16:21:17.204Z #72 Investigator experiment completed cdecd5ecbe620526b0b6 · 1 passed, 0 failed
+2026-12-23T16:21:17.217Z #73 Investigator experiment started b8131b30a3444c679b01 custom __tests__/commands.test.js
+2026-12-23T16:21:18.528Z #74 Investigator experiment completed b8131b30a3444c679b01 · 1 passed, 1 failed
+2026-12-23T16:21:18.542Z #75 Investigator experiment started e5d772bb923cc86bea7f custom __tests__/commands.test.js
+2026-12-23T16:21:19.729Z #76 Investigator experiment completed e5d772bb923cc86bea7f · 1 passed, 0 failed
+2026-12-23T16:21:19.742Z #77 Investigator experiment started a58e82823b023661f4c5 custom __tests__/commands.test.js
+2026-12-23T16:21:21.378Z #78 Investigator experiment completed a58e82823b023661f4c5 · 1 passed, 1 failed
+2026-12-23T16:21:21.392Z #79 Investigator isolation confirmed A preceding test induces the observed failing outcome
+2026-12-23T16:21:30.053Z #80 Investigator model-tool recorded The failing test 'browser.commands getAll promise' is likely dependent on the non-promise variant 'browser.commands getAll' executing first or in a specific order, causing the mock to be called twice instead of once. Confirmed reproduction: Evidence IDs e5d772bb923cc86bea7f and a58e82823b023661f4c5 show the same test failing with 'Expected number of calls: 1 Received number of calls: 2'.  Inferred cause: The test suite may inadvertently execute both variants in sequence or share state between them, leading to double invocation of the mock function.
+2026-12-23T16:21:31.697Z #81 Fixer model-tool recorded The failing tests indicate `browser.commands.getAll` is being called twice instead of once, violating the test expectation. Patch the implementation under test to ensure `getAll` is invoked exactly once, aligning with the authorized test file scope.
+2026-12-23T16:21:31.716Z #82 Fixer repair started Tirion attempt 1
+2026-12-23T16:21:40.300Z #83 Judge experiment started bbbb3293388f04c9fe9c seeded __tests__/commands.test.js
+2026-12-23T16:21:41.510Z #84 Judge experiment completed bbbb3293388f04c9fe9c · 3 passed, 0 failed
+2026-12-23T16:21:41.521Z #85 Judge experiment started 3b87fa6fe5b688439560 custom __tests__/commands.test.js
+2026-12-23T16:21:42.864Z #86 Judge experiment completed 3b87fa6fe5b688439560 · 2 passed, 0 failed
+2026-12-23T16:21:42.879Z #87 Judge experiment started e0d9d6cbb7970a774586 custom __tests__/commands.test.js
+2026-12-23T16:21:44.060Z #88 Judge experiment completed e0d9d6cbb7970a774586 · 1 passed, 0 failed
+2026-12-23T16:21:44.071Z #89 Judge experiment started 4e01cb5fd325a4fb94ce custom __tests__/commands.test.js
+2026-12-23T16:21:45.247Z #90 Judge experiment completed 4e01cb5fd325a4fb94ce · 1 passed, 0 failed
+2026-12-23T16:21:45.259Z #91 Judge experiment started a705f8495ac74cc912a8 original full suite
+2026-12-23T16:21:47.103Z #92 Judge experiment completed a705f8495ac74cc912a8 · 173 passed, 0 failed
+2026-12-23T16:21:47.117Z #93 Judge experiment started 4b24b8b14563a146298a seeded __tests__/commands.test.js
+2026-12-23T16:21:48.292Z #94 Judge experiment completed 4b24b8b14563a146298a · 3 passed, 0 failed
+2026-12-23T16:21:48.306Z #95 Judge quality-gate started Checking verified candidate for attempt 1
+2026-12-23T16:22:16.255Z #96 Judge quality-gate passed SonarQube gate OK, 0 unresolved PR issues · https://github.com/anmolmathur15/jest-webextension-mock/pull/2
+2026-12-23T16:22:16.268Z #97 Judge verdict ready for human review All five Jest checks and the SonarQube quality gate passed. Review assertion intent before merging.
+2026-12-23T16:22:19.326Z #98 Judge model-tool deferred Model step unavailable; independent local experiments can continue. Omega returned an invalid evidence receipt
+2026-12-23T16:22:19.342Z #99 Reporter case-report updated ready for human review · browser.commands getAll
+2026-12-23T16:22:31.370Z #100 Hunter experiment started add77e8eaf36a95cba35 seeded full suite
+2026-12-23T16:22:33.699Z #101 Hunter experiment completed add77e8eaf36a95cba35 · 139 passed, 34 failed
+2026-12-23T16:22:45.732Z #102 Hunter experiment started 6c2335a34416ebd105da seeded __tests__/browserAction.test.js
+2026-12-23T16:22:47.474Z #103 Hunter experiment completed 6c2335a34416ebd105da · 14 passed, 1 failed
+2026-12-23T16:22:59.513Z #104 Hunter experiment started 454bc173fb09b265e3cf seeded __tests__/commands.test.js
+2026-12-23T16:23:01.419Z #105 Hunter experiment completed 454bc173fb09b265e3cf · 2 passed, 1 failed
+2026-12-23T16:23:13.461Z #106 Hunter experiment started 35feda6f62e9b2eb824f seeded __tests__/downloads.test.js
+2026-12-23T16:23:15.168Z #107 Hunter experiment completed 35feda6f62e9b2eb824f · 18 passed, 4 failed
+2026-12-23T16:23:27.202Z #108 Hunter experiment started cba812a3b82091e6477b seeded __tests__/geckoProfiler.test.js
+2026-12-23T16:23:29.035Z #109 Hunter experiment completed cba812a3b82091e6477b · 12 passed, 3 failed
+2026-12-23T16:23:41.068Z #110 Hunter experiment started 751169a4fec96f028641 seeded __tests__/i18n.test.js
+2026-12-23T16:23:43.072Z #111 Hunter experiment completed 751169a4fec96f028641 · 2 passed, 0 failed
+2026-12-23T16:23:55.107Z #112 Hunter experiment started a40819705bd393db961f seeded __tests__/notifications.test.js
+2026-12-23T16:23:56.899Z #113 Hunter experiment completed a40819705bd393db961f · 13 passed, 2 failed
+2026-12-23T16:24:08.934Z #114 Hunter experiment started 905b9d80fa978f99ec4a seeded __tests__/omnibox.test.js
+2026-12-23T16:24:10.601Z #115 Hunter experiment completed 905b9d80fa978f99ec4a · 3 passed, 1 failed
+2026-12-23T16:24:22.634Z #116 Hunter experiment started 88b3413fec7d5dce10ab seeded __tests__/permissions.test.js
+2026-12-23T16:24:24.428Z #117 Hunter experiment completed 88b3413fec7d5dce10ab · 6 passed, 0 failed
+2026-12-23T16:24:36.466Z #118 Hunter experiment started 8619dc62c1f95d9bf620 seeded __tests__/runtime.test.js
+2026-12-23T16:24:38.303Z #119 Hunter experiment completed 8619dc62c1f95d9bf620 · 20 passed, 0 failed
+2026-12-23T16:24:50.335Z #120 Hunter experiment started 6d10b212739fa3a56d23 seeded __tests__/setup.test.js
+2026-12-23T16:24:52.223Z #121 Hunter experiment completed 6d10b212739fa3a56d23 · 4 passed, 0 failed
+2026-12-23T16:25:04.259Z #122 Hunter experiment started 270f15df7e10365a72d3 seeded __tests__/storage.test.js
+2026-12-23T16:25:06.166Z #123 Hunter experiment completed 270f15df7e10365a72d3 · 28 passed, 17 failed
+2026-12-23T16:25:18.200Z #124 Hunter experiment started 80094abb57d9ed20bb88 seeded __tests__/tabs.test.js
+2026-12-23T16:25:20.088Z #125 Hunter experiment completed 80094abb57d9ed20bb88 · 16 passed, 3 failed
+2026-12-23T16:25:32.130Z #126 Hunter experiment started d73d0a8b8ce59047a9f7 seeded full suite
+2026-12-23T16:25:34.573Z #127 Hunter experiment completed d73d0a8b8ce59047a9f7 · 145 passed, 28 failed
+2026-12-23T16:25:46.605Z #128 Hunter experiment started 1ed9e3e877de1910d280 seeded __tests__/browserAction.test.js
+2026-12-23T16:25:48.192Z #129 Hunter experiment completed 1ed9e3e877de1910d280 · 12 passed, 3 failed
+2026-12-23T16:26:00.222Z #130 Hunter experiment started 0c2d04dde7272fc263a7 seeded __tests__/commands.test.js
+2026-12-23T16:26:01.967Z #131 Hunter experiment completed 0c2d04dde7272fc263a7 · 2 passed, 1 failed
+2026-12-23T16:26:13.997Z #132 Hunter experiment started 299f7d67caa6e47c625b seeded __tests__/downloads.test.js
+2026-12-23T16:26:15.768Z #133 Hunter experiment completed 299f7d67caa6e47c625b · 18 passed, 4 failed
+2026-12-23T16:26:27.798Z #134 Hunter experiment started 3969665bb7aa500d75a7 seeded __tests__/geckoProfiler.test.js
+2026-12-23T16:26:29.381Z #135 Hunter experiment completed 3969665bb7aa500d75a7 · 9 passed, 6 failed
+2026-12-23T16:26:41.411Z #136 Hunter experiment started 0091d93b6dae45f39814 seeded __tests__/i18n.test.js
+2026-12-23T16:26:42.857Z #137 Hunter experiment completed 0091d93b6dae45f39814 · 2 passed, 0 failed
+2026-12-23T16:26:54.903Z #138 Hunter experiment started 06f0211bfb38dd89cec9 seeded __tests__/notifications.test.js
+2026-12-23T16:26:56.349Z #139 Hunter experiment completed 06f0211bfb38dd89cec9 · 14 passed, 1 failed
+2026-12-23T16:27:08.382Z #140 Hunter experiment started e3510dc790f7e1d26a5c seeded __tests__/omnibox.test.js
+2026-12-23T16:27:09.857Z #141 Hunter experiment completed e3510dc790f7e1d26a5c · 4 passed, 0 failed
+2026-12-23T16:27:21.891Z #142 Hunter experiment started f11038809a25b2c529e4 seeded __tests__/permissions.test.js
+2026-12-23T16:27:23.418Z #143 Hunter experiment completed f11038809a25b2c529e4 · 6 passed, 0 failed
+2026-12-23T16:27:35.452Z #144 Hunter experiment started ba25861112cd0e1c1925 seeded __tests__/runtime.test.js
+2026-12-23T16:27:37.001Z #145 Hunter experiment completed ba25861112cd0e1c1925 · 19 passed, 1 failed
+2026-12-23T16:27:49.037Z #146 Hunter experiment started 1a809974b7f8a10df0a4 seeded __tests__/setup.test.js
+2026-12-23T16:27:50.816Z #147 Hunter experiment completed 1a809974b7f8a10df0a4 · 4 passed, 0 failed
+2026-12-23T16:28:02.848Z #148 Hunter experiment started a3e847a8df9e47d832d0 seeded __tests__/storage.test.js
+2026-12-23T16:28:04.593Z #149 Hunter experiment completed a3e847a8df9e47d832d0 · 27 passed, 18 failed
+2026-12-23T16:28:16.627Z #150 Hunter experiment started 026ae15f17baa4001d7d seeded __tests__/tabs.test.js
+2026-12-23T16:28:18.461Z #151 Hunter experiment completed 026ae15f17baa4001d7d · 19 passed, 0 failed
+2026-12-23T16:28:30.495Z #152 Hunter experiment started 60aecf1b7f753ae63302 seeded __tests__/webNavigation.test.js
+2026-12-23T16:28:31.897Z #153 Hunter experiment completed 60aecf1b7f753ae63302 · 2 passed, 0 failed
+2026-12-23T16:28:43.939Z #154 Hunter experiment started dfb76dd19662e9ee9ed3 seeded full suite
+2026-12-23T16:28:46.413Z #155 Hunter experiment completed dfb76dd19662e9ee9ed3 · 136 passed, 37 failed
+2026-12-23T16:28:58.444Z #156 Hunter experiment started c62009fb326968349997 seeded __tests__/commands.test.js
+2026-12-23T16:29:00.455Z #157 Hunter experiment completed c62009fb326968349997 · 2 passed, 1 failed
+2026-12-23T16:29:12.491Z #158 Hunter experiment started e971f403c58823d78fab seeded __tests__/downloads.test.js
+2026-12-23T16:29:14.354Z #159 Hunter experiment completed e971f403c58823d78fab · 19 passed, 3 failed
+2026-12-23T16:29:26.394Z #160 Hunter experiment started 1736452b00d276d0de9c seeded __tests__/geckoProfiler.test.js
+2026-12-23T16:29:28.528Z #161 Hunter experiment completed 1736452b00d276d0de9c · 11 passed, 4 failed
+2026-12-23T16:29:40.566Z #162 Hunter experiment started 6f65b3857be51e9a9bec seeded __tests__/i18n.test.js
+2026-12-23T16:29:42.045Z #163 Hunter experiment completed 6f65b3857be51e9a9bec · 2 passed, 0 failed
+2026-12-23T16:29:54.081Z #164 Hunter experiment started 7d71ef4710bdc37b1103 seeded __tests__/notifications.test.js
+2026-12-23T16:29:55.313Z #165 Hunter experiment completed 7d71ef4710bdc37b1103 · 11 passed, 4 failed
+2026-12-23T16:30:07.351Z #166 Hunter experiment started 0269ecc1865d951c7bfb seeded __tests__/omnibox.test.js
+2026-12-23T16:30:08.474Z #167 Hunter experiment completed 0269ecc1865d951c7bfb · 4 passed, 0 failed
+2026-12-23T16:30:20.504Z #168 Hunter experiment started dfe3e6eb96ee3f016a97 seeded __tests__/permissions.test.js
+2026-12-23T16:30:21.670Z #169 Hunter experiment completed dfe3e6eb96ee3f016a97 · 6 passed, 0 failed
+2026-12-23T16:30:33.703Z #170 Hunter experiment started 1ef37aea874efcc5480d seeded __tests__/runtime.test.js
+2026-12-23T16:30:34.861Z #171 Hunter experiment completed 1ef37aea874efcc5480d · 20 passed, 0 failed
+2026-12-23T16:30:46.893Z #172 Hunter experiment started a29c95c79c9653594dde seeded __tests__/setup.test.js
+2026-12-23T16:30:48.356Z #173 Hunter experiment completed a29c95c79c9653594dde · 4 passed, 0 failed
+2026-12-23T16:31:00.393Z #174 Hunter experiment started 744b3047a0c664ec0557 seeded __tests__/storage.test.js
+2026-12-23T16:31:01.713Z #175 Hunter experiment completed 744b3047a0c664ec0557 · 30 passed, 15 failed
+2026-12-23T16:31:04.798Z #176 Reporter shift completed 53 experiments, 58 inconsistent tests

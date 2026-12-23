@@ -1,0 +1,16 @@
+Observed at 2026-12-23T16:27:42Z
+Merge info
+Review required
+
+At least 1 approving review is required by reviewers with write access.
+
+Some checks haven't completed yet
+
+1 expected check
+
+pending checks
+SonarCloud Code AnalysisExpected — Waiting for status to be reported
+Required
+Merging is blocked
+
+At least 1 approving review is required by reviewers with write access.

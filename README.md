@@ -63,7 +63,7 @@ npm run shift -- replay --run-id RUN_ID --seconds 25
 
 ### Dashboard
 
-[Watch the overnight run in 30 seconds](https://flaky-blinders.vercel.app/). Open the full dashboard or the crash-recovery rehearsal from the homepage to replay the saved shifts, search their logs, and inspect proposed patches.
+[Watch the overnight run in 30 seconds](https://flaky-blinders.vercel.app/). Open the full dashboard or the crash-recovery rehearsal from the homepage to replay the saved shifts, search their logs, and inspect proposed patches. The [SonarQube rehearsal evidence](src/dashboard/web/evidence.html) is included in the dashboard build.
 
 Run `npm run build:dashboard` to build the public demo into `dist/dashboard-site/`. Open `dist/dashboard-site/index.html` to play the film and access both dashboards. The static demo uses published run evidence and needs no API key.
 
@@ -88,8 +88,11 @@ Open `runs/RUN_ID/report.md` for review decisions, exact reproductions, evidence
 
 Reviewed, sanitized artifacts of completed runs are committed under `runs/` so the timestamped log is public and dashboards can be built on real data:
 
+- [10-minute live SonarQube rehearsal](runs/best-live-20261223-162100/report.md) — [event log](runs/best-live-20261223-162100/events.jsonl), [console log](runs/best-live-20261223-162100/launch.log), [experiment evidence](runs/best-live-20261223-162100/evidence/) and [gate observation](runs/best-live-20261223-162100/gate-enforcement-observation.txt). The console log replaces the local target path with a placeholder.
 - [Six-hour overnight run](runs/nightshift-2026-12-22/report.md) — [event log](runs/nightshift-2026-12-22/events.jsonl) (3,585 events), [experiment evidence](runs/nightshift-2026-12-22/evidence/) (1,744 files, including repair diffs) and the console `launch.log`.
 - [Crash-recovery rehearsal](runs/recovery-rehearsal/report.md) — [event log](runs/recovery-rehearsal/events.jsonl) showing a forced stop and resume without duplicate work.
+
+In the 10-minute run, Omega coordinated 53 experiments and recorded 58 inconsistent tests. Tirion proposed one repair; the Judge verified five Jest checks, read a passing SonarQube gate with zero unresolved issues for [draft PR #2](https://github.com/anmolmathur15/jest-webextension-mock/pull/2), and marked it ready for human review. The target's `main` requires the SonarQubeCloud check, an up-to-date PR and one human approval, including for administrators. One Omega model assessment was deferred after an invalid evidence receipt; independent experiments continued. A separate pending-check enforcement observation was inconclusive because the displayed status was stale and approval was also missing.
 
 Each run's `private/` workspace, Omega transcripts, `checkpoint.json` and `owner.sqlite` stay local and are git-ignored; personal paths and credentials are redacted before publishing. To build a UI over the results, consume `events.jsonl` and `evidence/*.json` — their shapes are the `ShiftEvent`, `ReportExperiment` and `ReportCase` types in `src/report/markdown.ts`.
 
@@ -105,7 +108,7 @@ Each run's `private/` workspace, Omega transcripts, `checkpoint.json` and `owner
 
 Omega coordinates tool steps and supplies scoped model assessments. The experiment runner and patch verdicts use deterministic checks. A passing candidate is a diff for human review. Full-suite integrity checks and SonarQube analysis are tracked independently because they apply to separate repositories.
 
-The current adapter supports single-project Jest 26 Jasmine targets. Custom orders preserve `describe` boundaries. Timing perturbations, automatic PRs, and other test runners are outside this release.
+The current adapter supports single-project Jest 26 Jasmine targets. Custom orders preserve `describe` boundaries. Automatic draft PR publication is available only with the opt-in target-fork SonarQube mode. Timing perturbations and other test runners remain unsupported.
 
 ## Tirion
 
