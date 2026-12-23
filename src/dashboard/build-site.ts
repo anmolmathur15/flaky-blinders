@@ -10,7 +10,7 @@ const overnight = loadRun(runsDir, 'nightshift-2026-12-22', { evidenceOnly: true
 const recovery = loadRun(runsDir, 'recovery-rehearsal', { evidenceOnly: true });
 const best = loadRun(runsDir, 'best-live-20261223-162100', { evidenceOnly: true });
 const pages = [
-  ['index.html', renderHome(overnight)],
+  ['index.html', renderHome(best)],
   ['overnight.html', renderStandalone(overnight)],
   ['recovery.html', renderStandalone(recovery)],
   ['best.html', renderStandalone(best)],

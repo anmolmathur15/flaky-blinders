@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -156,6 +157,18 @@ test('homepage embeds the shared film and links to both static dashboards', () =
   assert.match(page, /href="best.html">BEST · 10-minute rehearsal/);
   assert.doesNotMatch(page, /^import |src="\/|href="\/|url\(fonts|\/api\/runs/m);
 }));
+
+test('static homepage features BEST while the overnight dashboard keeps its own run', () => {
+  execFileSync(process.execPath, ['dist/dashboard/build-site.js']);
+  const embedded = file => {
+    const page = readFileSync(join('dist/dashboard-site', file), 'utf8');
+    const data = page.match(/<script type="application\/json" id="run-data">([^<]+)<\/script>/)?.[1];
+    return JSON.parse(data);
+  };
+  const serializedRun = id => JSON.parse(JSON.stringify(loadRun('runs', id, { evidenceOnly: true })));
+  assert.deepEqual(embedded('index.html'), serializedRun('best-live-20261223-162100'));
+  assert.deepEqual(embedded('overnight.html'), serializedRun('nightshift-2026-12-22'));
+});
 
 test('external workflow follows recorded gate events, including incomplete and failing checks', () => {
   const repair = { agent: 'Fixer', step: 'repair', outcome: 'started', caseId: 'a' };
