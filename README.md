@@ -33,7 +33,7 @@ The [published overnight run](runs/nightshift-2026-12-22/report.md) worked unatt
 
 ## Quick start
 
-Use Node.js 22.18 or newer, npm, Git, and [Tirion CLI](https://www.tirioncode.com/reference/getting-started/install/). The repair worker defaults to `~/.local/bin/tirion`. Export `UPB_API_KEY` in your shell using your University of Paderborn credentials.
+Use Node.js 22 (22.18 or later), npm, Git, and [Tirion CLI](https://www.tirioncode.com/reference/getting-started/install/). The repair worker defaults to `~/.local/bin/tirion`. Export `UPB_API_KEY` in your shell using your University of Paderborn credentials.
 
 ```bash
 npm ci
@@ -62,6 +62,10 @@ npm run shift -- replay --run-id RUN_ID --seconds 25
 ```
 
 ### Dashboard
+
+Run `npm run build:dashboard` to build the public demo into `dist/dashboard-site/`. Open `dist/dashboard-site/index.html` to choose between the saved overnight and crash-recovery runs. The static demo uses published run evidence and needs no API key.
+
+For live progress on your own machine, run:
 
 ```bash
 npm run build

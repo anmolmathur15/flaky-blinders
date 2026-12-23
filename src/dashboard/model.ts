@@ -209,11 +209,11 @@ function fromCheckpoint(text: string): RunSource {
   };
 }
 
-function readSource(dir: string): RunSource {
-  const checkpoint = readOptional(join(dir, 'checkpoint.json'));
+function readSource(dir: string, evidenceOnly: boolean): RunSource {
+  const checkpoint = evidenceOnly ? undefined : readOptional(join(dir, 'checkpoint.json'));
   if (checkpoint) return fromCheckpoint(checkpoint);
   const log = readOptional(join(dir, 'events.jsonl'));
-  if (log === undefined) throw new Error('No events.jsonl or checkpoint.json in this run');
+  if (log === undefined) throw new Error(evidenceOnly ? `Missing required events.jsonl in ${dir}` : 'No events.jsonl or checkpoint.json in this run');
   return fromLog(dir, parseEvents(log));
 }
 
@@ -246,10 +246,10 @@ function detailCase(dir: string, finding: ReportCase, experiments: Map<string, S
   };
 }
 
-export function loadRun(runsDir: string, runId: string): DashboardRun {
+export function loadRun(runsDir: string, runId: string, options: { evidenceOnly?: boolean } = {}): DashboardRun {
   if (!isRunId(runId)) throw new Error('Invalid run ID');
   const dir = join(runsDir, runId);
-  const { experiments, cases, ...summary } = readSource(dir);
+  const { experiments, cases, ...summary } = readSource(dir, options.evidenceOnly === true);
   const tests = new Map<string, DashboardRun['tests'][number]>();
   for (const test of experiments.flatMap(item => item.tests)) {
     if (!tests.has(test.id)) tests.set(test.id, { id: test.id, suite: test.suite, name: test.fullName });
@@ -258,7 +258,7 @@ export function loadRun(runsDir: string, runId: string): DashboardRun {
   const byId = new Map(experiments.map(item => [item.id, item]));
   const finishes = new Map(summary.events.filter(event => event.artifact && event.outcome !== 'started' && event.step !== 'discovery')
     .map(event => [event.artifact, event]));
-  const sample = readOptional(join(dir, 'sample.json'));
+  const sample = options.evidenceOnly ? undefined : readOptional(join(dir, 'sample.json'));
   return {
     ...summary, runId, sampleNote: sample ? String(JSON.parse(sample).note) : undefined,
     tests: [...tests.values()],
