@@ -115,13 +115,49 @@ In the overnight run Tirion made 11 attempts. The Judge approved 3 and rejected 
 
 ## SonarQube
 
+### Check candidate repairs on a target fork
+
+Connect a public target **fork you control** to SonarQube Cloud with PR
+analysis enabled. Its default branch must point at the same commit your
+local target checkout uses, and that branch must have a successful initial
+analysis. This workflow checks target PRs independently of the gate for
+Flaky Blinders itself.
+
+Set `UPB_API_KEY` and `TARGET_GITHUB_TOKEN` privately. Limit the GitHub token
+to the target fork, with Contents and Pull requests read/write access.
+
+```bash
+npm run build
+npm run shift -- run --target ../flaky-blinders-target --duration 15m \
+  --max-cases 3 --max-attempts 3 --sonar-repo YOUR_NAME/jest-webextension-mock \
+  --run-id sonar-gate-check
+```
+
+By default, the SonarQube project key is `OWNER_REPO`. Add
+`--sonar-project ACTUAL_PROJECT_KEY` if yours differs.
+
+After a candidate passes all Jest checks, the Judge opens a draft PR for the
+one-file patch and waits for SonarQube to report on that exact head commit.
+An OK gate with zero unresolved issues moves the patch to human review. A
+failed gate feeds its findings back to Tirion within the retry budget. A
+missing or stale result holds the candidate. The event log and report show
+the decision and the PR link. After an interruption, resume with the same
+run ID and credentials so Omega can reuse the branch and draft PR.
+
+The tool never merges a patch. To enforce a successful gate at merge time,
+configure the SonarQube check as required on the target fork after the first
+live PR analysis. Keep the 15-minute verification run separate from the
+published overnight log. Omit the SonarQube flags for the Jest-only workflow.
+
+### Flaky Blinders project quality gate
+
 [SonarQube Cloud](https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders) analyses Flaky Blinders itself, and the badge at the top shows the current quality gate. The gate first failed on security and reliability. [Commit 8c12514](https://github.com/anmolmathur15/flaky-blinders/commit/8c1251442dc363d4da533f255ae649828c477698) fixed those findings and turned it green.
 
 GitHub Actions runs a clean npm install, TypeScript checking, and application tests. The linked SonarQube project can use automatic analysis of `main` through `.sonarcloud.properties`. To switch deliberately to CI analysis, turn off automatic analysis in SonarQube Cloud, set the GitHub repository variable `SONAR_ANALYSIS_MODE=ci`, and add the `SONAR_TOKEN` GitHub Actions secret. The CI analysis waits for the configured quality gate.
 
 ## How it was built
 
-- **Tirion** and its Paderborn model contributed to development of the checkpoint store and reproduction minimizer, and write the repair proposals.
+- **Tirion** and its Paderborn model contributed to development of the checkpoint store and reproduction minimizer, and write the repair proposals. Tirion also drafted the candidate PR checker. Codex reviewed and revised its request handling before integration.
 - **Omega** runs the agents through its TypeScript SDK and the Paderborn Chat Completions gateway.
 - **Codex** and its delegated agents assisted with implementation, verification, and documentation.
 - **Claude Code** built the dashboard in `src/dashboard/`, the film and the logo, and updated this README.

@@ -156,7 +156,10 @@ function repairs(finding) {
   return el('section', {}, el('h4', {}, 'Tirion’s repairs, and the Judge’s verdict'),
     finding.repairs.map((repair, index) => el('details', { class: 'repair', open: index === finding.repairs.length - 1 },
       el('summary', {}, `Attempt ${repair.attempt} `, el('span', { class: `badge ${repair.status === READY ? 'passed' : 'failed'}` }, statusWords(repair.status))),
-      el('p', {}, repair.reason), checkTable(finding, repair), diffView(repair), el('p', { class: 'fine' }, repair.qualityGate))));
+      el('p', {}, repair.reason), checkTable(finding, repair), diffView(repair), el('p', { class: 'fine' }, repair.qualityGate),
+      /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/pull\/[1-9]\d*$/.test(repair.pullRequest ?? '')
+        ? el('a', { href: repair.pullRequest, target: '_blank', rel: 'noopener noreferrer' }, 'Open draft pull request')
+        : undefined)));
 }
 
 function notes(finding) {

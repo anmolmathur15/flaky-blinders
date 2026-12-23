@@ -25,6 +25,7 @@ npm run shift -- dashboard --run-id RUN_ID --export dashboard.html
 
 The target must be an authorized Git checkout with pinned Jest 26 jasmine2 dependencies.
 Run options: --max-attempts, --max-cases, --max-model-requests, --interval, --timeout, --source-url.
+Candidate quality gate: --sonar-repo OWNER/NAME, optional --sonar-project KEY (requires TARGET_GITHUB_TOKEN).
 Dashboard options: --port, --runs-dir, --export.
 `;
 
@@ -109,6 +110,9 @@ async function main() {
   if (options.command !== 'run' && options.command !== 'resume') throw new Error('Unknown command ' + options.command);
   if (!process.env.UPB_API_KEY) throw new Error('Export UPB_API_KEY before starting a shift');
   if (options.command === 'run' && !options.config) throw new Error('Run requires --target');
+  if (options.config?.sonar && !process.env.TARGET_GITHUB_TOKEN) {
+    throw new Error('Export TARGET_GITHUB_TOKEN to use --sonar-repo');
+  }
 
   const resumed = options.command === 'resume';
   const unlock = store.lock();
@@ -121,6 +125,9 @@ async function main() {
     let state: ShiftState;
     if (resumed) {
       state = store.read();
+      if (state.config.sonar && !process.env.TARGET_GITHUB_TOKEN) {
+        throw new Error('Export TARGET_GITHUB_TOKEN to resume the SonarQube gate');
+      }
       if (state.schema !== 1 || state.nodeVersion !== process.version) throw new Error('Resume requires the original checkpoint schema and Node version');
       const paths = await readdir(state.target.path);
       if (!paths.includes('package-lock.json') || !paths.includes('node_modules')) throw new Error('Recorded target snapshot is missing');

@@ -50,8 +50,11 @@ function writeRun(runs, runId) {
     const status = attempt === 1 ? 'rejected' : 'ready for human review';
     const diff = `evidence/case1-repair-${attempt}.diff`;
     writeFileSync(join(dir, diff), '@@ -1 +1 @@\n-old\n+new\n');
+    const qualityGate = attempt === 1 ? 'Target SonarQube unavailable' : 'SonarQube gate OK, 0 unresolved PR issues';
+    const pullRequest = attempt === 2 ? 'https://github.com/team/target/pull/42' : undefined;
     emit('Judge', 'verdict', status, `Reason ${attempt}`, 'case1', diff);
-    return { attempt, status, reason: `Reason ${attempt}`, diff, qualityGate: 'Target SonarQube unavailable', experimentIds };
+    Object.assign(events.at(-1), { qualityGate, pullRequest });
+    return { attempt, status, reason: `Reason ${attempt}`, diff, qualityGate, pullRequest, experimentIds };
   });
   emit('Reporter', 'case-report', 'updated', 'ready for human review · target', 'case1', 'report.md');
   emit('Reporter', 'shift', 'completed', '17 experiments, 1 inconsistent tests', undefined, 'report.md');
@@ -85,6 +88,8 @@ test('dashboard rebuilds the same cases and experiments from the published log a
   assert.equal(rebuilt.revision, 'abc123');
   assert.deepEqual(JSON.parse(JSON.stringify(rebuilt.cases)), JSON.parse(JSON.stringify(saved.cases)));
   assert.deepEqual(rebuilt.experiments, saved.experiments);
+  assert.equal(rebuilt.cases[0].repairs[1].pullRequest, 'https://github.com/team/target/pull/42');
+  assert.match(rebuilt.cases[0].repairs[1].qualityGate, /gate OK/);
   assert.equal(rebuilt.modelRequests, undefined);
   writeFileSync(join(dir, 'report.md'), '- Omega model requests: 25 · token usage: 10 input, 4 output.');
   const reported = loadRun(runs, 'shift-1');

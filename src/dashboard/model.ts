@@ -147,7 +147,7 @@ function collectCases(events: ShiftEvent[], experiments: SourceExperiment[]): Re
       const key = 'Judge' + finding.id;
       finding.repairs.push({
         attempt: finding.repairs.length + 1, status: event.outcome, reason: event.message, diff: event.artifact,
-        qualityGate: 'Target SonarQube unavailable',
+        qualityGate: event.qualityGate ?? 'Target SonarQube unavailable', pullRequest: event.pullRequest,
         experimentIds: verificationIds(finding, trials.get(key) ?? [], experiments[0]?.id ?? ''),
       });
       trials.delete(key);
@@ -157,7 +157,12 @@ function collectCases(events: ShiftEvent[], experiments: SourceExperiment[]): Re
       const status = event.message.split(' · ')[0];
       if (status === finding.status) return;
       finding.status = status;
-      if (finding.repairs.length) finding.reason = 'Confirmed order dependency. No candidate satisfied all checks within the repair budget.';
+      const lastRepair = finding.repairs.at(-1);
+      if (lastRepair) {
+        finding.reason = lastRepair.reason.startsWith('Jest verification passed.')
+          ? lastRepair.reason
+          : 'Confirmed order dependency. No candidate satisfied all checks within the repair budget.';
+      }
     },
   };
   for (const event of events) {
