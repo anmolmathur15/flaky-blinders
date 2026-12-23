@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo.svg" alt="Flaky Blinders. Catches flaky tests while you sleep" width="10%"></p>
+<p align="center"><img src="docs/logo.svg" alt="Flaky Blinders. Catches flaky tests while you sleep" width="20%"></p>
 
 <p align="center">
   <a href="https://sonarcloud.io/project/overview?id=anmolmathur15_flaky-blinders"><img src="https://sonarcloud.io/api/project_badges/measure?project=anmolmathur15_flaky-blinders&amp;metric=alert_status" alt="SonarQube quality gate"></a>
