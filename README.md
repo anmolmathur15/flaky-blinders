@@ -205,7 +205,7 @@ GitHub Actions runs a clean npm install, TypeScript checking, and application te
 
 Built by team padercoders:
 
-- Anmol Mathur (team lead)
+- Anmol Mathur 
 - Niharika Aggarwal
 - Mitul Nasit
 
