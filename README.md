@@ -13,7 +13,9 @@ It finds Jest tests that change outcome when their execution order changes. It s
 
 ### Watch the BEST run
 
-**[▶ Play the 10-minute BEST run in 30 seconds](https://flaky-blinders.vercel.app/)** — a replay of the recorded agent handoffs, Tirion repair and target SonarQube result. [Open the BEST dashboard](https://flaky-blinders.vercel.app/best.html) for the evidence and review status.
+https://github.com/user-attachments/assets/655eb98d-cb45-497b-b828-ee3b86715bf8
+
+The 10-minute BEST run in 30 seconds: a replay of the recorded agent handoffs, Tirion repair and target SonarQube result. [Open the BEST dashboard](https://flaky-blinders.vercel.app/best.html) for the evidence and review status.
 
 The [six-hour overnight run](https://flaky-blinders.vercel.app/overnight.html) remains available separately.
 
